@@ -102,3 +102,15 @@ a{color:#ff80fa;text-shadow:1px 1px #770000}
 button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px dashed #fff;outline-offset:2px}
 @media(max-width:760px){.head{min-height:auto;padding-top:15px}.brand{font-size:22px}#weapon-detail{padding:12px}.weapon-picker{gap:7px}.mode-select a{padding:8px 9px}.loadout dl{grid-template-columns:105px minmax(0,1fr)}}
 @media(max-width:360px){.loadout dl{grid-template-columns:85px minmax(0,1fr)}}
+
+/* TTKカードのみ、リクエスト指定の白地に極薄イエロー */
+.ttk-card{background:#fff;color:#fffbd7;border:1px solid #fffbe2;padding:16px;margin:0 0 20px;border-radius:3px;text-shadow:0 0 1px #a69d78}
+.ttk-card h3{font-size:17px;line-height:1.45;margin:0 0 6px;color:inherit}
+.ttk-conditions,.ttk-range,.ttk-foot{margin:4px 0;font-size:12px;line-height:1.65;color:inherit}
+.ttk-range{font-weight:bold;font-size:14px;margin-top:8px}
+.ttk-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:10px 0}
+.ttk-stats>div{border:1px solid #fff6c9;padding:10px;display:flex;flex-direction:column;gap:4px;min-width:0;font-size:12px;overflow-wrap:anywhere}
+.ttk-stats strong{font:700 26px/1.2 Arial,"Meiryo",sans-serif;color:inherit}
+.ttk-card a{color:inherit;text-shadow:inherit;text-decoration:underline}
+.ttk-card a:focus-visible{outline:2px solid #b5a973}
+@media(max-width:400px){.ttk-card{padding:10px}.ttk-stats{grid-template-columns:1fr}.ttk-stats strong{font-size:23px}}

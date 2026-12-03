@@ -15,6 +15,25 @@ function references(ids) {
  return '<details class="details"><summary>情報源・検証状況</summary><p>公開資料をもとにした候補です。最新パッチでの装備可否・日本語部品名・性能はPS5実機未確認。</p><ul>' +
  links.map(source => '<li><a href="'+esc(source.url)+'" target="_blank" rel="noopener noreferrer">'+esc(source.title)+'</a>（'+esc(source.checked)+'）</li>').join('') + '</ul></details>';
 }
+
+let ttkData = {};
+function ttkPanel(w) {
+ const d=ttkData[w.id]||{};
+ const title='<section class="ttk-card" aria-label="最大ダメージ射程内のTTK"><h3>最大ダメージ射程内のTTK</h3>';
+ const conditions='<p class="ttk-conditions">通常MP・100HP・アーマーなし／ベース武器（アタッチメント・Apexなし）</p>';
+ const sourceLink=(url,label)=>url?'<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+'</a>':'';
+ const foot='<p class="ttk-foot">'+[sourceLink(d.source,'部位別データ'),sourceLink(d.source2,'補足資料'),d.patch?sourceLink('https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes','公式パッチノート'):null].filter(Boolean).join(' ／ ')+(d.date?'　資料日付：'+esc(d.date):'')+'</p>';
+ if (!Number.isFinite(d.range)||!Number.isFinite(d.max)||!Number.isFinite(d.min)) return title+conditions+'<p class="ttk-range">最大ダメージ射程：'+(d.excluded?'対象外':'未確認')+'</p><div class="ttk-stats"><div>理論最短TTK<strong>—</strong></div><div>最低ダメージ部位TTK<strong>—</strong></div></div><p class="ttk-foot">'+esc(d.note||'データ確認中。')+'</p>'+foot+'</section>';
+ const shots=damage=>Math.ceil(100/damage);
+ const time=count=>{
+   if(d.pellet) return '0 ms（条件付き）';
+   if(d.burstSize) {const n=count-1, gaps=Math.floor(n/d.burstSize);return (d.note?'約 ':'')+Math.round((n-gaps)*60000/d.burstRpm+gaps*d.burstGap)+' ms';}
+   return count===1?'0 ms':Math.round((count-1)*60000/d.rpm)+' ms';
+ };
+ const metric=(label,damage,part)=>'<div><span>'+label+'</span><strong>'+esc(time(shots(damage)))+'</strong><span>'+esc(part)+' ／ '+esc(Number(damage.toFixed(2)))+' dmg／'+shots(damage)+(d.pellet?'粒':'発')+'</span></div>';
+ return title+conditions+'<p class="ttk-range">最大ダメージ射程：0〜'+(d.approxRange?'約 ':'')+esc(d.range)+' m'+(d.rpm?'　／　'+d.rpm+' RPM':'')+'</p><div class="ttk-stats">'+metric('理論最短TTK',d.max,d.best)+metric('最低ダメージ部位TTK',d.min,d.worst)+'</div><p class="ttk-foot">全弾命中・初弾からキルまで。ADS・弾着・発射前遅延は含めない。'+(d.delay?'発射前遅延：'+d.delay+' ms（別途）。':'')+' 掲載値は公開資料からの試算・実機未検証。'+(d.note?' '+esc(d.note):'')+'</p>'+foot+'</section>';
+}
+
 function weaponPage() {
  const category = $('#category'), search = $('#search'), list = $('#weapon-list'), mobile = $('#mobile-weapon'), detail = $('#weapon-detail');
  const params = new URLSearchParams(location.search);
@@ -50,6 +69,7 @@ function weaponPage() {
  function showWeapon(w, buildId) {
   selected=w;currentBuild=buildId||null;
   detail.innerHTML='<div class="detail-head"><div class="category">'+esc(categories[w.category])+'</div><h2>'+esc(w.name)+'</h2><p>'+esc(w.description)+'</p><div class="meta">得意距離：'+esc(w.range)+'　／　解放：'+esc(w.unlock)+(w.aliases.length?'　／　別名・設計図：'+esc(w.aliases.join('、')):'')+'</div></div>'+
+  ttkPanel(w)+
   (w.builds.length?'<div class="tabs" role="group" aria-label="カスタムの切替">'+w.builds.map(b=>'<button type="button" class="tab" data-build="'+esc(b.id)+'">'+esc(b.type==='推奨'?'おすすめ':b.type==='特化'?b.name:b.type)+'</button>').join('')+'</div><div id="build-detail"></div>':(w.fixed?'<p class="empty">固定装備：アタッチメント・エイペックスなし</p><h4 class="subheading">立ち回り</h4><p>'+esc(w.usage)+'</p>':'<p class="empty">この武器のカスタムは準備中です。</p>')+references(w.sources));
   if(w.builds.length) {detail.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>showBuild(b.dataset.build)));showBuild(currentBuild);}
   else syncUrl();
@@ -99,7 +119,7 @@ function modePage(modes, groups) {
  try{
   const [w,a,s]=await Promise.all(['weapons','attachments','sources'].map(read));
   weapons=lookup(w);attachments=lookup(a);sources=lookup(s);
-  if(document.body.dataset.page==='weapons') weaponPage();
+  if(document.body.dataset.page==='weapons') {try{ttkData=await read('ttk');}catch(error){console.warn('TTK:',error);} weaponPage();}
   else modePage(await read('modes'),await read('mode-groups'));
  }catch(error){
   console.error(error);
