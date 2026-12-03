@@ -1,0 +1,29 @@
+[
+  {
+    "date": "2026-12-03",
+    "title": "初版公開準備",
+    "description": "ローンチ33武器、シーズン1追加2武器、発表済み2武器。10武器の40カスタム候補を掲載。",
+    "sources": [
+      "launch",
+      "s1",
+      "reload"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Season 1 Reloaded",
+    "description": "DMZ Neutral追加、Specialist追加、複数武器のバランス調整。JAK 12等はシーズン中の告知。",
+    "sources": [
+      "patch",
+      "reload"
+    ]
+  },
+  {
+    "date": "2026-11-06",
+    "title": "Season 1",
+    "description": "Cronen Osprey・CSG-35追加。",
+    "sources": [
+      "s1"
+    ]
+  }
+]

@@ -1,0 +1,201 @@
+[
+  {
+    "name": "クイックフィックス",
+    "category": "PERK 1",
+    "unlock": "Lv.4",
+    "effect": "撃破・目標確保による回復",
+    "use": "連戦・拠点",
+    "mode": "MP",
+    "sources": [
+      "launch"
+    ]
+  },
+  {
+    "name": "オーバーキル",
+    "category": "PERK 1",
+    "unlock": "Lv.4",
+    "effect": "メイン武器を2本携行",
+    "use": "距離分担",
+    "mode": "MP",
+    "sources": [
+      "launch"
+    ]
+  },
+  {
+    "name": "ハイアラート",
+    "category": "PERK 1",
+    "unlock": "Lv.8",
+    "effect": "視野外からの注目を警告",
+    "use": "索敵",
+    "mode": "MP",
+    "sources": [
+      "launch"
+    ]
+  },
+  {
+    "name": "ゴースト",
+    "category": "PERK 1",
+    "unlock": "Lv.24",
+    "effect": "専用の探知対策",
+    "use": "裏取り",
+    "mode": "MP",
+    "sources": [
+      "launch"
+    ]
+  },
+  {
+    "name": "リサプライ",
+    "category": "PERK 1",
+    "unlock": "Lv.31",
+    "effect": "装備の時間補充と所持数増加",
+    "use": "拠点",
+    "mode": "MP",
+    "sources": [
+      "launch"
+    ]
+  },
+  {
+    "name": "キルチェーン",
+    "category": "PERK 1",
+    "unlock": "Lv.48",
+    "effect": "ストリークによるキルも進捗に加算",
+    "use": "連続キル",
+    "mode": "MP",
+    "sources": [
+      "launch"
+    ]
+  },
+  {
+    "name": "ハードライン",
+    "category": "PERK 2",
+    "unlock": "Lv.4",
+    "effect": "必要ストリークキル数を軽減",
+    "use": "TDM",
+    "mode": "MP",
+    "sources": [
+      "launch"
+    ]
+  },
+  {
+    "name": "ブラッドラッシュ",
+    "category": "PERK 2",
+    "unlock": "Lv.4",
+    "effect": "タクティカルダッシュを支援",
+    "use": "攻撃",
+    "mode": "MP",
+    "sources": [
+      "launch"
+    ]
+  },
+  {
+    "name": "ボムスクアッド",
+    "category": "PERK 2",
+    "unlock": "Lv.16",
+    "effect": "通常爆発ダメージ軽減",
+    "use": "拠点",
+    "mode": "MP",
+    "sources": [
+      "launch"
+    ]
+  },
+  {
+    "name": "ファストハンド",
+    "category": "PERK 2",
+    "unlock": "Lv.20",
+    "effect": "リロード・装備・持替えを高速化",
+    "use": "継戦",
+    "mode": "MP",
+    "sources": [
+      "launch"
+    ]
+  },
+  {
+    "name": "ニンジャ",
+    "category": "PERK 2",
+    "unlock": "Lv.30",
+    "effect": "足音を抑える",
+    "use": "S&D",
+    "mode": "MP",
+    "sources": [
+      "launch"
+    ]
+  },
+  {
+    "name": "バードアイ",
+    "category": "PERK 2",
+    "unlock": "Lv.40",
+    "effect": "ミニマップの方向情報。12/2にズームアウト3倍→1.4倍",
+    "use": "索敵",
+    "mode": "MP",
+    "sources": [
+      "launch",
+      "patch"
+    ]
+  },
+  {
+    "name": "リーサルリーチ",
+    "category": "PERK 3",
+    "unlock": "Lv.4",
+    "effect": "投擲距離と軌道表示を強化",
+    "use": "拠点",
+    "mode": "MP",
+    "sources": [
+      "launch"
+    ]
+  },
+  {
+    "name": "コンバットグリッド",
+    "category": "PERK 3",
+    "unlock": "Lv.4",
+    "effect": "敵装備などを識別",
+    "use": "拠点",
+    "mode": "MP",
+    "sources": [
+      "launch"
+    ]
+  },
+  {
+    "name": "バトルハーデン",
+    "category": "PERK 3",
+    "unlock": "Lv.12",
+    "effect": "敵タクティカルの影響軽減",
+    "use": "突入",
+    "mode": "MP",
+    "sources": [
+      "launch"
+    ]
+  },
+  {
+    "name": "スカベンジャー",
+    "category": "PERK 3",
+    "unlock": "Lv.28",
+    "effect": "敵の弾薬コンテナから補給",
+    "use": "継戦",
+    "mode": "MP",
+    "sources": [
+      "launch"
+    ]
+  },
+  {
+    "name": "トラッカー",
+    "category": "PERK 3",
+    "unlock": "Lv.32",
+    "effect": "足跡やデスマーカーを利用",
+    "use": "索敵",
+    "mode": "MP",
+    "sources": [
+      "launch"
+    ]
+  },
+  {
+    "name": "コールドブラッド",
+    "category": "PERK 3",
+    "unlock": "Lv.36",
+    "effect": "AI・サーマル等の探知対策",
+    "use": "隠密",
+    "mode": "MP",
+    "sources": [
+      "launch"
+    ]
+  }
+]

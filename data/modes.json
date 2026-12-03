@@ -1,0 +1,515 @@
+[
+  {
+    "id": "tdm",
+    "name": "チームデスマッチ",
+    "kind": "MP",
+    "rule": "敵を撃破してチームスコアを伸ばす。",
+    "tips": "無理に追わず味方と射線を分ける。",
+    "loadouts": [
+      {
+        "name": "万能型",
+        "weapons": [
+          "m4",
+          "han-86"
+        ],
+        "perks": [
+          "クイックフィックス",
+          "ファストハンド",
+          "バトルハーデン"
+        ],
+        "lethal": "スティッキーグレネード",
+        "tactical": "フラッシュバン",
+        "field": "ミューニションボックス",
+        "reason": "連戦に回復と補給。",
+        "alternative": "スカベンジャー（PERK 3の代替）"
+      },
+      {
+        "name": "隠密型",
+        "weapons": [
+          "iso-nightshade",
+          "wz-55-striga"
+        ],
+        "perks": [
+          "ゴースト",
+          "ニンジャ",
+          "トラッカー"
+        ],
+        "lethal": "スティッキーグレネード",
+        "tactical": "フラッシュバン",
+        "field": "ポータブルレーダー",
+        "reason": "裏取りと索敵。",
+        "alternative": "バトルハーデン"
+      },
+      {
+        "name": "近距離攻撃型",
+        "weapons": [
+          "iso-nightshade",
+          "wz-55-striga"
+        ],
+        "perks": [
+          "クイックフィックス",
+          "ブラッドラッシュ",
+          "バトルハーデン"
+        ],
+        "lethal": "スティッキーグレネード",
+        "tactical": "スティム",
+        "field": "ミューニションボックス",
+        "reason": "屋内と短い通路が多いマップ向け。撃破後に回復し、次の交戦までに残弾を確保する。",
+        "alternative": "リロードを優先するならファストハンド（PERK 2）。"
+      },
+      {
+        "name": "中距離防衛型",
+        "weapons": [
+          "han-86",
+          "patriot-xmr"
+        ],
+        "perks": [
+          "ハイアラート",
+          "ボムスクアッド",
+          "バトルハーデン"
+        ],
+        "lethal": "フラググレネード",
+        "tactical": "スモークグレネード",
+        "field": "トロフィーシステム",
+        "reason": "広いマップで味方の側面をカバー。前に出すぎず、投擲物を避けながら射線を維持する。",
+        "alternative": "補給不足ならミューニションボックス。"
+      }
+    ],
+    "sources": [
+      "modes",
+      "launch"
+    ],
+    "availability": "公式で存在確認・現在のプレイリストはゲーム内確認",
+    "updated": "2026-12-03"
+  },
+  {
+    "id": "dom",
+    "name": "ドミネーション",
+    "kind": "MP",
+    "rule": "目標を確保し続けスコアを稼ぐ。",
+    "tips": "2拠点を維持し、むやみに敵側へ進まない。",
+    "loadouts": [
+      {
+        "name": "確保型",
+        "weapons": [
+          "han-86",
+          "patriot-xmr"
+        ],
+        "perks": [
+          "リサプライ",
+          "ボムスクアッド",
+          "バトルハーデン"
+        ],
+        "lethal": "ドリルチャージ",
+        "tactical": "スモークグレネード",
+        "field": "トロフィーシステム",
+        "reason": "投擲物対策と補充で目標維持。",
+        "alternative": "クイックフィックス"
+      },
+      {
+        "name": "突破型",
+        "weapons": [
+          "rezi-12",
+          "iso-nightshade"
+        ],
+        "perks": [
+          "クイックフィックス",
+          "ファストハンド",
+          "バトルハーデン"
+        ],
+        "lethal": "スティッキーグレネード",
+        "tactical": "フラッシュバン",
+        "field": "トロフィーシステム",
+        "reason": "近接で確保地点を掃討。",
+        "alternative": "コンカッショングレネード"
+      },
+      {
+        "name": "万能型",
+        "weapons": [
+          "m4",
+          "han-86"
+        ],
+        "perks": [
+          "クイックフィックス",
+          "ボムスクアッド",
+          "バトルハーデン"
+        ],
+        "lethal": "フラググレネード",
+        "tactical": "スモークグレネード",
+        "field": "トロフィーシステム",
+        "reason": "B拠点の取り合いを中心に、拠点への移動と防衛を両立。",
+        "alternative": "屋内の敵にはドリルチャージ。"
+      },
+      {
+        "name": "裏取り型",
+        "weapons": [
+          "iso-nightshade",
+          "wz-55-striga"
+        ],
+        "perks": [
+          "ゴースト",
+          "ニンジャ",
+          "トラッカー"
+        ],
+        "lethal": "スティッキーグレネード",
+        "tactical": "フラッシュバン",
+        "field": "ポータブルレーダー",
+        "reason": "正面の撃ち合いを避け、B拠点に向かう敵の進路を抑える。不要な敵陣占領でリスポーンを乱さない。",
+        "alternative": "索敵より妨害対策を優先するならバトルハーデン（PERK 3）。"
+      }
+    ],
+    "sources": [
+      "modes",
+      "launch"
+    ],
+    "availability": "公式で存在確認・現在のプレイリストはゲーム内確認",
+    "updated": "2026-12-03"
+  },
+  {
+    "id": "hp",
+    "name": "ハードポイント",
+    "kind": "MP",
+    "rule": "移動する拠点の占有時間を稼ぐ。",
+    "tips": "次の拠点に早めに移動し、防衛役と入口を担当。",
+    "loadouts": [
+      {
+        "name": "拠点防衛",
+        "weapons": [
+          "warlord",
+          "rezi-12"
+        ],
+        "perks": [
+          "クイックフィックス",
+          "ボムスクアッド",
+          "バトルハーデン"
+        ],
+        "lethal": "ドリルチャージ",
+        "tactical": "フラッシュバン",
+        "field": "トロフィーシステム",
+        "reason": "腰撃ちSGと爆発対策。",
+        "alternative": "モロトフ"
+      },
+      {
+        "name": "ローテーション",
+        "weapons": [
+          "m4",
+          "csg-35"
+        ],
+        "perks": [
+          "クイックフィックス",
+          "ブラッドラッシュ",
+          "バトルハーデン"
+        ],
+        "lethal": "スティッキーグレネード",
+        "tactical": "スモークグレネード",
+        "field": "トロフィーシステム",
+        "reason": "先回りして射線を確保。",
+        "alternative": "ポータブルレーダー"
+      }
+    ],
+    "sources": [
+      "modes",
+      "launch"
+    ],
+    "availability": "公式で存在確認・現在のプレイリストはゲーム内確認",
+    "updated": "2026-12-03"
+  },
+  {
+    "id": "sd",
+    "name": "サーチ＆デストロイ",
+    "kind": "MP",
+    "rule": "攻防交代で爆弾設置・解除または敵殲滅。",
+    "tips": "リスポーンなし。人数優位を守り、足音と情報を重視。",
+    "loadouts": [
+      {
+        "name": "ステルス",
+        "weapons": [
+          "han-86",
+          "wz-55-striga"
+        ],
+        "perks": [
+          "ゴースト",
+          "ニンジャ",
+          "トラッカー"
+        ],
+        "lethal": "ドリルチャージ",
+        "tactical": "スモークグレネード",
+        "field": "ポータブルレーダー",
+        "reason": "索敵と隠密を優先。",
+        "alternative": "バトルハーデン"
+      },
+      {
+        "name": "攻撃支援",
+        "weapons": [
+          "patriot-xmr",
+          "hyeon-burst"
+        ],
+        "perks": [
+          "ハイアラート",
+          "ボムスクアッド",
+          "バトルハーデン"
+        ],
+        "lethal": "スティッキーグレネード",
+        "tactical": "フラッシュバン",
+        "field": "トロフィーシステム",
+        "reason": "入口の妨害に強い。",
+        "alternative": "コンカッション"
+      }
+    ],
+    "sources": [
+      "modes",
+      "launch"
+    ],
+    "availability": "公式で存在確認・現在のプレイリストはゲーム内確認",
+    "updated": "2026-12-03"
+  },
+  {
+    "id": "kc",
+    "name": "キルコンファーム",
+    "kind": "MP",
+    "rule": "敵タグを回収し、味方タグを回収して敵の加点を阻む。",
+    "tips": "タグの周辺を確認してから回収。",
+    "loadouts": [
+      {
+        "name": "回収型",
+        "weapons": [
+          "iso-nightshade",
+          "csg-35"
+        ],
+        "perks": [
+          "クイックフィックス",
+          "ブラッドラッシュ",
+          "バトルハーデン"
+        ],
+        "lethal": "スティッキーグレネード",
+        "tactical": "スモークグレネード",
+        "field": "トロフィーシステム",
+        "reason": "移動と回収を優先。",
+        "alternative": "スティム"
+      }
+    ],
+    "sources": [
+      "modes",
+      "launch"
+    ],
+    "availability": "公式で存在確認・現在のプレイリストはゲーム内確認",
+    "updated": "2026-12-03"
+  },
+  {
+    "id": "inflation",
+    "name": "インフレーション",
+    "kind": "MP",
+    "rule": "敵撃破でキャッシュ獲得。保有額の多いHVTは位置公開、死亡で落とす。終盤は倍率上昇し、終了時のチーム保有額が勝敗を決める。",
+    "tips": "キル数だけで判断せず、味方HVT護衛・敵HVT回収・終盤生存を優先。",
+    "loadouts": [
+      {
+        "name": "資金防衛",
+        "weapons": [
+          "m4",
+          "han-86"
+        ],
+        "perks": [
+          "ハイアラート",
+          "ボムスクアッド",
+          "バトルハーデン"
+        ],
+        "lethal": "フラググレネード",
+        "tactical": "スモークグレネード",
+        "field": "ポータブルレーダー",
+        "reason": "HVT時の危険察知と撤退。",
+        "alternative": "トロフィーシステム"
+      },
+      {
+        "name": "HVT追撃",
+        "weapons": [
+          "iso-nightshade",
+          "wz-55-striga"
+        ],
+        "perks": [
+          "クイックフィックス",
+          "ファストハンド",
+          "トラッカー"
+        ],
+        "lethal": "スティッキーグレネード",
+        "tactical": "フラッシュバン",
+        "field": "ポータブルレーダー",
+        "reason": "タグではなく資金の争奪を意識。",
+        "alternative": "ニンジャ"
+      },
+      {
+        "name": "HVT護衛型",
+        "weapons": [
+          "han-86",
+          "patriot-xmr"
+        ],
+        "perks": [
+          "リサプライ",
+          "ボムスクアッド",
+          "バトルハーデン"
+        ],
+        "lethal": "フラググレネード",
+        "tactical": "スモークグレネード",
+        "field": "トロフィーシステム",
+        "reason": "味方HVTと別の角度から敵を迎撃。資金を持った味方が安全に退避できるようにする。",
+        "alternative": "索敵を優先するならポータブルレーダー。"
+      },
+      {
+        "name": "生存・回収型",
+        "weapons": [
+          "m4",
+          "iso-nightshade"
+        ],
+        "perks": [
+          "クイックフィックス",
+          "ブラッドラッシュ",
+          "バトルハーデン"
+        ],
+        "lethal": "スティッキーグレネード",
+        "tactical": "スモークグレネード",
+        "field": "ポータブルレーダー",
+        "reason": "敵が落とした資金を安全に回収し、終盤は無理な追撃を控える。",
+        "alternative": "回復を重視するならスティム。"
+      }
+    ],
+    "sources": [
+      "modes",
+      "launch"
+    ],
+    "availability": "公式で存在確認・現在のプレイリストはゲーム内確認",
+    "updated": "2026-12-03"
+  },
+  {
+    "id": "counter",
+    "name": "カウンターアタック",
+    "kind": "MP",
+    "rule": "敵通信施設への爆破を狙う新モード。",
+    "tips": "リスポーン・装備制限の詳細はプレイリスト内ルールを確認。",
+    "loadouts": [],
+    "sources": [
+      "reload"
+    ],
+    "availability": "発表済み・詳細調査中",
+    "updated": "2026-12-03"
+  },
+  {
+    "id": "dmzpve",
+    "name": "DMZ PvE（Neutral）",
+    "kind": "DMZ",
+    "rule": "ハジンの対人戦闘禁止ロビー。ストーリー任務、Dynamic Ops、Free Roam。X01に移行するとPvP。",
+    "tips": "ソロ・デュオ任務に最優先。弾薬と回復を確保し、安全に脱出。",
+    "loadouts": [
+      {
+        "name": "ストーリー任務／ソロ",
+        "weapons": [
+          "han-86",
+          "m4"
+        ],
+        "perks": [
+          "MPのPick 3を流用しない。FOBで所持特性を確認"
+        ],
+        "lethal": "持込可能な所持装備から選択",
+        "tactical": "退避・回復を優先",
+        "field": "アーマーボックス",
+        "reason": "任務失敗時の損失を抑え、セキュア枠に重要品を入れる。",
+        "alternative": "医療キット・中型セキュアバックパック"
+      },
+      {
+        "name": "デュオ／ボス",
+        "weapons": [
+          "finn-lmg",
+          "pila"
+        ],
+        "perks": [
+          "FOBの特性を確認"
+        ],
+        "lethal": "対装甲用の手持ち装備",
+        "tactical": "回復支援",
+        "field": "アーマーボックス",
+        "reason": "重武器と援護を分担。デスストーカー向きの役割案。",
+        "alternative": "ARと重武器の分担"
+      }
+    ],
+    "sources": [
+      "reload",
+      "dmz"
+    ],
+    "availability": "S1 Reloadedで導入",
+    "updated": "2026-12-03"
+  },
+  {
+    "id": "dmzpvp",
+    "name": "DMZ PvP（Contested / X01）",
+    "kind": "DMZ",
+    "rule": "対人戦あり。ハジンContestedは追加報酬（XP+20%等）、X01は常にPvP。",
+    "tips": "ソロ・少人数なら交戦回避と撤退計画。デュオは片方が射線を維持しもう片方が補給。",
+    "loadouts": [
+      {
+        "name": "ソロ／デュオ生還型",
+        "weapons": [
+          "han-86",
+          "iso-nightshade"
+        ],
+        "perks": [
+          "FOB所持特性を確認"
+        ],
+        "lethal": "手持ちの攻撃装備",
+        "tactical": "退避用装備",
+        "field": "アーマーボックス",
+        "reason": "2本の距離分担とアーマー補充。高価品は必要な任務時だけ持ち込む。",
+        "alternative": "医療キット・セキュアバックパック"
+      },
+      {
+        "name": "デュオ／援護と撤退",
+        "weapons": [
+          "m4",
+          "wz-55-striga"
+        ],
+        "perks": [
+          "FOBで所持特性を確認"
+        ],
+        "lethal": "持ち込み可能な攻撃装備",
+        "tactical": "視界遮断・撤退を優先",
+        "field": "アーマーボックス",
+        "reason": "片方は中距離の援護、もう片方は建物内の警戒。敵を追うよりお互いの生還を優先する。",
+        "alternative": "医療キット。所持品・持ち込み条件に応じて調整。"
+      }
+    ],
+    "sources": [
+      "reload",
+      "dmz"
+    ],
+    "availability": "S1 Reloadedで仕様確認",
+    "updated": "2026-12-03"
+  },
+  {
+    "id": "wz",
+    "name": "Warzone（BR / Resurgence）",
+    "kind": "Warzone",
+    "rule": "生存と安全地帯移動を優先。Resurgenceの復活条件はモード設定を確認。",
+    "tips": "ARで長距離、SMGで屋内を分担。アーマーと移動ルートを確保。",
+    "loadouts": [
+      {
+        "name": "長射線＋近接",
+        "weapons": [
+          "patriot-xmr",
+          "iso-nightshade"
+        ],
+        "perks": [
+          "Deft Hands・Incognitoは契約／Ground Ops報酬候補。組合せ・効果は未照合"
+        ],
+        "lethal": "ドリルチャージ",
+        "tactical": "スモークグレネード",
+        "field": "現地拾得・購入（ロードアウト枠ではない）",
+        "reason": "長距離向けと至近向けのWZ構成を距離で分担。2本は取得状況に依存。",
+        "alternative": "Han 86 長射線型・CSG-35 近接サブ型"
+      }
+    ],
+    "sources": [
+      "wz",
+      "wzpatch",
+      "reload"
+    ],
+    "availability": "公式で存在確認・期間限定モードの開催はゲーム内確認",
+    "updated": "2026-12-03"
+  }
+]

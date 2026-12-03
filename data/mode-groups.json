@@ -1,0 +1,31 @@
+[
+  {
+    "id": "tdm",
+    "name": "チームデスマッチ",
+    "modes": [
+      "tdm"
+    ]
+  },
+  {
+    "id": "dom",
+    "name": "ドミネーション",
+    "modes": [
+      "dom"
+    ]
+  },
+  {
+    "id": "inflation",
+    "name": "インフレーション",
+    "modes": [
+      "inflation"
+    ]
+  },
+  {
+    "id": "dmz",
+    "name": "DMZ",
+    "modes": [
+      "dmzpve",
+      "dmzpvp"
+    ]
+  }
+]

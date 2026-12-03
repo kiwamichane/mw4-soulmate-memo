@@ -1,0 +1,51 @@
+[
+  {
+    "name": "総合・初心者",
+    "reason": "ADSで対応距離が広く扱いやすい候補。実測ランキングではない。",
+    "weapons": [
+      "m4",
+      "han-86",
+      "iso-nightshade",
+      "cronen-osprey"
+    ]
+  },
+  {
+    "name": "近距離",
+    "reason": "連射・近距離適性。SGは腰撃ち向きの室内限定枠。",
+    "weapons": [
+      "iso-nightshade",
+      "csg-35",
+      "rezi-12",
+      "warlord"
+    ]
+  },
+  {
+    "name": "中距離",
+    "reason": "バーストのパッチ強化とARの距離適性。",
+    "weapons": [
+      "hyeon-burst",
+      "m4",
+      "patriot-xmr",
+      "han-86"
+    ]
+  },
+  {
+    "name": "遠距離",
+    "reason": "長射線向け候補のみ。SR等の未調査武器は比較対象外。",
+    "weapons": [
+      "patriot-xmr",
+      "han-86",
+      "hyeon-burst"
+    ]
+  },
+  {
+    "name": "DMZ",
+    "reason": "生還と継戦を優先した候補。専用の実機データ未取得。",
+    "weapons": [
+      "han-86",
+      "m4",
+      "iso-nightshade",
+      "cronen-osprey"
+    ]
+  }
+]

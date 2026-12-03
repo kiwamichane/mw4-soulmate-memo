@@ -1,0 +1,497 @@
+[
+  {
+    "name": "フラッシュバン",
+    "category": "タクティカル",
+    "unlock": "Lv.4",
+    "effect": "視覚と聴覚を妨害",
+    "use": "室内突入",
+    "mode": "MP",
+    "sources": [
+      "launch"
+    ]
+  },
+  {
+    "name": "スモークグレネード",
+    "category": "タクティカル",
+    "unlock": "Lv.4",
+    "effect": "視界遮断",
+    "use": "横断・回収",
+    "mode": "MP",
+    "sources": [
+      "launch"
+    ]
+  },
+  {
+    "name": "スナップショットグレネード",
+    "category": "タクティカル",
+    "unlock": "Lv.10",
+    "effect": "周辺敵情報を共有",
+    "use": "索敵",
+    "mode": "MP",
+    "sources": [
+      "launch"
+    ]
+  },
+  {
+    "name": "コンカッショングレネード",
+    "category": "タクティカル",
+    "unlock": "Lv.15",
+    "effect": "敵の反応を鈍らせる",
+    "use": "突入",
+    "mode": "MP",
+    "sources": [
+      "launch"
+    ]
+  },
+  {
+    "name": "心拍センサー",
+    "category": "タクティカル",
+    "unlock": "Lv.23",
+    "effect": "近くの敵を表示",
+    "use": "索敵",
+    "mode": "MP",
+    "sources": [
+      "launch"
+    ]
+  },
+  {
+    "name": "ショックスティック",
+    "category": "タクティカル",
+    "unlock": "Lv.29",
+    "effect": "電撃で敵・装備を妨害",
+    "use": "防衛",
+    "mode": "MP",
+    "sources": [
+      "launch"
+    ]
+  },
+  {
+    "name": "デコイグレネード",
+    "category": "タクティカル",
+    "unlock": "Lv.42",
+    "effect": "偽の発砲・動きなどを模倣",
+    "use": "撹乱",
+    "mode": "MP",
+    "sources": [
+      "launch"
+    ]
+  },
+  {
+    "name": "スティム",
+    "category": "タクティカル",
+    "unlock": "Lv.47",
+    "effect": "回復開始を早める",
+    "use": "連戦",
+    "mode": "MP",
+    "sources": [
+      "launch"
+    ]
+  },
+  {
+    "name": "スクリーマーマイン",
+    "category": "タクティカル",
+    "unlock": "Lv.53",
+    "effect": "近接検知・動きの抑制",
+    "use": "防衛",
+    "mode": "MP",
+    "sources": [
+      "launch"
+    ]
+  },
+  {
+    "name": "フラググレネード",
+    "category": "リーサル",
+    "unlock": "Lv.4",
+    "effect": "時限爆発",
+    "use": "拠点",
+    "mode": "MP",
+    "sources": [
+      "launch"
+    ]
+  },
+  {
+    "name": "スティッキーグレネード",
+    "category": "リーサル",
+    "unlock": "Lv.4",
+    "effect": "付着して爆発",
+    "use": "突入",
+    "mode": "MP",
+    "sources": [
+      "launch"
+    ]
+  },
+  {
+    "name": "ドリルチャージ",
+    "category": "リーサル",
+    "unlock": "Lv.7",
+    "effect": "障害物の向こうへ攻撃",
+    "use": "拠点",
+    "mode": "MP",
+    "sources": [
+      "launch"
+    ]
+  },
+  {
+    "name": "センサーマイン",
+    "category": "リーサル",
+    "unlock": "Lv.13",
+    "effect": "接近で爆発",
+    "use": "防衛",
+    "mode": "MP",
+    "sources": [
+      "launch"
+    ]
+  },
+  {
+    "name": "ジップガン",
+    "category": "リーサル",
+    "unlock": "Lv.17",
+    "effect": "使い捨て近接ピストル",
+    "use": "接近戦",
+    "mode": "MP",
+    "sources": [
+      "launch"
+    ]
+  },
+  {
+    "name": "トリップワイヤー",
+    "category": "リーサル",
+    "unlock": "Lv.22",
+    "effect": "ワイヤーの爆発トラップ",
+    "use": "防衛",
+    "mode": "MP",
+    "sources": [
+      "launch"
+    ]
+  },
+  {
+    "name": "テルミット",
+    "category": "リーサル",
+    "unlock": "Lv.26",
+    "effect": "重装甲への焼夷攻撃",
+    "use": "対車両",
+    "mode": "MP",
+    "sources": [
+      "launch"
+    ]
+  },
+  {
+    "name": "モロトフ",
+    "category": "リーサル",
+    "unlock": "Lv.28",
+    "effect": "燃焼エリアを作る",
+    "use": "封鎖",
+    "mode": "MP",
+    "sources": [
+      "launch"
+    ]
+  },
+  {
+    "name": "クレイモア",
+    "category": "リーサル",
+    "unlock": "Lv.37",
+    "effect": "近接爆発地雷",
+    "use": "防衛",
+    "mode": "MP",
+    "sources": [
+      "launch"
+    ]
+  },
+  {
+    "name": "C4",
+    "category": "リーサル",
+    "unlock": "Lv.43",
+    "effect": "遠隔起爆爆薬",
+    "use": "防衛",
+    "mode": "MP",
+    "sources": [
+      "launch"
+    ]
+  },
+  {
+    "name": "投げナイフ",
+    "category": "リーサル",
+    "unlock": "Lv.49",
+    "effect": "回収可能な投擲武器",
+    "use": "接近戦",
+    "mode": "MP",
+    "sources": [
+      "launch"
+    ]
+  },
+  {
+    "name": "ポータブルレーダー",
+    "category": "フィールドアップグレード",
+    "unlock": "Lv.4",
+    "effect": "周囲の敵を探知",
+    "use": "防衛",
+    "mode": "MP",
+    "sources": [
+      "launch"
+    ]
+  },
+  {
+    "name": "DDOS",
+    "category": "フィールドアップグレード",
+    "unlock": "Lv.4",
+    "effect": "電子装備を妨害",
+    "use": "突入",
+    "mode": "MP",
+    "sources": [
+      "launch"
+    ]
+  },
+  {
+    "name": "ミューニションボックス",
+    "category": "フィールドアップグレード",
+    "unlock": "Lv.6",
+    "effect": "弾薬・装備補給",
+    "use": "継戦",
+    "mode": "MP",
+    "sources": [
+      "launch"
+    ]
+  },
+  {
+    "name": "SAM エアバーストターレット",
+    "category": "フィールドアップグレード",
+    "unlock": "Lv.8",
+    "effect": "対空防衛",
+    "use": "防衛",
+    "mode": "MP",
+    "sources": [
+      "launch"
+    ]
+  },
+  {
+    "name": "ライオットシールド",
+    "category": "フィールドアップグレード",
+    "unlock": "Lv.11",
+    "effect": "設置型の遮蔽",
+    "use": "目標",
+    "mode": "MP",
+    "sources": [
+      "launch"
+    ]
+  },
+  {
+    "name": "トロフィーシステム",
+    "category": "フィールドアップグレード",
+    "unlock": "Lv.14",
+    "effect": "飛来物の迎撃",
+    "use": "拠点",
+    "mode": "MP",
+    "sources": [
+      "launch"
+    ]
+  },
+  {
+    "name": "シーカードローン",
+    "category": "フィールドアップグレード",
+    "unlock": "Lv.19",
+    "effect": "周辺の敵を探索",
+    "use": "索敵",
+    "mode": "MP",
+    "sources": [
+      "launch"
+    ]
+  },
+  {
+    "name": "膨張式デコイ",
+    "category": "フィールドアップグレード",
+    "unlock": "Lv.25",
+    "effect": "偽標的を設置",
+    "use": "撹乱",
+    "mode": "MP",
+    "sources": [
+      "launch"
+    ]
+  },
+  {
+    "name": "スモークウォール",
+    "category": "フィールドアップグレード",
+    "unlock": "Lv.29",
+    "effect": "長い煙幕を展開",
+    "use": "横断",
+    "mode": "MP",
+    "sources": [
+      "launch"
+    ]
+  },
+  {
+    "name": "リーコンドローン",
+    "category": "フィールドアップグレード",
+    "unlock": "Lv.33",
+    "effect": "敵をマーク",
+    "use": "索敵",
+    "mode": "MP",
+    "sources": [
+      "launch"
+    ]
+  },
+  {
+    "name": "レイザーワイヤートラップ",
+    "category": "フィールドアップグレード",
+    "unlock": "Lv.41",
+    "effect": "敵を拘束する罠",
+    "use": "防衛",
+    "mode": "MP",
+    "sources": [
+      "launch"
+    ]
+  },
+  {
+    "name": "戦術マーカー",
+    "category": "フィールドアップグレード",
+    "unlock": "Lv.45",
+    "effect": "次の復活地点指定",
+    "use": "リスポーン",
+    "mode": "MP",
+    "sources": [
+      "launch"
+    ]
+  },
+  {
+    "name": "スペシャリスト",
+    "category": "追加システム",
+    "unlock": "S1 Reloaded",
+    "effect": "キルストリークに代わり撃破で追加PERK獲得。死亡でリセット。",
+    "use": "連続キル",
+    "mode": "MP",
+    "sources": [
+      "patch"
+    ]
+  },
+  {
+    "name": "アーマーボックス",
+    "category": "DMZ装備",
+    "unlock": "FOB・戦利品・報酬等（個別入手条件要確認）",
+    "effect": "プレート補給",
+    "use": "長い出撃",
+    "mode": "DMZ",
+    "sources": [
+      "dmz",
+      "reload"
+    ]
+  },
+  {
+    "name": "医療キット",
+    "category": "DMZ装備",
+    "unlock": "FOB・戦利品・報酬等（個別入手条件要確認）",
+    "effect": "回復・医療用の携行候補",
+    "use": "任務",
+    "mode": "DMZ",
+    "sources": [
+      "dmz",
+      "reload"
+    ]
+  },
+  {
+    "name": "中型セキュアバックパック",
+    "category": "DMZ装備",
+    "unlock": "FOB・戦利品・報酬等（個別入手条件要確認）",
+    "effect": "セキュア枠を持つバックパック",
+    "use": "重要アイテム保護",
+    "mode": "DMZ",
+    "sources": [
+      "dmz",
+      "reload"
+    ]
+  },
+  {
+    "name": "3プレートバリスティックジェルベスト",
+    "category": "DMZ装備",
+    "unlock": "FOB・戦利品・報酬等（個別入手条件要確認）",
+    "effect": "アーマー用ベスト",
+    "use": "高リスク任務",
+    "mode": "DMZ",
+    "sources": [
+      "dmz",
+      "reload"
+    ]
+  },
+  {
+    "name": "大型武器バックパック",
+    "category": "DMZ装備",
+    "unlock": "FOB・戦利品・報酬等（個別入手条件要確認）",
+    "effect": "武器用の収納を増やす",
+    "use": "収集",
+    "mode": "DMZ",
+    "sources": [
+      "dmz",
+      "reload"
+    ]
+  },
+  {
+    "name": "スモークグレネード",
+    "category": "Warzone装備・PERK",
+    "unlock": "ロードアウト／拾得（PERKは報酬）",
+    "effect": "視界遮断",
+    "use": "移動",
+    "mode": "Warzone",
+    "sources": [
+      "wz",
+      "wzpatch"
+    ]
+  },
+  {
+    "name": "スティッキーグレネード",
+    "category": "Warzone装備・PERK",
+    "unlock": "ロードアウト／拾得（PERKは報酬）",
+    "effect": "付着爆発",
+    "use": "遮蔽",
+    "mode": "Warzone",
+    "sources": [
+      "wz",
+      "wzpatch"
+    ]
+  },
+  {
+    "name": "フラッシュバン",
+    "category": "Warzone装備・PERK",
+    "unlock": "ロードアウト／拾得（PERKは報酬）",
+    "effect": "視覚妨害",
+    "use": "突入",
+    "mode": "Warzone",
+    "sources": [
+      "wz",
+      "wzpatch"
+    ]
+  },
+  {
+    "name": "ドリルチャージ",
+    "category": "Warzone装備・PERK",
+    "unlock": "ロードアウト／拾得（PERKは報酬）",
+    "effect": "遮蔽の裏を攻撃",
+    "use": "建物",
+    "mode": "Warzone",
+    "sources": [
+      "wz",
+      "wzpatch"
+    ]
+  },
+  {
+    "name": "Deft Hands",
+    "category": "Warzone装備・PERK",
+    "unlock": "ロードアウト／拾得（PERKは報酬）",
+    "effect": "契約・Ground Ops報酬に追加。個別効果は未照合",
+    "use": "拾得候補",
+    "mode": "Warzone",
+    "sources": [
+      "wz",
+      "wzpatch"
+    ]
+  },
+  {
+    "name": "Incognito",
+    "category": "Warzone装備・PERK",
+    "unlock": "ロードアウト／拾得（PERKは報酬）",
+    "effect": "契約・Ground Ops報酬に追加。個別効果は未照合",
+    "use": "拾得候補",
+    "mode": "Warzone",
+    "sources": [
+      "wz",
+      "wzpatch"
+    ]
+  }
+]
