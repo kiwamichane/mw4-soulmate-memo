@@ -34,11 +34,94 @@ function ttkPanel(w) {
  return title+conditions+'<p class="ttk-range">最大ダメージ射程：0〜'+(d.approxRange?'約 ':'')+esc(d.range)+' m'+(d.rpm?'　／　'+d.rpm+' RPM':'')+'</p><div class="ttk-stats">'+metric('理論最短TTK',d.max,d.best)+metric('最低ダメージ部位TTK',d.min,d.worst)+'</div><p class="ttk-foot">全弾命中・初弾からキルまで。ADS・弾着・発射前遅延は含めない。'+(d.delay?'発射前遅延：'+d.delay+' ms（別途）。':'')+' 掲載値は公開資料からの試算・実機未検証。'+(d.note?' '+esc(d.note):'')+'</p>'+foot+'</section>';
 }
 
+
+// Replace browser-native popups with an accessible, shared-style selection dialog.
+// The native select remains the underlying value/option model and fallback.
+function createCustomSelect(select, label) {
+ const dialog=document.createElement('dialog');
+ if(typeof dialog.showModal!=='function') return {refresh(){}};
+ const root=document.createElement('div');
+ root.className='custom-select'+(select.id==='mobile-weapon'?' custom-select-mobile':'');
+ const trigger=document.createElement('button');
+ trigger.type='button';trigger.className='custom-select-trigger';
+ trigger.setAttribute('aria-haspopup','dialog');trigger.setAttribute('aria-expanded','false');
+ trigger.setAttribute('aria-controls',select.id+'-dialog');
+ const valueText=document.createElement('span');valueText.className='custom-select-value';
+ const arrow=document.createElement('span');arrow.className='custom-select-arrow';arrow.setAttribute('aria-hidden','true');arrow.textContent='▾';
+ trigger.append(valueText,arrow);root.append(trigger);select.after(root);
+ dialog.className='custom-select-dialog';dialog.id=select.id+'-dialog';
+ dialog.setAttribute('aria-labelledby',dialog.id+'-title');
+ dialog.innerHTML='<div class="selection-frame"><header class="selection-head"><div><p class="selection-kicker">WEAPON SELECT</p><h2 id="'+esc(dialog.id)+'-title">'+esc(label)+'</h2></div><button class="selection-close" type="button" aria-label="閉じる">×</button></header><div class="selection-body"></div><footer class="selection-foot">選択すると表示が切り替わります</footer></div>';
+ document.body.append(dialog);
+ const body=dialog.querySelector('.selection-body'), closeButton=dialog.querySelector('.selection-close');
+ let optionButtons=[];
+ function refresh() {
+  const option=select.selectedOptions[0];
+  valueText.textContent=option?option.textContent:'該当なし';
+  trigger.disabled=select.disabled||!select.options.length;
+  trigger.setAttribute('aria-label',label+'：'+valueText.textContent);
+ }
+ function addOption(option,parent) {
+  if(option.disabled) return;
+  const button=document.createElement('button');button.type='button';button.className='selection-option';
+  const active=option.value===select.value;
+  button.setAttribute('aria-pressed',String(active));
+  const name=document.createElement('span');name.textContent=option.textContent;
+  const mark=document.createElement('span');mark.className='selection-mark';mark.setAttribute('aria-hidden','true');mark.textContent=active?'✓':'›';
+  button.append(name,mark);
+  button.addEventListener('click',()=>{
+   const changed=select.value!==option.value;
+   select.value=option.value;dialog.close();
+   if(changed) select.dispatchEvent(new Event('change',{bubbles:true}));
+   refresh();
+  });
+  parent.append(button);optionButtons.push(button);
+ }
+ function open() {
+  if(trigger.disabled||dialog.open) return;
+  body.replaceChildren();optionButtons=[];
+  for(const child of select.children) {
+   if(child.tagName==='OPTGROUP') {
+    if(child.disabled) continue;
+    const group=document.createElement('section');group.className='selection-group';
+    const title=document.createElement('h3');title.textContent=child.label;group.append(title);
+    const options=document.createElement('div');options.className='selection-options';group.append(options);
+    for(const option of child.children) if(option.tagName==='OPTION') addOption(option,options);
+    if(options.childElementCount) body.append(group);
+   } else if(child.tagName==='OPTION') addOption(child,body);
+  }
+  if(!optionButtons.length) return;
+  dialog.showModal();trigger.setAttribute('aria-expanded','true');
+  const active=optionButtons.find(b=>b.getAttribute('aria-pressed')==='true')||optionButtons[0];
+  active.focus({preventScroll:true});active.scrollIntoView({block:'nearest'});
+ }
+ trigger.addEventListener('click',open);
+ closeButton.addEventListener('click',()=>dialog.close());
+ dialog.addEventListener('click',event=>{
+  if(event.target===dialog) {
+   const r=dialog.getBoundingClientRect();
+   if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom) dialog.close();
+  }
+ });
+ dialog.addEventListener('close',()=>{trigger.setAttribute('aria-expanded','false');if(!trigger.disabled&&trigger.getClientRects().length)trigger.focus();});
+ dialog.addEventListener('keydown',event=>{
+  const i=optionButtons.indexOf(document.activeElement);
+  if(i<0||!['ArrowDown','ArrowUp','ArrowRight','ArrowLeft','Home','End'].includes(event.key)) return;
+  event.preventDefault();
+  const next=event.key==='Home'?0:event.key==='End'?optionButtons.length-1:
+   (i+(['ArrowDown','ArrowRight'].includes(event.key)?1:-1)+optionButtons.length)%optionButtons.length;
+  optionButtons[next].focus();
+ });
+ select.hidden=true;refresh();
+ return {refresh};
+}
+
 function weaponPage() {
  const category = $('#category'), search = $('#search'), list = $('#weapon-list'), mobile = $('#mobile-weapon'), detail = $('#weapon-detail');
  const params = new URLSearchParams(location.search);
  let selected = weapons[params.get('id')] || weapons.m4 || Object.values(weapons)[0], currentBuild = params.get('build');
  category.insertAdjacentHTML('beforeend', Object.entries(categories).map(([id,name])=>'<option value="'+esc(id)+'">'+esc(name)+'</option>').join(''));
+ const categoryUI=createCustomSelect(category,'武器種を選択'), mobileUI=createCustomSelect(mobile,'武器を選択');
  function syncUrl() {
   const url = new URL(location.href);
   url.search = '';
@@ -73,10 +156,11 @@ function weaponPage() {
   (w.builds.length?'<div class="tabs" role="group" aria-label="カスタムの切替">'+w.builds.map(b=>'<button type="button" class="tab" data-build="'+esc(b.id)+'">'+esc(b.type==='推奨'?'おすすめ':b.type==='特化'?b.name:b.type)+'</button>').join('')+'</div><div id="build-detail"></div>':(w.fixed?'<p class="empty">固定装備：アタッチメント・エイペックスなし</p><h4 class="subheading">立ち回り</h4><p>'+esc(w.usage)+'</p>':'<p class="empty">この武器のカスタムは準備中です。</p>')+references(w.sources));
   if(w.builds.length) {detail.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>showBuild(b.dataset.build)));showBuild(currentBuild);}
   else syncUrl();
-  mobile.value=w.id;
+  mobile.value=w.id;mobileUI.refresh();
   list.querySelectorAll('.weapon-row').forEach(button=>{const active=button.dataset.id===w.id;button.classList.toggle('selected',active);button.setAttribute('aria-pressed',String(active));});
  }
  function filter() {
+  categoryUI.refresh();
   const query=normalize(search.value);
   const filtered=Object.values(weapons).filter(w=>(!category.value||w.category===category.value)&&(!query||normalize([w.name,w.english,...w.aliases].join(' ')).includes(query)));
   $('#count').textContent=filtered.length+'件';
@@ -87,7 +171,7 @@ function weaponPage() {
   mobile.innerHTML=Object.entries(categories).map(([id,name])=>{
    const rows=filtered.filter(w=>w.category===id);return rows.length?'<optgroup label="'+esc(name)+'">'+rows.map(w=>'<option value="'+esc(w.id)+'">'+esc(w.name)+(w.builds.length?'':w.fixed?'（固定装備）':'（準備中）')+'</option>').join('')+'</optgroup>':'';
   }).join('');
-  mobile.disabled=!filtered.length;
+  mobile.disabled=!filtered.length;mobileUI.refresh();
   if(!filtered.length){list.innerHTML='<p class="muted">該当なし</p>';detail.innerHTML='<p class="empty">該当する武器が見つかりません。</p>';return;}
   list.querySelectorAll('.weapon-row').forEach(b=>b.addEventListener('click',()=>showWeapon(weapons[b.dataset.id])));
   const next=filtered.find(w=>w.id===selected.id)||filtered[0];

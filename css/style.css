@@ -93,3 +93,36 @@ tbody tr{background:var(--panel)}tbody tr:nth-child(even){background:#f7f7f7}
 .ttk-card a:focus-visible{outline:2px solid #245d91}
 @media(max-width:760px){#weapon-detail{padding:14px}.brand{font-size:21px}.ttk-card{padding:12px}.ttk-stats{gap:8px}.ttk-stats strong{font-size:24px}}
 @media(max-width:400px){.ttk-stats{grid-template-columns:1fr}.ttk-stats strong{font-size:26px}}
+
+
+/* Custom selects: quiet closed state, ornate black-and-gold selection dialog */
+.weapon-picker select[hidden]{display:none!important}
+.custom-select{min-width:0;width:100%;margin:0 0 9px}
+.custom-select-mobile{display:none}
+.custom-select-trigger{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;min-height:42px;border:1px solid var(--line);background:var(--field);color:var(--text);border-radius:2px;padding:8px 11px;text-align:left;font-size:13px}
+.custom-select-trigger:hover:not(:disabled){border-color:var(--accent);background:var(--hover)}
+.custom-select-trigger:disabled{opacity:.55;cursor:not-allowed}
+.custom-select-value{min-width:0;overflow-wrap:anywhere}
+.custom-select-arrow{flex:0 0 auto;color:var(--accent);font-size:14px}
+.custom-select-dialog{box-sizing:border-box;width:min(580px,calc(100% - 28px));max-width:none;max-height:calc(100% - 28px);margin:auto;padding:5px;border:2px solid #ae8637;border-radius:4px;background:linear-gradient(135deg,#f2d48b,#6c4b1c 40%,#c8a05a 75%,#f2d48b);color:#f5edd9;color-scheme:dark;box-shadow:0 0 0 1px #493618,0 16px 50px #0008;overflow:hidden}
+.custom-select-dialog::backdrop{background:#17130eae}
+.selection-frame{display:flex;flex-direction:column;max-height:calc(100vh - 42px);max-height:calc(100dvh - 42px);min-height:0;overflow:hidden;background:#1c1915;border:1px solid #6f542e}
+.selection-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 20px 14px;background:linear-gradient(100deg,#251c12,#392919 55%,#1c1814);border-bottom:1px solid #b18b45}
+.selection-kicker{margin:0 0 3px;color:#d8b77a;font:600 11px/1.35 Arial,sans-serif;letter-spacing:.2em}
+.selection-head h2{margin:0;color:#f8e6b9;font:700 22px/1.4 "Meiryo","Yu Gothic",sans-serif}
+.selection-close{flex:none;width:42px;height:42px;display:grid;place-items:center;border:1px solid #8b6a35;background:#211b14;color:#f8e6b9;font:400 25px/1 Arial,sans-serif;border-radius:2px}
+.selection-close:hover{background:#48331c}
+.selection-body{min-height:0;overflow:auto;overscroll-behavior:contain;padding:12px 16px 18px;scrollbar-color:#a88a48 #251d14;display:flex;flex-direction:column;gap:7px}
+.selection-group:not(:first-child){margin-top:10px}
+.selection-group h3{margin:0 0 7px;padding:6px 2px;border-bottom:1px solid #66502c;color:#e0be80;font-size:12px;letter-spacing:.055em;font-weight:600}
+.selection-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.selection-option{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:45px;padding:9px 12px;text-align:left;border:1px solid #7f653a;background:#28231b;color:#f4ead8;border-radius:2px;font-size:14px;line-height:1.45}
+.selection-option span:first-child{min-width:0;overflow-wrap:anywhere}
+.selection-mark{flex:none;color:#d8b77a;font-weight:700}
+.selection-option:hover,.selection-option:focus-visible{border-color:#efd598;background:#473821;color:#fff5dc}
+.selection-option[aria-pressed="true"]{border-color:#f0d38f;background:linear-gradient(110deg,#705020,#493719);color:#fff5d8;font-weight:700}
+.custom-select-dialog button:focus-visible{outline:2px solid #ffda91;outline-offset:2px}
+.selection-foot{border-top:1px solid #70542b;background:#241c12;padding:10px 16px;color:#dfc69b;font-size:12px;text-align:center}
+@media(max-width:760px){.custom-select{margin:0}.custom-select-mobile{display:block;grid-column:1/-1}.selection-head{padding:14px 15px}.selection-body{padding:10px 12px 14px}}
+@media(max-width:420px){.selection-options{grid-template-columns:1fr}.selection-head h2{font-size:19px}.selection-option{font-size:13px}}
+@media(max-height:420px){.selection-head{padding:8px 12px}.selection-foot{padding:5px 10px}}
