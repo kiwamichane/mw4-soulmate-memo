@@ -37,11 +37,13 @@ function ttkPanel(w) {
 
 // Replace browser-native popups with an accessible, shared-style selection dialog.
 // The native select remains the underlying value/option model and fallback.
+
 function createCustomSelect(select, label) {
  const dialog=document.createElement('dialog');
  if(typeof dialog.showModal!=='function') return {refresh(){}};
+ const searchable=select.id==='mobile-weapon';
  const root=document.createElement('div');
- root.className='custom-select'+(select.id==='mobile-weapon'?' custom-select-mobile':'');
+ root.className='custom-select'+(searchable?' custom-select-mobile':'');
  const trigger=document.createElement('button');
  trigger.type='button';trigger.className='custom-select-trigger';
  trigger.setAttribute('aria-haspopup','dialog');trigger.setAttribute('aria-expanded','false');
@@ -51,9 +53,12 @@ function createCustomSelect(select, label) {
  trigger.append(valueText,arrow);root.append(trigger);select.after(root);
  dialog.className='custom-select-dialog';dialog.id=select.id+'-dialog';
  dialog.setAttribute('aria-labelledby',dialog.id+'-title');
- dialog.innerHTML='<div class="selection-frame"><header class="selection-head"><div><p class="selection-kicker">WEAPON SELECT</p><h2 id="'+esc(dialog.id)+'-title">'+esc(label)+'</h2></div><button class="selection-close" type="button" aria-label="閉じる">×</button></header><div class="selection-body"></div><footer class="selection-foot">選択すると表示が切り替わります</footer></div>';
+ dialog.setAttribute('closedby','any');
+ dialog.innerHTML='<div class="selection-frame"><header class="selection-head"><div><p class="selection-kicker">MW4 / '+(searchable?'WEAPONS':'CATEGORY')+'</p><h2 id="'+esc(dialog.id)+'-title">'+esc(label)+'</h2></div><button class="selection-close" type="button" aria-label="閉じる">×</button></header>'+
+ (searchable?'<div class="selection-search"><label class="sr-only" for="'+esc(dialog.id)+'-search">武器を検索</label><input id="'+esc(dialog.id)+'-search" type="search" placeholder="武器名・設計図名で検索" autocomplete="off"></div>':'')+
+ '<div class="selection-status" role="status" aria-live="polite"></div><div class="selection-body" role="group" aria-label="選択肢"></div><footer class="selection-foot"><span>選択すると表示が切り替わります</span><span class="keyboard-hint">↑ ↓ · Enter · Esc</span></footer></div>';
  document.body.append(dialog);
- const body=dialog.querySelector('.selection-body'), closeButton=dialog.querySelector('.selection-close');
+ const body=dialog.querySelector('.selection-body'), closeButton=dialog.querySelector('.selection-close'), query=dialog.querySelector('.selection-search input'), status=dialog.querySelector('.selection-status');
  let optionButtons=[];
  function refresh() {
   const option=select.selectedOptions[0];
@@ -61,56 +66,73 @@ function createCustomSelect(select, label) {
   trigger.disabled=select.disabled||!select.options.length;
   trigger.setAttribute('aria-label',label+'：'+valueText.textContent);
  }
- function addOption(option,parent) {
-  if(option.disabled) return;
-  const button=document.createElement('button');button.type='button';button.className='selection-option';
-  const active=option.value===select.value;
-  button.setAttribute('aria-pressed',String(active));
-  const name=document.createElement('span');name.textContent=option.textContent;
-  const mark=document.createElement('span');mark.className='selection-mark';mark.setAttribute('aria-hidden','true');mark.textContent=active?'✓':'›';
-  button.append(name,mark);
-  button.addEventListener('click',()=>{
-   const changed=select.value!==option.value;
-   select.value=option.value;dialog.close();
-   if(changed) select.dispatchEvent(new Event('change',{bubbles:true}));
-   refresh();
-  });
-  parent.append(button);optionButtons.push(button);
+ function focusOption(button) {
+  if(!button)return;
+  optionButtons.forEach(b=>b.tabIndex=b===button?0:-1);
+  button.focus({preventScroll:true});button.scrollIntoView({block:'nearest',inline:'nearest'});
  }
- function open() {
-  if(trigger.disabled||dialog.open) return;
+ function renderOptions() {
+  const term=normalize(query?.value||'');
   body.replaceChildren();optionButtons=[];
+  function addOption(option,parent) {
+   if(option.disabled||(term&&!normalize(option.dataset.search||option.textContent).includes(term)))return;
+   const button=document.createElement('button');button.type='button';button.className='selection-option';button.tabIndex=-1;
+   const active=option.value===select.value;
+   button.setAttribute('aria-pressed',String(active));
+   const name=document.createElement('span');name.textContent=option.textContent;
+   const mark=document.createElement('span');mark.className='selection-mark';mark.setAttribute('aria-hidden','true');mark.textContent=active?'✓':'›';
+   button.append(name,mark);
+   button.addEventListener('focus',()=>{optionButtons.forEach(b=>b.tabIndex=b===button?0:-1);});
+   button.addEventListener('click',()=>{
+    const changed=select.value!==option.value;select.value=option.value;dialog.close();
+    if(changed)select.dispatchEvent(new Event('change',{bubbles:true}));
+    refresh();
+   });
+   parent.append(button);optionButtons.push(button);
+  }
   for(const child of select.children) {
    if(child.tagName==='OPTGROUP') {
-    if(child.disabled) continue;
+    if(child.disabled)continue;
     const group=document.createElement('section');group.className='selection-group';
     const title=document.createElement('h3');title.textContent=child.label;group.append(title);
     const options=document.createElement('div');options.className='selection-options';group.append(options);
-    for(const option of child.children) if(option.tagName==='OPTION') addOption(option,options);
-    if(options.childElementCount) body.append(group);
-   } else if(child.tagName==='OPTION') addOption(child,body);
+    for(const option of child.children)if(option.tagName==='OPTION')addOption(option,options);
+    if(options.childElementCount)body.append(group);
+   }else if(child.tagName==='OPTION')addOption(child,body);
   }
-  if(!optionButtons.length) return;
-  dialog.showModal();trigger.setAttribute('aria-expanded','true');
   const active=optionButtons.find(b=>b.getAttribute('aria-pressed')==='true')||optionButtons[0];
-  active.focus({preventScroll:true});active.scrollIntoView({block:'nearest'});
+  if(active)active.tabIndex=0;
+  status.textContent=optionButtons.length+'件';
+  if(!optionButtons.length){const empty=document.createElement('p');empty.className='selection-empty';empty.textContent='該当する武器が見つかりません。';body.append(empty);}
+  return active;
+ }
+ function open() {
+  if(trigger.disabled||dialog.open)return;
+  if(query)query.value='';
+  const active=renderOptions();if(!active)return;
+  active.setAttribute('autofocus','');dialog.showModal();trigger.setAttribute('aria-expanded','true');
+  active.removeAttribute('autofocus');focusOption(active);
  }
  trigger.addEventListener('click',open);
  closeButton.addEventListener('click',()=>dialog.close());
- dialog.addEventListener('click',event=>{
-  if(event.target===dialog) {
-   const r=dialog.getBoundingClientRect();
-   if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom) dialog.close();
-  }
+ if(!('closedBy' in dialog))dialog.addEventListener('click',event=>{
+  if(event.target!==dialog)return;
+  const r=dialog.getBoundingClientRect();
+  if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)dialog.close();
  });
- dialog.addEventListener('close',()=>{trigger.setAttribute('aria-expanded','false');if(!trigger.disabled&&trigger.getClientRects().length)trigger.focus();});
+ dialog.addEventListener('close',()=>trigger.setAttribute('aria-expanded','false'));
+ if(query)query.addEventListener('input',renderOptions);
  dialog.addEventListener('keydown',event=>{
+  if(!optionButtons.length)return;
+  if(query&&document.activeElement===query&&['ArrowDown','ArrowUp'].includes(event.key)){
+   event.preventDefault();focusOption(optionButtons[event.key==='ArrowDown'?0:optionButtons.length-1]);return;
+  }
   const i=optionButtons.indexOf(document.activeElement);
-  if(i<0||!['ArrowDown','ArrowUp','ArrowRight','ArrowLeft','Home','End'].includes(event.key)) return;
+  if(i<0||!['ArrowDown','ArrowUp','ArrowRight','ArrowLeft','Home','End'].includes(event.key))return;
   event.preventDefault();
   const next=event.key==='Home'?0:event.key==='End'?optionButtons.length-1:
    (i+(['ArrowDown','ArrowRight'].includes(event.key)?1:-1)+optionButtons.length)%optionButtons.length;
-  optionButtons[next].focus();
+  focusOption(optionButtons[next]);
  });
  select.hidden=true;refresh();
  return {refresh};
@@ -136,13 +158,13 @@ function weaponPage() {
   detail.querySelectorAll('.tab').forEach(button=>{
    const active=button.dataset.build===b.id;
    button.classList.toggle('active',active);
-   button.setAttribute('aria-pressed', String(active));
+   button.setAttribute('aria-selected',String(active));button.tabIndex=active?0:-1;if(active)$('#build-detail').setAttribute('aria-labelledby',button.id);
   });
   $('#build-detail').innerHTML =
   '<div class="build-heading"><h3>'+esc(b.name)+' '+(b.type==='推奨'?'<span class="tag">おすすめ</span>':'')+'</h3><p>'+esc(b.level)+' / 得意距離：'+esc(b.range)+'</p></div>'+
-  '<p class="intro">'+esc(b.concept)+'</p><h4 class="subheading">アタッチメント</h4>'+
-  '<table class="parts-table"><thead><tr><th scope="col">装備箇所</th><th scope="col">名称（英語）</th></tr></thead><tbody>'+
-  b.parts.map(part=>{const a=attachments[part.id];return '<tr><td>'+esc(a.slot)+'</td><td>'+esc(a.name)+'</td></tr>';}).join('')+'</tbody></table>'+
+  '<p class="intro">'+esc(b.concept)+'</p><h4 class="subheading" id="parts-heading">アタッチメント</h4>'+
+  '<div class="parts-wrap" role="region" aria-labelledby="parts-heading" tabindex="0"><table class="parts-table"><thead><tr><th scope="col">装備箇所</th><th scope="col">名称（英語）</th></tr></thead><tbody>'+
+  b.parts.map(part=>{const a=attachments[part.id];return '<tr><th scope="row">'+esc(a.slot)+'</th><td>'+esc(a.name)+'</td></tr>';}).join('')+'</tbody></table></div>'+
   '<div class="apex"><strong>エイペックス：'+esc(b.apex||'なし')+'</strong><p>'+esc(b.apexReason)+'</p></div>'+
   '<div class="notes"><div><h4>長所</h4><p>'+esc(b.benefit)+'</p></div><div><h4>短所</h4><p>'+esc(b.drawback)+'</p></div></div>'+
   '<h4 class="subheading">立ち回り</h4><p>'+esc(b.play)+'</p>'+
@@ -153,15 +175,19 @@ function weaponPage() {
   selected=w;currentBuild=buildId||null;
   detail.innerHTML='<div class="detail-head"><div class="category">'+esc(categories[w.category])+'</div><h2>'+esc(w.name)+'</h2><p>'+esc(w.description)+'</p><div class="meta">得意距離：'+esc(w.range)+'　／　解放：'+esc(w.unlock)+(w.aliases.length?'　／　別名・設計図：'+esc(w.aliases.join('、')):'')+'</div></div>'+
   ttkPanel(w)+
-  (w.builds.length?'<div class="tabs" role="group" aria-label="カスタムの切替">'+w.builds.map(b=>'<button type="button" class="tab" data-build="'+esc(b.id)+'">'+esc(b.type==='推奨'?'おすすめ':b.type==='特化'?b.name:b.type)+'</button>').join('')+'</div><div id="build-detail"></div>':(w.fixed?'<p class="empty">固定装備：アタッチメント・エイペックスなし</p><h4 class="subheading">立ち回り</h4><p>'+esc(w.usage)+'</p>':'<p class="empty">この武器のカスタムは準備中です。</p>')+references(w.sources));
-  if(w.builds.length) {detail.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>showBuild(b.dataset.build)));showBuild(currentBuild);}
+  (w.builds.length?'<div class="tabs" role="tablist" aria-label="カスタムの切替">'+w.builds.map(b=>'<button type="button" role="tab" class="tab" id="build-tab-'+esc(b.id)+'" aria-controls="build-detail" aria-selected="false" tabindex="-1" data-build="'+esc(b.id)+'">'+esc(b.type==='推奨'?'おすすめ':b.type==='特化'?b.name:b.type)+'</button>').join('')+'</div><div id="build-detail" role="tabpanel" tabindex="0"></div>':(w.fixed?'<p class="empty">固定装備：アタッチメント・エイペックスなし</p><h4 class="subheading">立ち回り</h4><p>'+esc(w.usage)+'</p>':'<p class="empty">この武器のカスタムは準備中です。</p>')+references(w.sources));
+  if(w.builds.length) {const tabs=[...detail.querySelectorAll('.tab')];tabs.forEach(b=>b.addEventListener('click',()=>showBuild(b.dataset.build)));detail.querySelector('.tabs').addEventListener('keydown',e=>{const i=tabs.indexOf(document.activeElement);if(i<0||!['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return;e.preventDefault();const next=e.key==='Home'?0:e.key==='End'?tabs.length-1:(i+(e.key==='ArrowRight'?1:-1)+tabs.length)%tabs.length;showBuild(tabs[next].dataset.build);tabs[next].focus();});showBuild(currentBuild);}
   else syncUrl();
+  syncSelection(w);
+ }
+ function syncSelection(w) {
   mobile.value=w.id;mobileUI.refresh();
   list.querySelectorAll('.weapon-row').forEach(button=>{const active=button.dataset.id===w.id;button.classList.toggle('selected',active);button.setAttribute('aria-pressed',String(active));});
  }
  function filter() {
   categoryUI.refresh();
   const query=normalize(search.value);
+  $('#clear-search').hidden=!search.value;
   const filtered=Object.values(weapons).filter(w=>(!category.value||w.category===category.value)&&(!query||normalize([w.name,w.english,...w.aliases].join(' ')).includes(query)));
   $('#count').textContent=filtered.length+'件';
   list.innerHTML=Object.entries(categories).map(([id,name])=>{
@@ -169,15 +195,17 @@ function weaponPage() {
    return rows.length?'<h3 class="category-label">'+esc(name)+'</h3>'+rows.map(w=>'<button type="button" class="weapon-row '+(!w.builds.length&&!w.fixed?'pending':'')+'" data-id="'+esc(w.id)+'">'+esc(w.name)+'<small>'+ (w.builds.length?w.builds.length+'構成':w.fixed?'固定装備':'準備中')+'</small></button>').join(''):'';
   }).join('');
   mobile.innerHTML=Object.entries(categories).map(([id,name])=>{
-   const rows=filtered.filter(w=>w.category===id);return rows.length?'<optgroup label="'+esc(name)+'">'+rows.map(w=>'<option value="'+esc(w.id)+'">'+esc(w.name)+(w.builds.length?'':w.fixed?'（固定装備）':'（準備中）')+'</option>').join('')+'</optgroup>':'';
+   const rows=filtered.filter(w=>w.category===id);return rows.length?'<optgroup label="'+esc(name)+'">'+rows.map(w=>'<option value="'+esc(w.id)+'" data-search="'+esc([w.name,w.english,...w.aliases].join(' '))+'">'+esc(w.name)+(w.builds.length?'':w.fixed?'（固定装備）':'（準備中）')+'</option>').join('')+'</optgroup>':'';
   }).join('');
   mobile.disabled=!filtered.length;mobileUI.refresh();
   if(!filtered.length){list.innerHTML='<p class="muted">該当なし</p>';detail.innerHTML='<p class="empty">該当する武器が見つかりません。</p>';return;}
   list.querySelectorAll('.weapon-row').forEach(b=>b.addEventListener('click',()=>showWeapon(weapons[b.dataset.id])));
   const next=filtered.find(w=>w.id===selected.id)||filtered[0];
-  showWeapon(next,next.id===selected.id?currentBuild:null);
+  if(next.id===selected.id&&detail.querySelector('.detail-head'))syncSelection(next);
+  else showWeapon(next,next.id===selected.id?currentBuild:null);
  }
  search.addEventListener('input',filter);category.addEventListener('change',filter);
+ $('#clear-search').addEventListener('click',()=>{search.value='';filter();search.focus();});
  mobile.addEventListener('change',()=>showWeapon(weapons[mobile.value]));
  filter();
 }

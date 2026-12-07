@@ -5,24 +5,27 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="COD MW4 武器別おすすめカスタム。">
 <title>MW4 ソウルメイト用メモ</title>
-<link rel="stylesheet" href="css/style.css?v=7">
-<script defer src="js/app.js?v=7"></script>
+<link rel="stylesheet" href="css/style.css?v=8">
+<script defer src="js/app.js?v=8"></script>
 </head>
 <body data-page="weapons">
+<a class="skip-link" href="#main-content">本文へ移動</a>
 <header class="site-header"><div class="shell head"><a class="brand" href="index.html">MW4 ソウルメイト用メモ</a><nav aria-label="メインメニュー"><a class="current" aria-current="page" href="index.html">武器別カスタム</a><a href="modes.html">モード別攻略</a></nav></div></header>
-<main class="shell">
+<main class="shell" id="main-content">
 <div class="page-heading"><h1>武器別おすすめカスタム</h1><p>PS5・コントローラー向け。ショットガンは腰撃ち、その他はADSを基準に選定。</p></div>
 <div class="workspace">
 <aside class="weapon-picker" aria-label="武器を選ぶ">
- <div class="picker-head"><h2>武器一覧</h2><span id="count" class="muted"></span></div>
- <label class="sr-only" for="search">武器名・設計図名</label><input id="search" type="search" placeholder="武器名・設計図名で検索">
- <label class="sr-only" for="category">武器種</label><select id="category"><option value="">すべての武器種</option></select>
+ <div class="picker-head"><h2>武器一覧</h2><span id="count" class="muted" role="status" aria-live="polite"></span></div>
+ <div class="filter-controls">
+  <div class="filter-field"><label class="filter-label" for="search">武器を検索</label><div class="search-group"><input id="search" type="search" placeholder="武器名・設計図名" autocomplete="off"><button type="button" id="clear-search" aria-label="検索をクリア" hidden>×</button></div></div>
+  <div class="filter-field"><label class="filter-label" for="category">武器種</label><select id="category"><option value="">すべての武器種</option></select></div>
+  <div class="filter-field mobile-field"><label class="filter-label" for="mobile-weapon">表示する武器</label><select id="mobile-weapon"></select></div>
+ </div>
  <div id="weapon-list" class="weapon-list"></div>
- <label class="sr-only" for="mobile-weapon">武器を選択</label><select id="mobile-weapon"></select>
 </aside>
-<section id="weapon-detail" aria-label="武器カスタム詳細"><p>読み込み中…</p></section>
+<section id="weapon-detail" aria-label="武器カスタム詳細"><p role="status">読み込み中…</p></section>
 </div>
 <noscript>JavaScriptを有効にしてください。</noscript>
 </main>
-<footer class="shell footer">MW4 ソウルメイト用メモ v7 — 非公式攻略サイト <span>掲載データ：2026/12/03・実機未検証</span></footer>
+<footer class="shell footer">MW4 ソウルメイト用メモ v8 — 非公式攻略サイト <span>掲載データ：2026/12/03・実機未検証</span></footer>
 </body></html>
