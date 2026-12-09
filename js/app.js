@@ -4,7 +4,7 @@ const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;',
 const normalize = value => String(value ?? '').normalize('NFKC').toLowerCase().replace(/[\s.\-_]/g, '');
 const categories = {AR:'アサルトライフル',SMG:'サブマシンガン',SG:'ショットガン',LMG:'ライトマシンガン',MR:'マークスマンライフル',SR:'スナイパーライフル',HG:'ハンドガン',Launcher:'ランチャー',Melee:'近接'};
 const read = async key => {
- const response = await fetch('data/' + key + '.json');
+ const response = await fetch('data/' + key + '.json?v=9');
  if (!response.ok) throw Error(key + ': ' + response.status);
  return response.json();
 };
@@ -162,7 +162,7 @@ function weaponPage() {
   });
   $('#build-detail').innerHTML =
   '<div class="build-heading"><h3>'+esc(b.name)+' '+(b.type==='推奨'?'<span class="tag">おすすめ</span>':'')+'</h3><p>'+esc(b.level)+' / 得意距離：'+esc(b.range)+'</p></div>'+
-  '<p class="intro">'+esc(b.concept)+'</p><h4 class="subheading" id="parts-heading">アタッチメント</h4>'+
+  '<p class="intro">'+esc(b.concept)+'</p><p class="meta">通常MP専用 ／ '+esc(b.status)+'</p><h4 class="subheading" id="parts-heading">アタッチメント</h4>'+
   '<div class="parts-wrap" role="region" aria-labelledby="parts-heading" tabindex="0"><table class="parts-table"><thead><tr><th scope="col">装備箇所</th><th scope="col">名称（英語）</th></tr></thead><tbody>'+
   b.parts.map(part=>{const a=attachments[part.id];return '<tr><th scope="row">'+esc(a.slot)+'</th><td>'+esc(a.name)+'</td></tr>';}).join('')+'</tbody></table></div>'+
   '<div class="apex"><strong>エイペックス：'+esc(b.apex||'なし')+'</strong><p>'+esc(b.apexReason)+'</p></div>'+
@@ -175,6 +175,7 @@ function weaponPage() {
   selected=w;currentBuild=buildId||null;
   detail.innerHTML='<div class="detail-head"><div class="category">'+esc(categories[w.category])+'</div><h2>'+esc(w.name)+'</h2><p>'+esc(w.description)+'</p><div class="meta">得意距離：'+esc(w.range)+'　／　解放：'+esc(w.unlock)+(w.aliases.length?'　／　別名・設計図：'+esc(w.aliases.join('、')):'')+'</div></div>'+
   ttkPanel(w)+
+  (w.changes?.length?'<details class="details"><summary>武器のアップデート履歴</summary><ul>'+w.changes.map(c=>'<li>'+esc(c.date)+'：'+esc(c.description)+'</li>').join('')+'</ul></details>':'')+
   (w.builds.length?'<div class="tabs" role="tablist" aria-label="カスタムの切替">'+w.builds.map(b=>'<button type="button" role="tab" class="tab" id="build-tab-'+esc(b.id)+'" aria-controls="build-detail" aria-selected="false" tabindex="-1" data-build="'+esc(b.id)+'">'+esc(b.type==='推奨'?'おすすめ':b.type==='特化'?b.name:b.type)+'</button>').join('')+'</div><div id="build-detail" role="tabpanel" tabindex="0"></div>':(w.fixed?'<p class="empty">固定装備：アタッチメント・エイペックスなし</p><h4 class="subheading">立ち回り</h4><p>'+esc(w.usage)+'</p>':'<p class="empty">この武器のカスタムは準備中です。</p>')+references(w.sources));
   if(w.builds.length) {const tabs=[...detail.querySelectorAll('.tab')];tabs.forEach(b=>b.addEventListener('click',()=>showBuild(b.dataset.build)));detail.querySelector('.tabs').addEventListener('keydown',e=>{const i=tabs.indexOf(document.activeElement);if(i<0||!['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return;e.preventDefault();const next=e.key==='Home'?0:e.key==='End'?tabs.length-1:(i+(e.key==='ArrowRight'?1:-1)+tabs.length)%tabs.length;showBuild(tabs[next].dataset.build);tabs[next].focus();});showBuild(currentBuild);}
   else syncUrl();

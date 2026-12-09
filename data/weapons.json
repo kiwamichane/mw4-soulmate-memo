@@ -23,7 +23,7 @@
         "name": "M16 バースト",
         "description": "中遠距離向けバースト化",
         "blocked": [],
-        "status": "発表済み・配信未確認"
+        "status": "イベントパス報酬・公開MP構成確認"
       }
     ],
     "aliases": [
@@ -35,7 +35,7 @@
     "availability": "ローンチ／シーズン1確認",
     "status": "カスタム掲載・実機未検証",
     "created": "2026-12-03",
-    "updated": "2026-12-03",
+    "updated": "2026-12-09",
     "season": "Season 1 Reloaded",
     "patch": "2026-12-02",
     "sources": [
@@ -96,7 +96,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 5,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "11月以前の公開構成を含む",
@@ -106,7 +106,7 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "MP: クイックフィックス / ファストハンド / バトルハーデン。SGの拠点戦はPERK 2をボムスクアッドへ。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "sight",
@@ -161,7 +161,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "11月以前の公開構成を含む",
@@ -171,131 +171,143 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "対応モードの装備ガイドを参照。Warzone・DMZのMP用PERK流用は禁止。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "hurricane",
-        "name": "ハリケーン軽量型",
+        "name": "ハリケーン軽量ADS",
         "type": "エイペックス",
-        "concept": "独自改造を活用",
-        "benefit": "連射・容量を意識",
-        "drawback": "バレル・マガジン変更不可",
-        "play": "至近に寄り過ぎず側面からADS。",
-        "range": "近〜中",
+        "concept": "通常と異なる射撃特性を利用する。",
+        "benefit": "特殊効果によって役割を変えられる。",
+        "drawback": "通常構成と扱いが異なり慣れが必要。",
+        "play": "射撃場で通常構成と比較してから使用。",
+        "range": "近〜中距離",
         "ratings": [
-          4,
-          2,
           3,
-          4,
-          4,
           3,
-          4,
+          3,
+          3,
+          3,
+          3,
+          3,
           3
         ],
         "apex": "M4 ハリケーン",
-        "apexReason": "特殊効果が目的に合うため採用。",
+        "apexReason": "特殊挙動を試す選択肢。通常構成の代替。",
         "modes": [
-          "wz",
+          "tdm",
+          "dom",
+          "hp",
           "kc"
         ],
         "parts": [
           {
             "id": "m4--zlr-type-c",
-            "reason": "照準の見やすさを優先。"
+            "reason": "サイトの特性を調整。"
           },
           {
-            "id": "m4--xrk-mil-tac-suppressor",
-            "reason": "発砲時の露見を抑える目的。射程等の代償はゲーム内で確認。"
+            "id": "m4--fss-is40",
+            "reason": "マズルの特性を調整。"
           },
           {
             "id": "m4--hurricane-grip",
-            "reason": "保持・反動対策を意識したグリップ候補。"
+            "reason": "アンダーバレルの特性を調整。"
           },
           {
-            "id": "m4--hurricane-stock",
-            "reason": "機動性・安定性の調整枠。"
+            "id": "m4--schlager-stb-grip",
+            "reason": "リアグリップの特性を調整。"
           },
           {
-            "id": "m4--sa-laz-500",
-            "reason": "近距離での照準・取り回し用の候補。発光による露見に注意。"
+            "id": "m4--no-stock",
+            "reason": "ストックの特性を調整。"
           }
         ],
-        "level": "上級者",
-        "alternative": "別構成と射撃場で比較。未確認部品は追加しない。",
-        "status": "資料照合・実機未検証",
+        "level": "中級者",
+        "alternative": "射撃場で推奨構成と比較。",
+        "status": "公開MP構成を照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
-        "sourceBuildDate": "11月以前の公開構成を含む",
+        "sourceBuildDate": "公開資料を12月9日に照合（構成作成日とは別）",
         "sources": [
-          "m4-guide",
-          "launch",
+          "m4-mp-current",
           "patch"
         ],
         "changes": [],
-        "equipment": "対応モードの装備ガイドを参照。Warzone・DMZのMP用PERK流用は禁止。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "light",
-        "name": "3枠軽量検証型",
-        "type": "機動力",
-        "concept": "余計な枠を避ける少数装備案",
-        "benefit": "基準構成から操作感を比較しやすい",
-        "drawback": "未使用枠が残る。軽量化の実測なし",
-        "play": "近中距離で移動とADSの切替を重視。",
-        "range": "近〜中",
+        "name": "M16 バースト・中距離",
+        "type": "M16バースト",
+        "concept": "M16改造で制御バーストによる中距離戦を狙う。",
+        "benefit": "通常フルオートとは異なる射撃リズム。",
+        "drawback": "近距離連戦はバースト間隔に注意。公開構成は通常4枠。",
+        "play": "先にADSし、バースト単位で撃つ。",
+        "range": "中〜遠距離",
         "ratings": [
           3,
           3,
           3,
-          4,
-          4,
-          2,
           3,
-          4
+          3,
+          3,
+          3,
+          3
         ],
-        "apex": "",
-        "apexReason": "通常の射撃特性を優先し、追加制限・挙動変更を避ける。",
+        "apex": "M16 バースト",
+        "apexReason": "特殊挙動を試す選択肢。通常構成の代替。",
         "modes": [
           "tdm",
           "dom",
-          "hp"
+          "hp",
+          "kc"
         ],
         "parts": [
           {
-            "id": "m4--ft-cannonade-7",
-            "reason": "想定距離に合わせるバレル候補。射程・取り回しの差は要確認。"
+            "id": "m4--xrk-mil-tac-suppressor",
+            "reason": "マズルの特性を調整。"
           },
           {
-            "id": "m4--schlager-stb-grip",
-            "reason": "グリップ枠で操作感を整える候補。"
+            "id": "m4--zlr-type-c",
+            "reason": "サイトの特性を調整。"
           },
           {
             "id": "m4--fss-tac90-grip",
-            "reason": "保持・反動対策を意識したグリップ候補。"
+            "reason": "アンダーバレルの特性を調整。"
+          },
+          {
+            "id": "m4--schlager-stb-grip",
+            "reason": "リアグリップの特性を調整。"
           }
         ],
         "level": "中級者",
-        "alternative": "別構成と射撃場で比較。未確認部品は追加しない。",
-        "status": "資料照合・実機未検証",
+        "alternative": "射撃場で推奨構成と比較。",
+        "status": "公開MP構成を照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
-        "sourceBuildDate": "11月以前の公開構成を含む",
+        "sourceBuildDate": "公開資料を12月9日に照合（構成作成日とは別）",
         "sources": [
-          "m4-guide",
-          "launch",
+          "m16-mp",
           "patch"
         ],
         "changes": [],
-        "equipment": "対応モードの装備ガイドを参照。Warzone・DMZのMP用PERK流用は禁止。"
+        "equipment": "通常MP：モード別攻略を参照。"
       }
     ],
-    "changes": []
+    "changes": [
+      {
+        "date": "2026-12-02",
+        "description": "M16 バースト Apex追加。イベントパス報酬。",
+        "source": "patch"
+      }
+    ],
+    "reviewed": "2026-12-07"
   },
   {
     "id": "han-86",
@@ -326,7 +338,7 @@
     "availability": "ローンチ／シーズン1確認",
     "status": "カスタム掲載・実機未検証",
     "created": "2026-12-03",
-    "updated": "2026-12-03",
+    "updated": "2026-12-09",
     "season": "Season 1 Reloaded",
     "patch": "2026-12-02",
     "sources": [
@@ -387,7 +399,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 5,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "11月以前の公開構成を含む",
@@ -397,70 +409,72 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "MP: クイックフィックス / ファストハンド / バトルハーデン。SGの拠点戦はPERK 2をボムスクアッドへ。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "range",
-        "name": "長射線・装弾型",
-        "type": "遠距離",
-        "concept": "長射線と継戦",
-        "benefit": "離れた敵を追いやすい",
-        "drawback": "接近戦に不向き",
-        "play": "高所や遮蔽から味方をカバー。",
-        "range": "中〜遠",
+        "name": "突入・機動",
+        "type": "近接ADS",
+        "concept": "移動からADSへの切り替えを意識した構成。",
+        "benefit": "側面や狭い通路から侵入しやすい。",
+        "drawback": "長い射線では命中率に注意。",
+        "play": "遮蔽物から接近してADS。",
+        "range": "近〜中距離",
         "ratings": [
           3,
-          4,
-          4,
-          2,
-          2,
-          1,
-          4,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
           3
         ],
         "apex": "",
-        "apexReason": "通常の射撃特性を優先し、追加制限・挙動変更を避ける。",
+        "apexReason": "通常の射撃特性を優先。",
         "modes": [
-          "wz"
+          "tdm",
+          "dom",
+          "hp",
+          "kc"
         ],
         "parts": [
           {
-            "id": "han-86--cronen-r808",
-            "reason": "照準の見やすさを優先。"
+            "id": "han-86--xrk-mil-tac-suppressor",
+            "reason": "マズルの特性を調整。"
           },
           {
-            "id": "han-86--fss-is300",
-            "reason": "銃口枠の候補。射撃挙動・消音の効果はゲーム内で確認。"
+            "id": "han-86--schlager-visiv-5",
+            "reason": "レーザーの特性を調整。"
           },
           {
-            "id": "han-86--hanbit-lightning-7-465mm",
-            "reason": "想定距離に合わせるバレル候補。射程・取り回しの差は要確認。"
+            "id": "han-86--zlr-type-c",
+            "reason": "サイトの特性を調整。"
+          },
+          {
+            "id": "han-86--ftac-griplord-80",
+            "reason": "リアグリップの特性を調整。"
           },
           {
             "id": "han-86--45-round-mag",
-            "reason": "装弾数を確保して再装填の頻度を抑える。"
-          },
-          {
-            "id": "han-86--5-56-nato-high-velocity",
-            "reason": "対応弾薬を採用。性能変化は詳細表示を確認。"
+            "reason": "マガジンの特性を調整。"
           }
         ],
         "level": "中級者",
-        "alternative": "別構成と射撃場で比較。未確認部品は追加しない。",
-        "status": "資料照合・実機未検証",
+        "alternative": "射撃場で推奨構成と比較。",
+        "status": "公開MP構成を照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
-        "sourceBuildDate": "11月以前の公開構成を含む",
+        "sourceBuildDate": "公開資料を12月9日に照合（構成作成日とは別）",
         "sources": [
           "han-86-guide",
-          "launch",
           "patch"
         ],
         "changes": [],
-        "equipment": "対応モードの装備ガイドを参照。Warzone・DMZのMP用PERK流用は禁止。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "mobile",
@@ -515,7 +529,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "11月以前の公開構成を含む",
@@ -525,7 +539,7 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "対応モードの装備ガイドを参照。Warzone・DMZのMP用PERK流用は禁止。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "sky",
@@ -571,7 +585,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "11月以前の公開構成を含む",
@@ -581,10 +595,11 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "対応モードの装備ガイドを参照。Warzone・DMZのMP用PERK流用は禁止。"
+        "equipment": "通常MP：モード別攻略を参照。"
       }
     ],
-    "changes": []
+    "changes": [],
+    "reviewed": "2026-12-07"
   },
   {
     "id": "hyeon-burst",
@@ -617,7 +632,7 @@
     "availability": "ローンチ／シーズン1確認",
     "status": "カスタム掲載・実機未検証",
     "created": "2026-12-03",
-    "updated": "2026-12-03",
+    "updated": "2026-12-09",
     "season": "Season 1 Reloaded",
     "patch": "2026-12-02",
     "sources": [
@@ -679,7 +694,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 5,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "11月以前の公開構成を含む",
@@ -695,76 +710,72 @@
             "source": "patch"
           }
         ],
-        "equipment": "MP: クイックフィックス / ファストハンド / バトルハーデン。SGの拠点戦はPERK 2をボムスクアッドへ。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "range",
-        "name": "長射線・大容量",
-        "type": "遠距離",
-        "concept": "離れた位置から射撃",
-        "benefit": "容量と射線を意識",
-        "drawback": "近距離の即応性が課題",
-        "play": "見通しのよい場所で先にADS。",
-        "range": "中〜遠",
+        "name": "照準・射線維持",
+        "type": "照準重視",
+        "concept": "照準の視認性を優先し射線を担当する。",
+        "benefit": "照準点を確認して追撃しやすい。",
+        "drawback": "積極的な突入には不向き。",
+        "play": "先に照準を置いて迎撃。",
+        "range": "中距離",
         "ratings": [
-          4,
-          4,
-          4,
-          2,
-          2,
-          1,
-          4,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
           3
         ],
         "apex": "",
-        "apexReason": "通常の射撃特性を優先し、追加制限・挙動変更を避ける。",
+        "apexReason": "通常の射撃特性を優先。",
         "modes": [
-          "wz"
+          "tdm",
+          "dom",
+          "hp",
+          "kc"
         ],
         "parts": [
           {
-            "id": "hyeon-burst--locus-px3-canted",
-            "reason": "照準の見やすさを優先。"
+            "id": "hyeon-burst--zlr-reverb90",
+            "reason": "マズルの特性を調整。"
           },
           {
-            "id": "hyeon-burst--fss-is300",
-            "reason": "銃口枠の候補。射撃挙動・消音の効果はゲーム内で確認。"
+            "id": "hyeon-burst--mugi-ingoem-558-8mm",
+            "reason": "バレルの特性を調整。"
           },
           {
-            "id": "hyeon-burst--mugi-seungri-0p-609mm",
-            "reason": "想定距離に合わせるバレル候補。射程・取り回しの差は要確認。"
+            "id": "hyeon-burst--hyn-meipeul",
+            "reason": "リアグリップの特性を調整。"
           },
           {
-            "id": "hyeon-burst--40-round-mag",
-            "reason": "装弾数を確保して再装填の頻度を抑える。"
+            "id": "hyeon-burst--6-8x43mm-overpressured",
+            "reason": "弾薬の特性を調整。"
           },
           {
-            "id": "hyeon-burst--6-8x43mm-high-velocity",
-            "reason": "対応弾薬を採用。性能変化は詳細表示を確認。"
+            "id": "hyeon-burst--fss-tac90-grip",
+            "reason": "アンダーバレルの特性を調整。"
           }
         ],
         "level": "中級者",
-        "alternative": "別構成と射撃場で比較。未確認部品は追加しない。",
-        "status": "資料照合・実機未検証",
+        "alternative": "射撃場で推奨構成と比較。",
+        "status": "編集提案・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
-        "sourceBuildDate": "11月以前の公開構成を含む",
+        "sourceBuildDate": "公開資料を12月9日に照合（構成作成日とは別）",
         "sources": [
           "hyeon-burst-guide",
-          "launch",
           "patch"
         ],
-        "changes": [
-          {
-            "date": "2026-12-02",
-            "description": "通常最大ダメージ距離 22.86→29.21m、最低ダメージ22→25。Hyeon Autoは最大34→31、最大距離33.53→29.97m、最低30→29。",
-            "source": "patch"
-          }
-        ],
-        "equipment": "対応モードの装備ガイドを参照。Warzone・DMZのMP用PERK流用は禁止。"
+        "changes": [],
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "hyper",
@@ -819,7 +830,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "11月以前の公開構成を含む",
@@ -835,7 +846,7 @@
             "source": "patch"
           }
         ],
-        "equipment": "対応モードの装備ガイドを参照。Warzone・DMZのMP用PERK流用は禁止。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "burst",
@@ -890,7 +901,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "11月以前の公開構成を含む",
@@ -906,7 +917,7 @@
             "source": "patch"
           }
         ],
-        "equipment": "対応モードの装備ガイドを参照。Warzone・DMZのMP用PERK流用は禁止。"
+        "equipment": "通常MP：モード別攻略を参照。"
       }
     ],
     "changes": [
@@ -915,7 +926,8 @@
         "description": "通常最大ダメージ距離 22.86→29.21m、最低ダメージ22→25。Hyeon Autoは最大34→31、最大距離33.53→29.97m、最低30→29。",
         "source": "patch"
       }
-    ]
+    ],
+    "reviewed": "2026-12-07"
   },
   {
     "id": "patriot-xmr",
@@ -944,7 +956,7 @@
     "availability": "ローンチ／シーズン1確認",
     "status": "カスタム掲載・実機未検証",
     "created": "2026-12-03",
-    "updated": "2026-12-03",
+    "updated": "2026-12-09",
     "season": "Season 1 Reloaded",
     "patch": "2026-12-02",
     "sources": [
@@ -1006,7 +1018,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 5,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "11月以前の公開構成を含む",
@@ -1022,76 +1034,72 @@
             "source": "patch"
           }
         ],
-        "equipment": "MP: クイックフィックス / ファストハンド / バトルハーデン。SGの拠点戦はPERK 2をボムスクアッドへ。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "range",
-        "name": "長射線ドラム",
-        "type": "遠距離",
-        "concept": "長射線と大容量",
-        "benefit": "遠方への継続射撃",
-        "drawback": "機動性より安定性",
-        "play": "長い通路・高所を担当。",
-        "range": "中〜遠",
+        "name": "拠点・継戦",
+        "type": "継戦能力",
+        "concept": "装弾数を確保し拠点で連戦する構成。",
+        "benefit": "リロードを挟まず複数敵に対応しやすい。",
+        "drawback": "装弾数増加による取り回しの代償に注意。",
+        "play": "遮蔽物でリロードし、味方と拠点を守る。",
+        "range": "近〜中距離",
         "ratings": [
-          4,
-          5,
           3,
-          2,
-          2,
-          1,
-          5,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
           3
         ],
         "apex": "",
-        "apexReason": "通常の射撃特性を優先し、追加制限・挙動変更を避ける。",
+        "apexReason": "通常の射撃特性を優先。",
         "modes": [
-          "wz"
+          "tdm",
+          "dom",
+          "hp",
+          "kc"
         ],
         "parts": [
           {
-            "id": "patriot-xmr--cronen-r808",
-            "reason": "照準の見やすさを優先。"
+            "id": "patriot-xmr--meiko-30cal-sp",
+            "reason": "マズルの特性を調整。"
           },
           {
-            "id": "patriot-xmr--exp-undertow-gen-2",
-            "reason": "銃口枠の候補。射撃挙動・消音の効果はゲーム内で確認。"
+            "id": "patriot-xmr--sa-laz-500",
+            "reason": "レーザーの特性を調整。"
           },
           {
-            "id": "patriot-xmr--so-898f-19",
-            "reason": "想定距離に合わせるバレル候補。射程・取り回しの差は要確認。"
+            "id": "patriot-xmr--sz-prima-4-dot",
+            "reason": "サイトの特性を調整。"
           },
           {
-            "id": "patriot-xmr--50-round-drum-mag",
-            "reason": "装弾数を確保して再装填の頻度を抑える。"
+            "id": "patriot-xmr--schlager-attack-7-grip",
+            "reason": "リアグリップの特性を調整。"
           },
           {
-            "id": "patriot-xmr--hanbit-b56t-l9",
-            "reason": "機動性・安定性の調整枠。"
+            "id": "patriot-xmr--35-round-mag",
+            "reason": "マガジンの特性を調整。"
           }
         ],
         "level": "中級者",
-        "alternative": "別構成と射撃場で比較。未確認部品は追加しない。",
-        "status": "資料照合・実機未検証",
+        "alternative": "射撃場で推奨構成と比較。",
+        "status": "公開MP構成を照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
-        "sourceBuildDate": "11月以前の公開構成を含む",
+        "sourceBuildDate": "公開資料を12月9日に照合（構成作成日とは別）",
         "sources": [
-          "patriot-xmr-guide",
-          "launch",
+          "patriot-mp",
           "patch"
         ],
-        "changes": [
-          {
-            "date": "2026-12-02",
-            "description": "MP：頭部倍率1.30→1.35。最大ダメージ30、距離35.56m、最低25は据え置き。",
-            "source": "patch"
-          }
-        ],
-        "equipment": "対応モードの装備ガイドを参照。Warzone・DMZのMP用PERK流用は禁止。"
+        "changes": [],
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "volt",
@@ -1146,7 +1154,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "11月以前の公開構成を含む",
@@ -1162,7 +1170,7 @@
             "source": "patch"
           }
         ],
-        "equipment": "対応モードの装備ガイドを参照。Warzone・DMZのMP用PERK流用は禁止。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "control",
@@ -1217,7 +1225,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "11月以前の公開構成を含む",
@@ -1233,7 +1241,7 @@
             "source": "patch"
           }
         ],
-        "equipment": "対応モードの装備ガイドを参照。Warzone・DMZのMP用PERK流用は禁止。"
+        "equipment": "通常MP：モード別攻略を参照。"
       }
     ],
     "changes": [
@@ -1242,7 +1250,8 @@
         "description": "MP：頭部倍率1.30→1.35。最大ダメージ30、距離35.56m、最低25は据え置き。",
         "source": "patch"
       }
-    ]
+    ],
+    "reviewed": "2026-12-07"
   },
   {
     "id": "iso-nightshade",
@@ -1274,7 +1283,7 @@
     "availability": "ローンチ／シーズン1確認",
     "status": "カスタム掲載・実機未検証",
     "created": "2026-12-03",
-    "updated": "2026-12-03",
+    "updated": "2026-12-09",
     "season": "Season 1 Reloaded",
     "patch": "2026-12-02",
     "sources": [
@@ -1335,7 +1344,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 5,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "11月以前の公開構成を含む",
@@ -1345,7 +1354,7 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "MP: クイックフィックス / ファストハンド / バトルハーデン。SGの拠点戦はPERK 2をボムスクアッドへ。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "trace",
@@ -1400,7 +1409,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "11月以前の公開構成を含む",
@@ -1410,7 +1419,7 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "対応モードの装備ガイドを参照。Warzone・DMZのMP用PERK流用は禁止。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "fast",
@@ -1465,7 +1474,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "11月以前の公開構成を含む",
@@ -1475,73 +1484,76 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "対応モードの装備ガイドを参照。Warzone・DMZのMP用PERK流用は禁止。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
-        "id": "wz",
-        "name": "継戦40発",
-        "type": "継戦能力",
-        "concept": "近距離サブとして継戦",
-        "benefit": "装弾数と弾速の候補",
-        "drawback": "遠射線は別武器が必要",
-        "play": "Warzoneは主武器と距離を分担。",
-        "range": "近",
+        "id": "mp-alternate",
+        "name": "突入・機動",
+        "type": "万能ADS",
+        "concept": "移動からADSへの切り替えを意識した構成。",
+        "benefit": "側面や狭い通路から侵入しやすい。",
+        "drawback": "長い射線では命中率に注意。",
+        "play": "遮蔽物から接近してADS。",
+        "range": "近〜中距離",
         "ratings": [
-          4,
-          2,
           3,
-          4,
-          4,
           3,
-          4,
-          4
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
         ],
         "apex": "",
-        "apexReason": "通常の射撃特性を優先し、追加制限・挙動変更を避ける。",
+        "apexReason": "通常の射撃特性を優先。",
         "modes": [
-          "wz"
+          "tdm",
+          "dom",
+          "hp",
+          "kc"
         ],
         "parts": [
           {
-            "id": "iso-nightshade--zlr-mag-z-9",
-            "reason": "想定距離に合わせるバレル候補。射程・取り回しの差は要確認。"
+            "id": "iso-nightshade--xrk-herder-40",
+            "reason": "マズルの特性を調整。"
           },
           {
-            "id": "iso-nightshade--40-round-mag",
-            "reason": "装弾数を確保して再装填の頻度を抑える。"
+            "id": "iso-nightshade--fss-tac90-grip",
+            "reason": "アンダーバレルの特性を調整。"
+          },
+          {
+            "id": "iso-nightshade--schlager-visiv-5",
+            "reason": "レーザーの特性を調整。"
+          },
+          {
+            "id": "iso-nightshade--zlr-carbon-900",
+            "reason": "バレルの特性を調整。"
           },
           {
             "id": "iso-nightshade--demo-stp-1",
-            "reason": "グリップ枠で操作感を整える候補。"
-          },
-          {
-            "id": "iso-nightshade--exp-g2-44-stock",
-            "reason": "機動性・安定性の調整枠。"
-          },
-          {
-            "id": "iso-nightshade--9mm-parabellum-high-velocity",
-            "reason": "対応弾薬を採用。性能変化は詳細表示を確認。"
+            "reason": "リアグリップの特性を調整。"
           }
         ],
         "level": "中級者",
-        "alternative": "別構成と射撃場で比較。未確認部品は追加しない。",
-        "status": "資料照合・実機未検証",
+        "alternative": "射撃場で推奨構成と比較。",
+        "status": "公開MP構成を照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
-        "sourceBuildDate": "11月以前の公開構成を含む",
+        "sourceBuildDate": "公開資料を12月9日に照合（構成作成日とは別）",
         "sources": [
           "iso-nightshade-guide",
-          "launch",
           "patch"
         ],
         "changes": [],
-        "equipment": "対応モードの装備ガイドを参照。Warzone・DMZのMP用PERK流用は禁止。"
+        "equipment": "通常MP：モード別攻略を参照。"
       }
     ],
-    "changes": []
+    "changes": [],
+    "reviewed": "2026-12-07"
   },
   {
     "id": "wz-55-striga",
@@ -1574,7 +1586,7 @@
     "availability": "ローンチ／シーズン1確認",
     "status": "カスタム掲載・実機未検証",
     "created": "2026-12-03",
-    "updated": "2026-12-03",
+    "updated": "2026-12-09",
     "season": "Season 1 Reloaded",
     "patch": "2026-12-02",
     "sources": [
@@ -1635,7 +1647,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 5,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "11月以前の公開構成を含む",
@@ -1645,70 +1657,72 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "MP: クイックフィックス / ファストハンド / バトルハーデン。SGの拠点戦はPERK 2をボムスクアッドへ。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "drum",
-        "name": "ドラム継戦",
-        "type": "継戦能力",
-        "concept": "連戦の装弾数",
-        "benefit": "50発で再装填頻度低下",
-        "drawback": "取り回しの代償",
-        "play": "味方の近くで補助射線を作る。",
-        "range": "近〜中",
+        "name": "安定ADS",
+        "type": "制御",
+        "concept": "反動と照準の維持を意識した中距離構成。",
+        "benefit": "通路や拠点の迎撃を狙いやすい。",
+        "drawback": "移動・ADS速度との両立は要確認。",
+        "play": "先にADSし、短い連射で追撃。",
+        "range": "中距離",
         "ratings": [
           3,
-          4,
           3,
           3,
           3,
-          2,
-          5,
-          4
+          3,
+          3,
+          3,
+          3
         ],
         "apex": "",
-        "apexReason": "通常の射撃特性を優先し、追加制限・挙動変更を避ける。",
+        "apexReason": "通常の射撃特性を優先。",
         "modes": [
-          "wz"
+          "tdm",
+          "dom",
+          "hp",
+          "kc"
         ],
         "parts": [
           {
-            "id": "wz-55-striga--zlr-type-c",
-            "reason": "照準の見やすさを優先。"
-          },
-          {
             "id": "wz-55-striga--ftac-silent-recon",
-            "reason": "発砲時の露見を抑える目的。射程等の代償はゲーム内で確認。"
+            "reason": "マズルの特性を調整。"
           },
           {
-            "id": "wz-55-striga--gw-sender-500",
-            "reason": "想定距離に合わせるバレル候補。射程・取り回しの差は要確認。"
+            "id": "wz-55-striga--35-round-mag",
+            "reason": "マガジンの特性を調整。"
           },
           {
-            "id": "wz-55-striga--50-round-drum-mag",
-            "reason": "装弾数を確保して再装填の頻度を抑える。"
+            "id": "wz-55-striga--sz-prima-4-dot",
+            "reason": "サイトの特性を調整。"
           },
           {
             "id": "wz-55-striga--wire-stock",
-            "reason": "機動性・安定性の調整枠。"
+            "reason": "ストックの特性を調整。"
+          },
+          {
+            "id": "wz-55-striga--ds-9x18-pro",
+            "reason": "バレルの特性を調整。"
           }
         ],
         "level": "中級者",
-        "alternative": "別構成と射撃場で比較。未確認部品は追加しない。",
-        "status": "資料照合・実機未検証",
+        "alternative": "射撃場で推奨構成と比較。",
+        "status": "公開MP構成を照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
-        "sourceBuildDate": "11月以前の公開構成を含む",
+        "sourceBuildDate": "公開資料を12月9日に照合（構成作成日とは別）",
         "sources": [
           "wz-55-striga-guide",
-          "launch",
           "patch"
         ],
         "changes": [],
-        "equipment": "対応モードの装備ガイドを参照。Warzone・DMZのMP用PERK流用は禁止。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "rampage",
@@ -1759,7 +1773,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "11月以前の公開構成を含む",
@@ -1769,7 +1783,7 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "対応モードの装備ガイドを参照。Warzone・DMZのMP用PERK流用は禁止。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "heavy",
@@ -1824,7 +1838,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "11月以前の公開構成を含む",
@@ -1834,10 +1848,11 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "対応モードの装備ガイドを参照。Warzone・DMZのMP用PERK流用は禁止。"
+        "equipment": "通常MP：モード別攻略を参照。"
       }
     ],
-    "changes": []
+    "changes": [],
+    "reviewed": "2026-12-07"
   },
   {
     "id": "rezi-12",
@@ -1866,7 +1881,7 @@
     "availability": "ローンチ／シーズン1確認",
     "status": "カスタム掲載・実機未検証",
     "created": "2026-12-03",
-    "updated": "2026-12-03",
+    "updated": "2026-12-09",
     "season": "Season 1 Reloaded",
     "patch": "2026-12-02",
     "sources": [
@@ -1930,7 +1945,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 5,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "11月以前の公開構成を含む",
@@ -1946,7 +1961,7 @@
             "source": "patch"
           }
         ],
-        "equipment": "MP: クイックフィックス / ファストハンド / バトルハーデン。SGの拠点戦はPERK 2をボムスクアッドへ。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "enforce",
@@ -1997,7 +2012,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "11月以前の公開構成を含む",
@@ -2013,7 +2028,7 @@
             "source": "patch"
           }
         ],
-        "equipment": "対応モードの装備ガイドを参照。Warzone・DMZのMP用PERK流用は禁止。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "guard",
@@ -2068,7 +2083,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "11月以前の公開構成を含む",
@@ -2084,7 +2099,7 @@
             "source": "patch"
           }
         ],
-        "equipment": "対応モードの装備ガイドを参照。Warzone・DMZのMP用PERK流用は禁止。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "minimal",
@@ -2131,7 +2146,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "11月以前の公開構成を含む",
@@ -2147,7 +2162,7 @@
             "source": "patch"
           }
         ],
-        "equipment": "対応モードの装備ガイドを参照。Warzone・DMZのMP用PERK流用は禁止。"
+        "equipment": "通常MP：モード別攻略を参照。"
       }
     ],
     "changes": [
@@ -2156,7 +2171,8 @@
         "description": "MP：中間ダメージ距離1 4.57→5.59m、距離2 7.11→7.62m。Enforcerも調整。最大距離2.54mは据え置き。",
         "source": "patch"
       }
-    ]
+    ],
+    "reviewed": "2026-12-07"
   },
   {
     "id": "warlord",
@@ -2186,7 +2202,7 @@
     "availability": "ローンチ／シーズン1確認",
     "status": "カスタム掲載・実機未検証",
     "created": "2026-12-03",
-    "updated": "2026-12-03",
+    "updated": "2026-12-09",
     "season": "Season 1 Reloaded",
     "patch": "2026-12-02",
     "sources": [
@@ -2243,7 +2259,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 5,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "11月以前の公開構成を含む",
@@ -2259,7 +2275,7 @@
             "source": "patch"
           }
         ],
-        "equipment": "MP: クイックフィックス / ファストハンド / バトルハーデン。SGの拠点戦はPERK 2をボムスクアッドへ。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "cycle",
@@ -2314,7 +2330,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "11月以前の公開構成を含む",
@@ -2330,7 +2346,7 @@
             "source": "patch"
           }
         ],
-        "equipment": "対応モードの装備ガイドを参照。Warzone・DMZのMP用PERK流用は禁止。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "lumen",
@@ -2385,7 +2401,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "11月以前の公開構成を含む",
@@ -2401,76 +2417,72 @@
             "source": "patch"
           }
         ],
-        "equipment": "対応モードの装備ガイドを参照。Warzone・DMZのMP用PERK流用は禁止。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "slug",
-        "name": "スラッグ精密型",
-        "type": "遠距離",
-        "concept": "散弾と異なる単弾のADS運用",
-        "benefit": "精密初撃を試せる",
-        "drawback": "腰撃ちの許容度が低い",
-        "play": "中距離を狙う特殊用途。射程は要実測。",
-        "range": "近〜中",
+        "name": "腰撃ち・ストック型",
+        "type": "機動力",
+        "concept": "狭所での腰撃ちと操作を意識。",
+        "benefit": "ADSせず近距離戦に対応しやすい。",
+        "drawback": "開けた場所では距離に注意。",
+        "play": "屋内で腰撃ち。射撃前後は遮蔽物を使い、ポンプ動作中に移動。",
+        "range": "近距離",
         "ratings": [
-          4,
           3,
-          2,
-          2,
           3,
-          1,
-          4,
-          2
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
         ],
         "apex": "",
-        "apexReason": "通常の射撃特性を優先し、追加制限・挙動変更を避ける。",
+        "apexReason": "通常の射撃特性を優先。",
         "modes": [
-          "wz"
+          "tdm",
+          "dom",
+          "hp",
+          "kc"
         ],
         "parts": [
           {
+            "id": "warlord--dv3-sinsok-grip",
+            "reason": "リアグリップの特性を調整。"
+          },
+          {
+            "id": "warlord--sz-gen-6-peq",
+            "reason": "レーザーの特性を調整。"
+          },
+          {
+            "id": "warlord--mugi-d40-stock",
+            "reason": "ストックの特性を調整。"
+          },
+          {
+            "id": "warlord--mugi-chujeok-800",
+            "reason": "バレルの特性を調整。"
+          },
+          {
             "id": "warlord--wx-600-choke",
-            "reason": "銃口枠の候補。射撃挙動・消音の効果はゲーム内で確認。"
-          },
-          {
-            "id": "warlord--nk-gangta-12g",
-            "reason": "想定距離に合わせるバレル候補。射程・取り回しの差は要確認。"
-          },
-          {
-            "id": "warlord--mire-50-tac-grip",
-            "reason": "保持・反動対策を意識したグリップ候補。"
-          },
-          {
-            "id": "warlord--bruen-22-lpw",
-            "reason": "近距離での照準・取り回し用の候補。発光による露見に注意。"
-          },
-          {
-            "id": "warlord--12-gauge-slug",
-            "reason": "対応弾薬を採用。性能変化は詳細表示を確認。"
+            "reason": "マズルの特性を調整。"
           }
         ],
-        "level": "上級者",
-        "alternative": "別構成と射撃場で比較。未確認部品は追加しない。",
-        "status": "資料照合・実機未検証",
+        "level": "中級者",
+        "alternative": "射撃場で推奨構成と比較。",
+        "status": "公開MP構成を照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
-        "sourceBuildDate": "11月以前の公開構成を含む",
+        "sourceBuildDate": "公開資料を12月9日に照合（構成作成日とは別）",
         "sources": [
           "warlord-guide",
-          "launch",
           "patch"
         ],
-        "changes": [
-          {
-            "date": "2026-12-02",
-            "description": "12月2日パッチで強化。腰撃ち性能は実測未確認。",
-            "source": "patch"
-          }
-        ],
-        "equipment": "対応モードの装備ガイドを参照。Warzone・DMZのMP用PERK流用は禁止。"
+        "changes": [],
+        "equipment": "通常MP：モード別攻略を参照。"
       }
     ],
     "changes": [
@@ -2479,7 +2491,8 @@
         "description": "12月2日パッチで強化。腰撃ち性能は実測未確認。",
         "source": "patch"
       }
-    ]
+    ],
+    "reviewed": "2026-12-07"
   },
   {
     "id": "cronen-osprey",
@@ -2506,7 +2519,7 @@
     "availability": "ローンチ／シーズン1確認",
     "status": "カスタム掲載・実機未検証",
     "created": "2026-12-03",
-    "updated": "2026-12-03",
+    "updated": "2026-12-09",
     "season": "Season 1 Reloaded",
     "patch": "2026-12-02",
     "sources": [
@@ -2567,7 +2580,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 5,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "11月以前の公開構成を含む",
@@ -2577,7 +2590,7 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "MP: クイックフィックス / ファストハンド / バトルハーデン。SGの拠点戦はPERK 2をボムスクアッドへ。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "handling",
@@ -2632,7 +2645,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "11月以前の公開構成を含む",
@@ -2642,7 +2655,7 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "対応モードの装備ガイドを参照。Warzone・DMZのMP用PERK流用は禁止。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "stealth",
@@ -2688,7 +2701,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "11月以前の公開構成を含む",
@@ -2698,7 +2711,7 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "対応モードの装備ガイドを参照。Warzone・DMZのMP用PERK流用は禁止。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "control",
@@ -2749,7 +2762,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "11月以前の公開構成を含む",
@@ -2759,10 +2772,11 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "対応モードの装備ガイドを参照。Warzone・DMZのMP用PERK流用は禁止。"
+        "equipment": "通常MP：モード別攻略を参照。"
       }
     ],
-    "changes": []
+    "changes": [],
+    "reviewed": "2026-12-07"
   },
   {
     "id": "csg-35",
@@ -2789,7 +2803,7 @@
     "availability": "ローンチ／シーズン1確認",
     "status": "カスタム掲載・実機未検証",
     "created": "2026-12-03",
-    "updated": "2026-12-03",
+    "updated": "2026-12-09",
     "season": "Season 1 Reloaded",
     "patch": "2026-12-02",
     "sources": [
@@ -2800,143 +2814,133 @@
     "builds": [
       {
         "id": "balanced",
-        "name": "高速ADS・40発",
+        "name": "通常ADS・40発",
         "type": "推奨",
-        "concept": "高連射の弾切れ対策",
-        "benefit": "近距離連戦",
-        "drawback": "長距離で反動・消費",
-        "play": "屋内でADSし短く撃つ。",
-        "range": "近",
+        "concept": "装弾数を確保し拠点で連戦する構成。",
+        "benefit": "リロードを挟まず複数敵に対応しやすい。",
+        "drawback": "装弾数増加による取り回しの代償に注意。",
+        "play": "遮蔽物でリロードし、味方と拠点を守る。",
+        "range": "近〜中距離",
         "ratings": [
-          5,
-          1,
           3,
-          4,
-          5,
           3,
-          4,
-          4
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
         ],
         "apex": "",
-        "apexReason": "通常の射撃特性を優先し、追加制限・挙動変更を避ける。",
+        "apexReason": "通常の射撃特性を優先。",
         "modes": [
+          "tdm",
+          "dom",
           "hp",
-          "kc",
-          "tdm"
+          "kc"
+        ],
+        "parts": [
+          {
+            "id": "csg-35--sa-laz-500",
+            "reason": "レーザーの特性を調整。"
+          },
+          {
+            "id": "csg-35--exp-forage-hvy",
+            "reason": "マズルの特性を調整。"
+          },
+          {
+            "id": "csg-35--xrk-slight-stock",
+            "reason": "ストックの特性を調整。"
+          },
+          {
+            "id": "csg-35--cqc-stop",
+            "reason": "アンダーバレルの特性を調整。"
+          },
+          {
+            "id": "csg-35--40-round-mag",
+            "reason": "マガジンの特性を調整。"
+          }
+        ],
+        "level": "中級者",
+        "alternative": "射撃場で推奨構成と比較。",
+        "status": "公開MP構成を照合・実機未検証",
+        "recommendation": 5,
+        "created": "2026-12-03",
+        "updated": "2026-12-09",
+        "season": "Season 1 Reloaded",
+        "patch": "2026-12-02",
+        "sourceBuildDate": "公開資料を12月9日に照合（構成作成日とは別）",
+        "sources": [
+          "csg-guide",
+          "patch"
+        ],
+        "changes": [],
+        "equipment": "通常MP：モード別攻略を参照。"
+      },
+      {
+        "id": "mp-alternate",
+        "name": "特殊改造型",
+        "type": "エイペックス",
+        "concept": "通常と異なる射撃特性を利用する。",
+        "benefit": "特殊効果によって役割を変えられる。",
+        "drawback": "通常構成と扱いが異なり慣れが必要。",
+        "play": "射撃場で通常構成と比較してから使用。",
+        "range": "近〜中距離",
+        "ratings": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "apex": "CSG クロスファイア",
+        "apexReason": "特殊挙動を試す選択肢。通常構成の代替。",
+        "modes": [
+          "tdm",
+          "dom",
+          "hp",
+          "kc"
         ],
         "parts": [
           {
             "id": "csg-35--exp-forage-hvy",
-            "reason": "銃口枠の候補。射撃挙動・消音の効果はゲーム内で確認。"
+            "reason": "マズルの特性を調整。"
           },
           {
-            "id": "csg-35--xrk-slight-stock",
-            "reason": "機動性・安定性の調整枠。"
-          },
-          {
-            "id": "csg-35--matuzek-fire-pro",
-            "reason": "グリップ枠で操作感を整える候補。"
-          },
-          {
-            "id": "csg-35--9mm-parabellum-overpressured",
-            "reason": "対応弾薬を採用。性能変化は詳細表示を確認。"
-          },
-          {
-            "id": "csg-35--40-round-mag",
-            "reason": "装弾数を確保して再装填の頻度を抑える。"
-          }
-        ],
-        "level": "中級者",
-        "alternative": "別構成と射撃場で比較。未確認部品は追加しない。",
-        "status": "資料照合・実機未検証",
-        "recommendation": 5,
-        "created": "2026-12-03",
-        "updated": "2026-12-03",
-        "season": "Season 1 Reloaded",
-        "patch": "2026-12-02",
-        "sourceBuildDate": "11月以前の公開構成を含む",
-        "sources": [
-          "csg-guide",
-          "s1",
-          "patch"
-        ],
-        "changes": [
-          {
-            "date": "2026-12-02",
-            "description": "12月2日パッチで強化。",
-            "source": "patch"
-          }
-        ],
-        "equipment": "MP: クイックフィックス / ファストハンド / バトルハーデン。SGの拠点戦はPERK 2をボムスクアッドへ。"
-      },
-      {
-        "id": "wz",
-        "name": "近接サブ40発",
-        "type": "継戦能力",
-        "concept": "Warzone近距離補完",
-        "benefit": "容量を確保",
-        "drawback": "遠距離不可",
-        "play": "ARと距離を分担。",
-        "range": "近",
-        "ratings": [
-          5,
-          1,
-          3,
-          4,
-          4,
-          3,
-          4,
-          3
-        ],
-        "apex": "",
-        "apexReason": "通常の射撃特性を優先し、追加制限・挙動変更を避ける。",
-        "modes": [
-          "wz"
-        ],
-        "parts": [
-          {
-            "id": "csg-35--rtr-8-pro",
-            "reason": "銃口枠の候補。射撃挙動・消音の効果はゲーム内で確認。"
-          },
-          {
-            "id": "csg-35--40-round-mag",
-            "reason": "装弾数を確保して再装填の頻度を抑える。"
+            "id": "csg-35--xrk-fury-8",
+            "reason": "ストックの特性を調整。"
           },
           {
             "id": "csg-35--matuzek-fire-pro",
-            "reason": "グリップ枠で操作感を整える候補。"
+            "reason": "リアグリップの特性を調整。"
           },
           {
-            "id": "csg-35--xrk-slight-stock",
-            "reason": "機動性・安定性の調整枠。"
+            "id": "csg-35--9mm-parabellum-frangible",
+            "reason": "弾薬の特性を調整。"
           },
           {
-            "id": "csg-35--9mm-parabellum-high-velocity",
-            "reason": "対応弾薬を採用。性能変化は詳細表示を確認。"
+            "id": "csg-35--40-round-mag",
+            "reason": "マガジンの特性を調整。"
           }
         ],
         "level": "中級者",
-        "alternative": "別構成と射撃場で比較。未確認部品は追加しない。",
-        "status": "資料照合・実機未検証",
+        "alternative": "射撃場で推奨構成と比較。",
+        "status": "公開MP構成を照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
-        "sourceBuildDate": "11月以前の公開構成を含む",
+        "sourceBuildDate": "公開資料を12月9日に照合（構成作成日とは別）",
         "sources": [
           "csg-guide",
-          "s1",
           "patch"
         ],
-        "changes": [
-          {
-            "date": "2026-12-02",
-            "description": "12月2日パッチで強化。",
-            "source": "patch"
-          }
-        ],
-        "equipment": "対応モードの装備ガイドを参照。Warzone・DMZのMP用PERK流用は禁止。"
+        "changes": [],
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "minimal",
@@ -2983,7 +2987,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "11月以前の公開構成を含む",
@@ -2999,7 +3003,7 @@
             "source": "patch"
           }
         ],
-        "equipment": "対応モードの装備ガイドを参照。Warzone・DMZのMP用PERK流用は禁止。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "ammo",
@@ -3046,7 +3050,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "11月以前の公開構成を含む",
@@ -3062,7 +3066,7 @@
             "source": "patch"
           }
         ],
-        "equipment": "対応モードの装備ガイドを参照。Warzone・DMZのMP用PERK流用は禁止。"
+        "equipment": "通常MP：モード別攻略を参照。"
       }
     ],
     "changes": [
@@ -3071,7 +3075,8 @@
         "description": "12月2日パッチで強化。",
         "source": "patch"
       }
-    ]
+    ],
+    "reviewed": "2026-12-07"
   },
   {
     "id": "kastov-762",
@@ -3100,7 +3105,7 @@
     "availability": "ローンチ／シーズン1確認",
     "status": "資料照合・実機未検証",
     "created": "2026-12-03",
-    "updated": "2026-12-03",
+    "updated": "2026-12-09",
     "season": "Season 1 Reloaded",
     "patch": "2026-12-02",
     "sources": [
@@ -3154,7 +3159,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 5,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -3165,62 +3170,72 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
-        "id": "warzone",
-        "name": "Warzone公開構成",
-        "type": "Warzone",
-        "concept": "Warzone向け公開ロードアウト。",
-        "benefit": "通常のMP構成とは別の用途を試せる。",
-        "drawback": "MPでの最適性や最新パッチの効果は未測定。",
-        "play": "長めの射線と遮蔽を確保し、モードの装備ルールに合わせて運用。",
-        "range": "中〜遠距離",
-        "ratings": null,
+        "id": "mp-alternate",
+        "name": "安定ADS",
+        "type": "制御",
+        "concept": "反動と照準の維持を意識した中距離構成。",
+        "benefit": "通路や拠点の迎撃を狙いやすい。",
+        "drawback": "移動・ADS速度との両立は要確認。",
+        "play": "先にADSし、短い連射で追撃。",
+        "range": "中距離",
+        "ratings": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
         "apex": "",
         "apexReason": "通常の射撃特性を優先。",
         "modes": [
-          "wz"
+          "tdm",
+          "dom",
+          "hp",
+          "kc"
         ],
         "parts": [
           {
-            "id": "kastov-762--cronen-r808",
-            "reason": "照準の視認性を意識。"
+            "id": "kastov-762--hanbit-techgrip",
+            "reason": "リアグリップの特性を調整。"
           },
           {
-            "id": "kastov-762--gauge-12-mono",
-            "reason": "発射時の挙動を調整する枠。"
+            "id": "kastov-762--schlager-visiv-5",
+            "reason": "レーザーの特性を調整。"
           },
           {
-            "id": "kastov-762--bcs-k-589mm-barrel",
-            "reason": "交戦距離・取り回しを調整する枠。"
+            "id": "kastov-762--spetsnaz-s10-stock",
+            "reason": "ストックの特性を調整。"
           },
           {
-            "id": "kastov-762--45-round-mag-7-62",
-            "reason": "継戦能力を意識。"
+            "id": "kastov-762--ivanov-qr600",
+            "reason": "マズルの特性を調整。"
           },
           {
-            "id": "kastov-762--hanbit-blitz-v-9",
-            "reason": "機動性・照準の安定性を意識。"
+            "id": "kastov-762--fss-fireline-grip",
+            "reason": "アンダーバレルの特性を調整。"
           }
         ],
         "level": "中級者",
-        "alternative": "射撃場で操作感を比較。",
-        "status": "資料照合・実機未検証",
+        "alternative": "射撃場で推奨構成と比較。",
+        "status": "公開MP構成を照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
-        "sourceBuildDate": "元資料：11月時点",
+        "sourceBuildDate": "公開資料を12月9日に照合（構成作成日とは別）",
         "sources": [
           "kastov-762-guide-v3",
-          "launch",
-          "apex-reference",
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "apex",
@@ -3262,7 +3277,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -3273,7 +3288,7 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "alternate",
@@ -3319,7 +3334,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -3330,10 +3345,11 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       }
     ],
-    "changes": []
+    "changes": [],
+    "reviewed": "2026-12-07"
   },
   {
     "id": "oden",
@@ -3363,7 +3379,7 @@
     "availability": "ローンチ／シーズン1確認",
     "status": "資料照合・実機未検証",
     "created": "2026-12-03",
-    "updated": "2026-12-03",
+    "updated": "2026-12-09",
     "season": "Season 1 Reloaded",
     "patch": "2026-12-02",
     "sources": [
@@ -3417,7 +3433,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 5,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -3428,62 +3444,72 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
-        "id": "warzone",
-        "name": "Warzone公開構成",
-        "type": "Warzone",
-        "concept": "Warzone向け公開ロードアウト。",
-        "benefit": "通常のMP構成とは別の用途を試せる。",
-        "drawback": "MPでの最適性や最新パッチの効果は未測定。",
-        "play": "長めの射線と遮蔽を確保し、モードの装備ルールに合わせて運用。",
-        "range": "中〜遠距離",
-        "ratings": null,
+        "id": "mp-alternate",
+        "name": "照準・射線維持",
+        "type": "照準重視",
+        "concept": "照準の視認性を優先し射線を担当する。",
+        "benefit": "照準点を確認して追撃しやすい。",
+        "drawback": "積極的な突入には不向き。",
+        "play": "先に照準を置いて迎撃。",
+        "range": "中距離",
+        "ratings": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
         "apex": "",
         "apexReason": "通常の射撃特性を優先。",
         "modes": [
-          "wz"
+          "tdm",
+          "dom",
+          "hp",
+          "kc"
         ],
         "parts": [
           {
-            "id": "oden--sz-lonewolf-holo",
-            "reason": "照準の視認性を意識。"
+            "id": "oden--schlager-visiv-5",
+            "reason": "レーザーの特性を調整。"
           },
           {
-            "id": "oden--tv-multical-77",
-            "reason": "発射時の挙動を調整する枠。"
+            "id": "oden--slimline-elite",
+            "reason": "サイトの特性を調整。"
           },
           {
-            "id": "oden--rockfall-900-barrel",
-            "reason": "交戦距離・取り回しを調整する枠。"
+            "id": "oden--haebang-stal-w5",
+            "reason": "ストックの特性を調整。"
           },
           {
-            "id": "oden--30-round-mag",
-            "reason": "継戦能力を意識。"
+            "id": "oden--bryson-bullhide-90",
+            "reason": "マズルの特性を調整。"
           },
           {
-            "id": "oden--12-7x55mm-high-velocity",
-            "reason": "弾の特性を用途に合わせる枠。"
+            "id": "oden--fss-fireline-grip",
+            "reason": "アンダーバレルの特性を調整。"
           }
         ],
         "level": "中級者",
-        "alternative": "射撃場で操作感を比較。",
-        "status": "資料照合・実機未検証",
+        "alternative": "射撃場で推奨構成と比較。",
+        "status": "公開MP構成を照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
-        "sourceBuildDate": "元資料：11月時点",
+        "sourceBuildDate": "公開資料を12月9日に照合（構成作成日とは別）",
         "sources": [
           "oden-guide-v3",
-          "launch",
-          "apex-reference",
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "apex",
@@ -3525,7 +3551,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -3536,7 +3562,7 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "alternate",
@@ -3582,7 +3608,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -3593,7 +3619,7 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       }
     ],
     "changes": [
@@ -3602,7 +3628,8 @@
         "description": "12月2日パッチで強化。",
         "source": "patch"
       }
-    ]
+    ],
+    "reviewed": "2026-12-07"
   },
   {
     "id": "axion",
@@ -3635,7 +3662,7 @@
     "availability": "ローンチ／シーズン1確認",
     "status": "資料照合・実機未検証",
     "created": "2026-12-03",
-    "updated": "2026-12-03",
+    "updated": "2026-12-09",
     "season": "Season 1 Reloaded",
     "patch": "2026-12-02",
     "sources": [
@@ -3689,7 +3716,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 5,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -3700,62 +3727,72 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
-        "id": "warzone",
-        "name": "Warzone公開構成",
-        "type": "Warzone",
-        "concept": "Warzone向け公開ロードアウト。",
-        "benefit": "通常のMP構成とは別の用途を試せる。",
-        "drawback": "MPでの最適性や最新パッチの効果は未測定。",
-        "play": "長めの射線と遮蔽を確保し、モードの装備ルールに合わせて運用。",
-        "range": "中〜遠距離",
-        "ratings": null,
+        "id": "mp-alternate",
+        "name": "安定ADS",
+        "type": "制御",
+        "concept": "反動と照準の維持を意識した中距離構成。",
+        "benefit": "通路や拠点の迎撃を狙いやすい。",
+        "drawback": "移動・ADS速度との両立は要確認。",
+        "play": "先にADSし、短い連射で追撃。",
+        "range": "中距離",
+        "ratings": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
         "apex": "",
         "apexReason": "通常の射撃特性を優先。",
         "modes": [
-          "wz"
+          "tdm",
+          "dom",
+          "hp",
+          "kc"
         ],
         "parts": [
           {
-            "id": "axion--cronen-r808",
-            "reason": "照準の視認性を意識。"
-          },
-          {
-            "id": "axion--fss-is300",
-            "reason": "発射時の挙動を調整する枠。"
+            "id": "axion--schlager-visiv-5",
+            "reason": "レーザーの特性を調整。"
           },
           {
             "id": "axion--sa-dmn-l-30",
-            "reason": "交戦距離・取り回しを調整する枠。"
+            "reason": "バレルの特性を調整。"
           },
           {
-            "id": "axion--40-round-mag",
-            "reason": "継戦能力を意識。"
+            "id": "axion--fss-is300",
+            "reason": "マズルの特性を調整。"
           },
           {
-            "id": "axion--ta-harrow-stock",
-            "reason": "機動性・照準の安定性を意識。"
+            "id": "axion--gs50-grip",
+            "reason": "リアグリップの特性を調整。"
+          },
+          {
+            "id": "axion--fss-fireline-grip",
+            "reason": "アンダーバレルの特性を調整。"
           }
         ],
         "level": "中級者",
-        "alternative": "射撃場で操作感を比較。",
-        "status": "資料照合・実機未検証",
+        "alternative": "射撃場で推奨構成と比較。",
+        "status": "公開MP構成を照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
-        "sourceBuildDate": "元資料：11月時点",
+        "sourceBuildDate": "公開資料を12月9日に照合（構成作成日とは別）",
         "sources": [
           "axion-guide-v3",
-          "launch",
-          "apex-reference",
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "apex",
@@ -3793,7 +3830,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -3804,7 +3841,7 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "alternate",
@@ -3850,7 +3887,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -3861,7 +3898,7 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       }
     ],
     "changes": [
@@ -3870,7 +3907,8 @@
         "description": "12月2日パッチで強化。",
         "source": "patch"
       }
-    ]
+    ],
+    "reviewed": "2026-12-07"
   },
   {
     "id": "cronen-squall",
@@ -3900,7 +3938,7 @@
     "availability": "ローンチ／シーズン1確認",
     "status": "資料照合・実機未検証",
     "created": "2026-12-03",
-    "updated": "2026-12-03",
+    "updated": "2026-12-09",
     "season": "Season 1 Reloaded",
     "patch": "2026-12-02",
     "sources": [
@@ -3954,7 +3992,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 5,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -3965,62 +4003,72 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
-        "id": "warzone",
-        "name": "Warzone公開構成",
-        "type": "Warzone",
-        "concept": "Warzone向け公開ロードアウト。",
-        "benefit": "通常のMP構成とは別の用途を試せる。",
-        "drawback": "MPでの最適性や最新パッチの効果は未測定。",
-        "play": "長めの射線と遮蔽を確保し、モードの装備ルールに合わせて運用。",
-        "range": "近〜中距離",
-        "ratings": null,
+        "id": "mp-alternate",
+        "name": "照準・射線維持",
+        "type": "照準重視",
+        "concept": "照準の視認性を優先し射線を担当する。",
+        "benefit": "照準点を確認して追撃しやすい。",
+        "drawback": "積極的な突入には不向き。",
+        "play": "先に照準を置いて迎撃。",
+        "range": "中距離",
+        "ratings": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
         "apex": "",
         "apexReason": "通常の射撃特性を優先。",
         "modes": [
-          "wz"
+          "tdm",
+          "dom",
+          "hp",
+          "kc"
         ],
         "parts": [
           {
-            "id": "cronen-squall--cronen-r808",
-            "reason": "照準の視認性を意識。"
-          },
-          {
-            "id": "cronen-squall--exp-undertow-gen-2",
-            "reason": "発射時の挙動を調整する枠。"
-          },
-          {
-            "id": "cronen-squall--fjx-sypher-27",
-            "reason": "交戦距離・取り回しを調整する枠。"
-          },
-          {
             "id": "cronen-squall--30-round-mag",
-            "reason": "継戦能力を意識。"
+            "reason": "マガジンの特性を調整。"
           },
           {
-            "id": "cronen-squall--6-8-wrath-high-velocity",
-            "reason": "弾の特性を用途に合わせる枠。"
+            "id": "cronen-squall--sz-gen-6-peq",
+            "reason": "レーザーの特性を調整。"
+          },
+          {
+            "id": "cronen-squall--sz-prima-4-dot",
+            "reason": "サイトの特性を調整。"
+          },
+          {
+            "id": "cronen-squall--bryson-longhorn-20",
+            "reason": "バレルの特性を調整。"
+          },
+          {
+            "id": "cronen-squall--octa-63-comp",
+            "reason": "マズルの特性を調整。"
           }
         ],
         "level": "中級者",
-        "alternative": "射撃場で操作感を比較。",
-        "status": "資料照合・実機未検証",
+        "alternative": "射撃場で推奨構成と比較。",
+        "status": "公開MP構成を照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
-        "sourceBuildDate": "元資料：11月時点",
+        "sourceBuildDate": "公開資料を12月9日に照合（構成作成日とは別）",
         "sources": [
           "cronen-squall-guide-v3",
-          "launch",
-          "apex-reference",
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "apex",
@@ -4062,7 +4110,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -4073,7 +4121,7 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "alternate",
@@ -4119,7 +4167,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -4130,7 +4178,7 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       }
     ],
     "changes": [
@@ -4138,8 +4186,14 @@
         "date": "2026-12-02",
         "description": "12月2日パッチで強化。",
         "source": "patch"
+      },
+      {
+        "date": "2026-12-07",
+        "description": "Maelstrom Apexの見た目に関する不具合修正（数値調整なし）。",
+        "source": "patch"
       }
-    ]
+    ],
+    "reviewed": "2026-12-07"
   },
   {
     "id": "vel-46",
@@ -4168,7 +4222,7 @@
     "availability": "ローンチ／シーズン1確認",
     "status": "資料照合・実機未検証",
     "created": "2026-12-03",
-    "updated": "2026-12-03",
+    "updated": "2026-12-09",
     "season": "Season 1 Reloaded",
     "patch": "2026-12-02",
     "sources": [
@@ -4222,7 +4276,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 5,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -4233,62 +4287,72 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
-        "id": "warzone",
-        "name": "Warzone公開構成",
-        "type": "Warzone",
-        "concept": "Warzone向け公開ロードアウト。",
-        "benefit": "通常のMP構成とは別の用途を試せる。",
-        "drawback": "MPでの最適性や最新パッチの効果は未測定。",
-        "play": "長めの射線と遮蔽を確保し、モードの装備ルールに合わせて運用。",
-        "range": "近距離",
-        "ratings": null,
+        "id": "mp-alternate",
+        "name": "突入・機動",
+        "type": "機動力",
+        "concept": "移動からADSへの切り替えを意識した構成。",
+        "benefit": "側面や狭い通路から侵入しやすい。",
+        "drawback": "長い射線では命中率に注意。",
+        "play": "遮蔽物から接近してADS。",
+        "range": "近〜中距離",
+        "ratings": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
         "apex": "",
         "apexReason": "通常の射撃特性を優先。",
         "modes": [
-          "wz"
+          "tdm",
+          "dom",
+          "hp",
+          "kc"
         ],
         "parts": [
           {
-            "id": "vel-46--ta-tacpro-56",
-            "reason": "発射時の挙動を調整する枠。"
+            "id": "vel-46--vb-46-series-11",
+            "reason": "バレルの特性を調整。"
           },
           {
-            "id": "vel-46--rv-b-v2-barrel",
-            "reason": "交戦距離・取り回しを調整する枠。"
+            "id": "vel-46--schlager-visiv-5",
+            "reason": "レーザーの特性を調整。"
+          },
+          {
+            "id": "vel-46--vel-46-extended",
+            "reason": "ストックの特性を調整。"
+          },
+          {
+            "id": "vel-46--xrk-herder-40",
+            "reason": "マズルの特性を調整。"
           },
           {
             "id": "vel-46--fss-fireline-grip",
-            "reason": "保持・反動制御を意識。"
-          },
-          {
-            "id": "vel-46--exp-u-turn-stock",
-            "reason": "機動性・照準の安定性を意識。"
-          },
-          {
-            "id": "vel-46--4-6x30mm-high-velocity",
-            "reason": "弾の特性を用途に合わせる枠。"
+            "reason": "アンダーバレルの特性を調整。"
           }
         ],
         "level": "中級者",
-        "alternative": "射撃場で操作感を比較。",
-        "status": "資料照合・実機未検証",
+        "alternative": "射撃場で推奨構成と比較。",
+        "status": "公開MP構成を照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
-        "sourceBuildDate": "元資料：11月時点",
+        "sourceBuildDate": "公開資料を12月9日に照合（構成作成日とは別）",
         "sources": [
           "vel-46-guide-v3",
-          "launch",
-          "apex-reference",
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "apex",
@@ -4334,7 +4398,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -4345,7 +4409,7 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "alternate",
@@ -4391,7 +4455,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -4402,10 +4466,11 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       }
     ],
-    "changes": []
+    "changes": [],
+    "reviewed": "2026-12-07"
   },
   {
     "id": "ppsh-41",
@@ -4436,7 +4501,7 @@
     "availability": "ローンチ／シーズン1確認",
     "status": "資料照合・実機未検証",
     "created": "2026-12-03",
-    "updated": "2026-12-03",
+    "updated": "2026-12-09",
     "season": "Season 1 Reloaded",
     "patch": "2026-12-02",
     "sources": [
@@ -4490,7 +4555,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 5,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -4501,62 +4566,72 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
-        "id": "warzone",
-        "name": "Warzone公開構成",
-        "type": "Warzone",
-        "concept": "Warzone向け公開ロードアウト。",
-        "benefit": "通常のMP構成とは別の用途を試せる。",
-        "drawback": "MPでの最適性や最新パッチの効果は未測定。",
-        "play": "長めの射線と遮蔽を確保し、モードの装備ルールに合わせて運用。",
-        "range": "近距離",
-        "ratings": null,
+        "id": "mp-alternate",
+        "name": "拠点・継戦",
+        "type": "継戦能力",
+        "concept": "装弾数を確保し拠点で連戦する構成。",
+        "benefit": "リロードを挟まず複数敵に対応しやすい。",
+        "drawback": "装弾数増加による取り回しの代償に注意。",
+        "play": "遮蔽物でリロードし、味方と拠点を守る。",
+        "range": "近〜中距離",
+        "ratings": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
         "apex": "",
         "apexReason": "通常の射撃特性を優先。",
         "modes": [
-          "wz"
+          "tdm",
+          "dom",
+          "hp",
+          "kc"
         ],
         "parts": [
           {
-            "id": "ppsh-41--zlr-type-c",
-            "reason": "照準の視認性を意識。"
+            "id": "ppsh-41--hanbit-janggun-h9",
+            "reason": "ストックの特性を調整。"
           },
           {
-            "id": "ppsh-41--full-port-comp",
-            "reason": "発射時の挙動を調整する枠。"
+            "id": "ppsh-41--fss-tac90-grip",
+            "reason": "アンダーバレルの特性を調整。"
           },
           {
-            "id": "ppsh-41--tt-banseok-24n",
-            "reason": "交戦距離・取り回しを調整する枠。"
+            "id": "ppsh-41--schlager-visiv-5",
+            "reason": "レーザーの特性を調整。"
           },
           {
-            "id": "ppsh-41--mire-50-tac-grip",
-            "reason": "保持・反動制御を意識。"
+            "id": "ppsh-41--hanbit-chimmuk-intr",
+            "reason": "バレルの特性を調整。"
           },
           {
-            "id": "ppsh-41--mt-l5-jinhwa",
-            "reason": "機動性・照準の安定性を意識。"
+            "id": "ppsh-41--53-round-mag",
+            "reason": "マガジンの特性を調整。"
           }
         ],
         "level": "中級者",
-        "alternative": "射撃場で操作感を比較。",
-        "status": "資料照合・実機未検証",
+        "alternative": "射撃場で推奨構成と比較。",
+        "status": "公開MP構成を照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
-        "sourceBuildDate": "元資料：11月時点",
+        "sourceBuildDate": "公開資料を12月9日に照合（構成作成日とは別）",
         "sources": [
           "ppsh-41-guide-v3",
-          "launch",
-          "apex-reference",
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "apex",
@@ -4594,7 +4669,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -4605,7 +4680,7 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "alternate",
@@ -4651,7 +4726,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -4662,10 +4737,11 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       }
     ],
-    "changes": []
+    "changes": [],
+    "reviewed": "2026-12-07"
   },
   {
     "id": "x-58-nyx",
@@ -4695,7 +4771,7 @@
     "availability": "ローンチ／シーズン1確認",
     "status": "資料照合・実機未検証",
     "created": "2026-12-03",
-    "updated": "2026-12-03",
+    "updated": "2026-12-09",
     "season": "Season 1 Reloaded",
     "patch": "2026-12-02",
     "sources": [
@@ -4749,7 +4825,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 5,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -4760,62 +4836,72 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
-        "id": "warzone",
-        "name": "Warzone公開構成",
-        "type": "Warzone",
-        "concept": "Warzone向け公開ロードアウト。",
-        "benefit": "通常のMP構成とは別の用途を試せる。",
-        "drawback": "MPでの最適性や最新パッチの効果は未測定。",
-        "play": "長めの射線と遮蔽を確保し、モードの装備ルールに合わせて運用。",
+        "id": "mp-alternate",
+        "name": "突入・機動",
+        "type": "機動力",
+        "concept": "移動からADSへの切り替えを意識した構成。",
+        "benefit": "側面や狭い通路から侵入しやすい。",
+        "drawback": "長い射線では命中率に注意。",
+        "play": "遮蔽物から接近してADS。",
         "range": "近〜中距離",
-        "ratings": null,
+        "ratings": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
         "apex": "",
         "apexReason": "通常の射撃特性を優先。",
         "modes": [
-          "wz"
+          "tdm",
+          "dom",
+          "hp",
+          "kc"
         ],
         "parts": [
           {
-            "id": "x-58-nyx--lx3-v-409mm",
-            "reason": "交戦距離・取り回しを調整する枠。"
+            "id": "x-58-nyx--fss-tac90-grip",
+            "reason": "アンダーバレルの特性を調整。"
           },
           {
-            "id": "x-58-nyx--fss-fireline-grip",
-            "reason": "保持・反動制御を意識。"
+            "id": "x-58-nyx--no-stock",
+            "reason": "ストックの特性を調整。"
           },
           {
-            "id": "x-58-nyx--60-round-mag",
-            "reason": "継戦能力を意識。"
+            "id": "x-58-nyx--schlager-visiv-5",
+            "reason": "レーザーの特性を調整。"
           },
           {
-            "id": "x-58-nyx--mugi-050-t-grip",
-            "reason": "操作感を調整する枠。"
+            "id": "x-58-nyx--doksa-4f-304-8mm",
+            "reason": "バレルの特性を調整。"
           },
           {
-            "id": "x-58-nyx--mugi-hul-73-m-stock",
-            "reason": "機動性・照準の安定性を意識。"
+            "id": "x-58-nyx--bok-980",
+            "reason": "リアグリップの特性を調整。"
           }
         ],
         "level": "中級者",
-        "alternative": "射撃場で操作感を比較。",
-        "status": "資料照合・実機未検証",
+        "alternative": "射撃場で推奨構成と比較。",
+        "status": "公開MP構成を照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
-        "sourceBuildDate": "元資料：11月時点",
+        "sourceBuildDate": "公開資料を12月9日に照合（構成作成日とは別）",
         "sources": [
           "x-58-nyx-guide-v3",
-          "launch",
-          "apex-reference",
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "apex",
@@ -4853,7 +4939,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -4864,7 +4950,7 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "alternate",
@@ -4910,7 +4996,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -4921,7 +5007,7 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       }
     ],
     "changes": [
@@ -4930,7 +5016,8 @@
         "description": "12月2日パッチで強化。",
         "source": "patch"
       }
-    ]
+    ],
+    "reviewed": "2026-12-07"
   },
   {
     "id": "finn-lmg",
@@ -4957,7 +5044,7 @@
     "availability": "ローンチ／シーズン1確認",
     "status": "資料照合・実機未検証",
     "created": "2026-12-03",
-    "updated": "2026-12-03",
+    "updated": "2026-12-09",
     "season": "Season 1 Reloaded",
     "patch": "2026-12-02",
     "sources": [
@@ -5011,7 +5098,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 5,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -5022,62 +5109,72 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
-        "id": "warzone",
-        "name": "Warzone公開構成",
-        "type": "Warzone",
-        "concept": "Warzone向け公開ロードアウト。",
-        "benefit": "通常のMP構成とは別の用途を試せる。",
-        "drawback": "MPでの最適性や最新パッチの効果は未測定。",
-        "play": "長めの射線と遮蔽を確保し、モードの装備ルールに合わせて運用。",
-        "range": "中距離",
-        "ratings": null,
+        "id": "mp-alternate",
+        "name": "拠点・継戦",
+        "type": "継戦能力",
+        "concept": "装弾数を確保し拠点で連戦する構成。",
+        "benefit": "リロードを挟まず複数敵に対応しやすい。",
+        "drawback": "装弾数増加による取り回しの代償に注意。",
+        "play": "遮蔽物でリロードし、味方と拠点を守る。",
+        "range": "近〜中距離",
+        "ratings": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
         "apex": "",
         "apexReason": "通常の射撃特性を優先。",
         "modes": [
-          "wz"
+          "tdm",
+          "dom",
+          "hp",
+          "kc"
         ],
         "parts": [
           {
-            "id": "finn-lmg--sz-helios-holo",
-            "reason": "照準の視認性を意識。"
+            "id": "finn-lmg--sz-gen-6-peq",
+            "reason": "レーザーの特性を調整。"
           },
           {
-            "id": "finn-lmg--fss-is300",
-            "reason": "発射時の挙動を調整する枠。"
+            "id": "finn-lmg--bruen-renegade-grip",
+            "reason": "アンダーバレルの特性を調整。"
           },
           {
-            "id": "finn-lmg--ta-sustain-99-20",
-            "reason": "交戦距離・取り回しを調整する枠。"
+            "id": "finn-lmg--iota-d",
+            "reason": "サイトの特性を調整。"
           },
           {
-            "id": "finn-lmg--schlager-km60-g",
-            "reason": "操作感を調整する枠。"
+            "id": "finn-lmg--xrk-mil-tac-suppressor",
+            "reason": "マズルの特性を調整。"
           },
           {
-            "id": "finn-lmg--5-56-nato-high-velocity",
-            "reason": "弾の特性を用途に合わせる枠。"
+            "id": "finn-lmg--75-round-box-mag",
+            "reason": "マガジンの特性を調整。"
           }
         ],
         "level": "中級者",
-        "alternative": "射撃場で操作感を比較。",
-        "status": "資料照合・実機未検証",
+        "alternative": "射撃場で推奨構成と比較。",
+        "status": "公開MP構成を照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
-        "sourceBuildDate": "元資料：11月時点",
+        "sourceBuildDate": "公開資料を12月9日に照合（構成作成日とは別）",
         "sources": [
           "finn-lmg-guide-v3",
-          "launch",
-          "apex-reference",
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "apex",
@@ -5123,7 +5220,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -5134,7 +5231,7 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "alternate",
@@ -5180,7 +5277,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -5191,7 +5288,7 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       }
     ],
     "changes": [
@@ -5200,7 +5297,8 @@
         "description": "12月2日パッチで強化。",
         "source": "patch"
       }
-    ]
+    ],
+    "reviewed": "2026-12-07"
   },
   {
     "id": "type-73",
@@ -5230,7 +5328,7 @@
     "availability": "ローンチ／シーズン1確認",
     "status": "資料照合・実機未検証",
     "created": "2026-12-03",
-    "updated": "2026-12-03",
+    "updated": "2026-12-09",
     "season": "Season 1 Reloaded",
     "patch": "2026-12-02",
     "sources": [
@@ -5284,7 +5382,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 5,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -5295,62 +5393,72 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
-        "id": "warzone",
-        "name": "Warzone公開構成",
-        "type": "Warzone",
-        "concept": "Warzone向け公開ロードアウト。",
-        "benefit": "通常のMP構成とは別の用途を試せる。",
-        "drawback": "MPでの最適性や最新パッチの効果は未測定。",
-        "play": "長めの射線と遮蔽を確保し、モードの装備ルールに合わせて運用。",
+        "id": "mp-alternate",
+        "name": "照準・射線維持",
+        "type": "照準重視",
+        "concept": "照準の視認性を優先し射線を担当する。",
+        "benefit": "照準点を確認して追撃しやすい。",
+        "drawback": "積極的な突入には不向き。",
+        "play": "先に照準を置いて迎撃。",
         "range": "中距離",
-        "ratings": null,
+        "ratings": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
         "apex": "",
         "apexReason": "通常の射撃特性を優先。",
         "modes": [
-          "wz"
+          "tdm",
+          "dom",
+          "hp",
+          "kc"
         ],
         "parts": [
           {
-            "id": "type-73--sz-helios-holo",
-            "reason": "照準の視認性を意識。"
+            "id": "type-73--schlager-visiv-5",
+            "reason": "レーザーの特性を調整。"
           },
           {
-            "id": "type-73--gauge-12-mono",
-            "reason": "発射時の挙動を調整する枠。"
-          },
-          {
-            "id": "type-73--haebang-et-9d-772mm",
-            "reason": "交戦距離・取り回しを調整する枠。"
-          },
-          {
-            "id": "type-73--assault-l5-grip",
-            "reason": "操作感を調整する枠。"
+            "id": "type-73--iota-d",
+            "reason": "サイトの特性を調整。"
           },
           {
             "id": "type-73--ftac-rzr0-stock",
-            "reason": "機動性・照準の安定性を意識。"
+            "reason": "ストックの特性を調整。"
+          },
+          {
+            "id": "type-73--haebang-et-9d-772-16mm",
+            "reason": "バレルの特性を調整。"
+          },
+          {
+            "id": "type-73--gauge-12-mono",
+            "reason": "マズルの特性を調整。"
           }
         ],
         "level": "中級者",
-        "alternative": "射撃場で操作感を比較。",
-        "status": "資料照合・実機未検証",
+        "alternative": "射撃場で推奨構成と比較。",
+        "status": "通常用への編集提案・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
-        "sourceBuildDate": "元資料：11月時点",
+        "sourceBuildDate": "公開資料を12月9日に照合（構成作成日とは別）",
         "sources": [
           "type-73-guide-v3",
-          "launch",
-          "apex-reference",
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "apex",
@@ -5396,7 +5504,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -5407,7 +5515,7 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "alternate",
@@ -5453,7 +5561,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -5464,7 +5572,7 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       }
     ],
     "changes": [
@@ -5473,7 +5581,8 @@
         "description": "12月2日パッチで強化。",
         "source": "patch"
       }
-    ]
+    ],
+    "reviewed": "2026-12-07"
   },
   {
     "id": "apoc-338",
@@ -5502,7 +5611,7 @@
     "availability": "ローンチ／シーズン1確認",
     "status": "資料照合・実機未検証",
     "created": "2026-12-03",
-    "updated": "2026-12-03",
+    "updated": "2026-12-09",
     "season": "Season 1 Reloaded",
     "patch": "2026-12-02",
     "sources": [
@@ -5556,7 +5665,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 5,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -5567,62 +5676,72 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
-        "id": "warzone",
-        "name": "Warzone公開構成",
-        "type": "Warzone",
-        "concept": "Warzone向け公開ロードアウト。",
-        "benefit": "通常のMP構成とは別の用途を試せる。",
-        "drawback": "MPでの最適性や最新パッチの効果は未測定。",
-        "play": "長めの射線と遮蔽を確保し、モードの装備ルールに合わせて運用。",
-        "range": "中〜遠距離",
-        "ratings": null,
+        "id": "mp-alternate",
+        "name": "照準・射線維持",
+        "type": "照準重視",
+        "concept": "照準の視認性を優先し射線を担当する。",
+        "benefit": "照準点を確認して追撃しやすい。",
+        "drawback": "積極的な突入には不向き。",
+        "play": "先に照準を置いて迎撃。",
+        "range": "中距離",
+        "ratings": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
         "apex": "",
         "apexReason": "通常の射撃特性を優先。",
         "modes": [
-          "wz"
+          "tdm",
+          "dom",
+          "hp",
+          "kc"
         ],
         "parts": [
           {
-            "id": "apoc-338--sz-helios-holo",
-            "reason": "照準の視認性を意識。"
+            "id": "apoc-338--bruen-renegade-grip",
+            "reason": "アンダーバレルの特性を調整。"
           },
           {
-            "id": "apoc-338--tv-multical-77",
-            "reason": "発射時の挙動を調整する枠。"
+            "id": "apoc-338--sz-gen-6-peq",
+            "reason": "レーザーの特性を調整。"
           },
           {
-            "id": "apoc-338--sa-trident-24-5",
-            "reason": "交戦距離・取り回しを調整する枠。"
+            "id": "apoc-338--sz-micro-d-3",
+            "reason": "サイトの特性を調整。"
           },
           {
-            "id": "apoc-338--fss-tcb-1-grip",
-            "reason": "操作感を調整する枠。"
+            "id": "apoc-338--demo-bar-7-stock",
+            "reason": "ストックの特性を調整。"
           },
           {
-            "id": "apoc-338--exp-arc-7-stock",
-            "reason": "機動性・照準の安定性を意識。"
+            "id": "apoc-338--exp-450-rtl",
+            "reason": "マズルの特性を調整。"
           }
         ],
         "level": "中級者",
-        "alternative": "射撃場で操作感を比較。",
-        "status": "資料照合・実機未検証",
+        "alternative": "射撃場で推奨構成と比較。",
+        "status": "公開MP構成を照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
-        "sourceBuildDate": "元資料：11月時点",
+        "sourceBuildDate": "公開資料を12月9日に照合（構成作成日とは別）",
         "sources": [
           "apoc-338-guide-v3",
-          "launch",
-          "apex-reference",
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "apex",
@@ -5668,7 +5787,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -5679,7 +5798,7 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "alternate",
@@ -5725,7 +5844,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -5736,10 +5855,11 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       }
     ],
-    "changes": []
+    "changes": [],
+    "reviewed": "2026-12-07"
   },
   {
     "id": "mar-9",
@@ -5768,7 +5888,7 @@
     "availability": "ローンチ／シーズン1確認",
     "status": "資料照合・実機未検証",
     "created": "2026-12-03",
-    "updated": "2026-12-03",
+    "updated": "2026-12-09",
     "season": "Season 1 Reloaded",
     "patch": "2026-12-02",
     "sources": [
@@ -5822,7 +5942,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 5,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -5833,62 +5953,72 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
-        "id": "warzone",
-        "name": "Warzone公開構成",
-        "type": "Warzone",
-        "concept": "Warzone向け公開ロードアウト。",
-        "benefit": "通常のMP構成とは別の用途を試せる。",
-        "drawback": "MPでの最適性や最新パッチの効果は未測定。",
-        "play": "長めの射線と遮蔽を確保し、モードの装備ルールに合わせて運用。",
-        "range": "中距離",
-        "ratings": null,
+        "id": "mp-alternate",
+        "name": "突入・機動",
+        "type": "機動力",
+        "concept": "移動からADSへの切り替えを意識した構成。",
+        "benefit": "側面や狭い通路から侵入しやすい。",
+        "drawback": "長い射線では命中率に注意。",
+        "play": "遮蔽物から接近してADS。",
+        "range": "近〜中距離",
+        "ratings": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
         "apex": "",
         "apexReason": "通常の射撃特性を優先。",
         "modes": [
-          "wz"
+          "tdm",
+          "dom",
+          "hp",
+          "kc"
         ],
         "parts": [
           {
-            "id": "mar-9--locus-px3-canted",
-            "reason": "照準の視認性を意識。"
+            "id": "mar-9--bruen-reaper-x",
+            "reason": "バレルの特性を調整。"
           },
           {
-            "id": "mar-9--exp-undertow-gen-2",
-            "reason": "発射時の挙動を調整する枠。"
+            "id": "mar-9--fss-tac90-grip",
+            "reason": "アンダーバレルの特性を調整。"
           },
           {
-            "id": "mar-9--lm-class-6-hbl",
-            "reason": "交戦距離・取り回しを調整する枠。"
+            "id": "mar-9--sa-laz-500",
+            "reason": "レーザーの特性を調整。"
           },
           {
-            "id": "mar-9--30-round-mag",
-            "reason": "継戦能力を意識。"
+            "id": "mar-9--fjx-708-pro",
+            "reason": "サイトの特性を調整。"
           },
           {
             "id": "mar-9--hanbit-wrap-76",
-            "reason": "操作感を調整する枠。"
+            "reason": "リアグリップの特性を調整。"
           }
         ],
         "level": "中級者",
-        "alternative": "射撃場で操作感を比較。",
-        "status": "資料照合・実機未検証",
+        "alternative": "射撃場で推奨構成と比較。",
+        "status": "公開MP構成を照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
-        "sourceBuildDate": "元資料：11月時点",
+        "sourceBuildDate": "公開資料を12月9日に照合（構成作成日とは別）",
         "sources": [
           "mar-9-guide-v3",
-          "launch",
-          "apex-reference",
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "apex",
@@ -5934,7 +6064,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -5945,7 +6075,7 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "alternate",
@@ -5991,7 +6121,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -6002,7 +6132,7 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       }
     ],
     "changes": [
@@ -6011,7 +6141,8 @@
         "description": "12月2日パッチで強化。",
         "source": "patch"
       }
-    ]
+    ],
+    "reviewed": "2026-12-07"
   },
   {
     "id": "oris-8-6",
@@ -6040,7 +6171,7 @@
     "availability": "ローンチ／シーズン1確認",
     "status": "資料照合・実機未検証",
     "created": "2026-12-03",
-    "updated": "2026-12-03",
+    "updated": "2026-12-09",
     "season": "Season 1 Reloaded",
     "patch": "2026-12-02",
     "sources": [
@@ -6094,7 +6225,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 5,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -6105,62 +6236,72 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
-        "id": "warzone",
-        "name": "Warzone公開構成",
-        "type": "Warzone",
-        "concept": "Warzone向け公開ロードアウト。",
-        "benefit": "通常のMP構成とは別の用途を試せる。",
-        "drawback": "MPでの最適性や最新パッチの効果は未測定。",
-        "play": "長めの射線と遮蔽を確保し、モードの装備ルールに合わせて運用。",
-        "range": "中距離",
-        "ratings": null,
+        "id": "mp-alternate",
+        "name": "射線・速射",
+        "type": "精密射撃",
+        "concept": "照準と次弾への操作を意識した狙撃構成。",
+        "benefit": "射線を維持し再照準しやすい。",
+        "drawback": "近距離の複数敵には弱い。",
+        "play": "先にADSし、撃ったら遮蔽物へ。",
+        "range": "中〜遠距離",
+        "ratings": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
         "apex": "",
         "apexReason": "通常の射撃特性を優先。",
         "modes": [
-          "wz"
+          "tdm",
+          "dom",
+          "hp",
+          "kc"
         ],
         "parts": [
           {
-            "id": "oris-8-6--sz-helios-holo",
-            "reason": "照準の視認性を意識。"
-          },
-          {
-            "id": "oris-8-6--exp-shadow-70-14",
-            "reason": "交戦距離・取り回しを調整する枠。"
-          },
-          {
-            "id": "oris-8-6--20-round-mag",
-            "reason": "継戦能力を意識。"
-          },
-          {
-            "id": "oris-8-6--bruen-c-wrap-60",
-            "reason": "操作感を調整する枠。"
+            "id": "oris-8-6--exp-undertow-gen-2",
+            "reason": "マズルの特性を調整。"
           },
           {
             "id": "oris-8-6--lightfire-5-quick-bolt",
-            "reason": "次弾の射撃動作を調整する枠。"
+            "reason": "ボルトの特性を調整。"
+          },
+          {
+            "id": "oris-8-6--schlager-visiv-5",
+            "reason": "レーザーの特性を調整。"
+          },
+          {
+            "id": "oris-8-6--sz-micro-d-3",
+            "reason": "サイトの特性を調整。"
+          },
+          {
+            "id": "oris-8-6--br7-invader",
+            "reason": "ストックの特性を調整。"
           }
         ],
         "level": "中級者",
-        "alternative": "射撃場で操作感を比較。",
-        "status": "資料照合・実機未検証",
+        "alternative": "射撃場で推奨構成と比較。",
+        "status": "通常用への編集提案・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
-        "sourceBuildDate": "元資料：11月時点",
+        "sourceBuildDate": "公開資料を12月9日に照合（構成作成日とは別）",
         "sources": [
           "oris-8-6-guide-v3",
-          "launch",
-          "apex-reference",
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "apex",
@@ -6202,7 +6343,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -6213,7 +6354,7 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "alternate",
@@ -6259,7 +6400,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -6270,7 +6411,7 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       }
     ],
     "changes": [
@@ -6278,8 +6419,14 @@
         "date": "2026-12-02",
         "description": "12月2日パッチで弱体化。",
         "source": "patch"
+      },
+      {
+        "date": "2026-12-03",
+        "description": "S&Dのラウンド開始前にRazor Apexを使えてしまう不具合を修正。",
+        "source": "patch"
       }
-    ]
+    ],
+    "reviewed": "2026-12-07"
   },
   {
     "id": "mosin-nagant",
@@ -6309,7 +6456,7 @@
     "availability": "ローンチ／シーズン1確認",
     "status": "資料照合・実機未検証",
     "created": "2026-12-03",
-    "updated": "2026-12-03",
+    "updated": "2026-12-09",
     "season": "Season 1 Reloaded",
     "patch": "2026-12-02",
     "sources": [
@@ -6363,7 +6510,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 5,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -6374,62 +6521,72 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
-        "id": "warzone",
-        "name": "Warzone公開構成",
-        "type": "Warzone",
-        "concept": "Warzone向け公開ロードアウト。",
-        "benefit": "通常のMP構成とは別の用途を試せる。",
-        "drawback": "MPでの最適性や最新パッチの効果は未測定。",
-        "play": "長めの射線と遮蔽を確保し、モードの装備ルールに合わせて運用。",
+        "id": "mp-alternate",
+        "name": "射線・速射",
+        "type": "精密射撃",
+        "concept": "照準と次弾への操作を意識した狙撃構成。",
+        "benefit": "射線を維持し再照準しやすい。",
+        "drawback": "近距離の複数敵には弱い。",
+        "play": "先にADSし、撃ったら遮蔽物へ。",
         "range": "中〜遠距離",
-        "ratings": null,
+        "ratings": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
         "apex": "",
         "apexReason": "通常の射撃特性を優先。",
         "modes": [
-          "wz"
+          "tdm",
+          "dom",
+          "hp",
+          "kc"
         ],
         "parts": [
           {
-            "id": "mosin-nagant--schlager-7x",
-            "reason": "照準の視認性を意識。"
+            "id": "mosin-nagant--tv-light-7-bolt",
+            "reason": "ボルトの特性を調整。"
           },
           {
-            "id": "mosin-nagant--ftac-silent-recon",
-            "reason": "発射時の挙動を調整する枠。"
+            "id": "mosin-nagant--cronen-r808",
+            "reason": "サイトの特性を調整。"
           },
           {
-            "id": "mosin-nagant--mosin-k025-barrel",
-            "reason": "交戦距離・取り回しを調整する枠。"
+            "id": "mosin-nagant--lockwood-eagle-stock",
+            "reason": "ストックの特性を調整。"
           },
           {
-            "id": "mosin-nagant--xrk-clutch-ls",
-            "reason": "照準・取り回しを意識。露見に注意。"
+            "id": "mosin-nagant--762-dozor-barrel",
+            "reason": "バレルの特性を調整。"
           },
           {
-            "id": "mosin-nagant--7-62x54mmr-high-velocity",
-            "reason": "弾の特性を用途に合わせる枠。"
+            "id": "mosin-nagant--ds-rkt-90",
+            "reason": "マズルの特性を調整。"
           }
         ],
         "level": "中級者",
-        "alternative": "射撃場で操作感を比較。",
-        "status": "資料照合・実機未検証",
+        "alternative": "射撃場で推奨構成と比較。",
+        "status": "公開MP構成を照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
-        "sourceBuildDate": "元資料：11月時点",
+        "sourceBuildDate": "公開資料を12月9日に照合（構成作成日とは別）",
         "sources": [
           "mosin-nagant-guide-v3",
-          "launch",
-          "apex-reference",
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "apex",
@@ -6467,7 +6624,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -6478,7 +6635,7 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "alternate",
@@ -6524,7 +6681,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -6535,7 +6692,7 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       }
     ],
     "changes": [
@@ -6544,7 +6701,8 @@
         "description": "12月2日パッチで弱体化。",
         "source": "patch"
       }
-    ]
+    ],
+    "reviewed": "2026-12-07"
   },
   {
     "id": "kg-7-vulcan",
@@ -6571,7 +6729,7 @@
     "availability": "ローンチ／シーズン1確認",
     "status": "資料照合・実機未検証",
     "created": "2026-12-03",
-    "updated": "2026-12-03",
+    "updated": "2026-12-09",
     "season": "Season 1 Reloaded",
     "patch": "2026-12-02",
     "sources": [
@@ -6625,7 +6783,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 5,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -6636,62 +6794,72 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
-        "id": "warzone",
-        "name": "Warzone公開構成",
-        "type": "Warzone",
-        "concept": "Warzone向け公開ロードアウト。",
-        "benefit": "通常のMP構成とは別の用途を試せる。",
-        "drawback": "MPでの最適性や最新パッチの効果は未測定。",
-        "play": "長めの射線と遮蔽を確保し、モードの装備ルールに合わせて運用。",
-        "range": "遠距離",
-        "ratings": null,
+        "id": "mp-alternate",
+        "name": "射線・速射",
+        "type": "精密射撃",
+        "concept": "照準と次弾への操作を意識した狙撃構成。",
+        "benefit": "射線を維持し再照準しやすい。",
+        "drawback": "近距離の複数敵には弱い。",
+        "play": "先にADSし、撃ったら遮蔽物へ。",
+        "range": "中〜遠距離",
+        "ratings": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
         "apex": "",
         "apexReason": "通常の射撃特性を優先。",
         "modes": [
-          "wz"
+          "tdm",
+          "dom",
+          "hp",
+          "kc"
         ],
         "parts": [
           {
-            "id": "kg-7-vulcan--gauge-12-mono",
-            "reason": "発射時の挙動を調整する枠。"
+            "id": "kg-7-vulcan--ivanov-qr600",
+            "reason": "マズルの特性を調整。"
           },
           {
-            "id": "kg-7-vulcan--haebang-rmt762-29",
-            "reason": "交戦距離・取り回しを調整する枠。"
+            "id": "kg-7-vulcan--tt-baem-12",
+            "reason": "バレルの特性を調整。"
           },
           {
-            "id": "kg-7-vulcan--tt-g76-rp-stock",
-            "reason": "機動性・照準の安定性を意識。"
-          },
-          {
-            "id": "kg-7-vulcan--7-62x54mmr-high-velocity",
-            "reason": "弾の特性を用途に合わせる枠。"
+            "id": "kg-7-vulcan--tt-type-40-comb",
+            "reason": "コームの特性を調整。"
           },
           {
             "id": "kg-7-vulcan--kt76-light-bolt",
-            "reason": "次弾の射撃動作を調整する枠。"
+            "reason": "ボルトの特性を調整。"
+          },
+          {
+            "id": "kg-7-vulcan--cronen-r808",
+            "reason": "サイトの特性を調整。"
           }
         ],
         "level": "中級者",
-        "alternative": "射撃場で操作感を比較。",
-        "status": "資料照合・実機未検証",
+        "alternative": "射撃場で推奨構成と比較。",
+        "status": "公開MP構成を照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
-        "sourceBuildDate": "元資料：11月時点",
+        "sourceBuildDate": "公開資料を12月9日に照合（構成作成日とは別）",
         "sources": [
           "kg-7-vulcan-guide-v3",
-          "launch",
-          "apex-reference",
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "apex",
@@ -6737,7 +6905,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -6748,7 +6916,7 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "alternate",
@@ -6794,7 +6962,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -6805,10 +6973,11 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       }
     ],
-    "changes": []
+    "changes": [],
+    "reviewed": "2026-12-07"
   },
   {
     "id": "astaroth-57",
@@ -6837,7 +7006,7 @@
     "availability": "ローンチ／シーズン1確認",
     "status": "資料照合・実機未検証",
     "created": "2026-12-03",
-    "updated": "2026-12-03",
+    "updated": "2026-12-09",
     "season": "Season 1 Reloaded",
     "patch": "2026-12-02",
     "sources": [
@@ -6891,7 +7060,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 5,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -6902,62 +7071,72 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
-        "id": "warzone",
-        "name": "Warzone公開構成",
-        "type": "Warzone",
-        "concept": "Warzone向け公開ロードアウト。",
-        "benefit": "通常のMP構成とは別の用途を試せる。",
-        "drawback": "MPでの最適性や最新パッチの効果は未測定。",
-        "play": "長めの射線と遮蔽を確保し、モードの装備ルールに合わせて運用。",
-        "range": "遠距離",
-        "ratings": null,
+        "id": "mp-alternate",
+        "name": "射線・速射",
+        "type": "精密射撃",
+        "concept": "照準と次弾への操作を意識した狙撃構成。",
+        "benefit": "射線を維持し再照準しやすい。",
+        "drawback": "近距離の複数敵には弱い。",
+        "play": "先にADSし、撃ったら遮蔽物へ。",
+        "range": "中〜遠距離",
+        "ratings": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
         "apex": "",
         "apexReason": "通常の射撃特性を優先。",
         "modes": [
-          "wz"
+          "tdm",
+          "dom",
+          "hp",
+          "kc"
         ],
         "parts": [
           {
-            "id": "astaroth-57--usenko-900-bl-x",
-            "reason": "発射時の挙動を調整する枠。"
+            "id": "astaroth-57--fss-moodkiller",
+            "reason": "マズルの特性を調整。"
           },
           {
-            "id": "astaroth-57--ftac-harbinger-45",
-            "reason": "交戦距離・取り回しを調整する枠。"
+            "id": "astaroth-57--ftac-crosswind-30",
+            "reason": "バレルの特性を調整。"
+          },
+          {
+            "id": "astaroth-57--schlager-7x",
+            "reason": "サイトの特性を調整。"
+          },
+          {
+            "id": "astaroth-57--fjx-s-tac-grip",
+            "reason": "リアグリップの特性を調整。"
           },
           {
             "id": "astaroth-57--usenko-v8-lkr",
-            "reason": "機動性・照準の安定性を意識。"
-          },
-          {
-            "id": "astaroth-57--schlager-visiv-5",
-            "reason": "照準・取り回しを意識。露見に注意。"
-          },
-          {
-            "id": "astaroth-57--57-cal-high-velocity",
-            "reason": "弾の特性を用途に合わせる枠。"
+            "reason": "ストックの特性を調整。"
           }
         ],
         "level": "中級者",
-        "alternative": "射撃場で操作感を比較。",
-        "status": "資料照合・実機未検証",
+        "alternative": "射撃場で推奨構成と比較。",
+        "status": "公開MP構成を照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
-        "sourceBuildDate": "元資料：11月時点",
+        "sourceBuildDate": "公開資料を12月9日に照合（構成作成日とは別）",
         "sources": [
           "astaroth-57-guide-v3",
-          "launch",
-          "apex-reference",
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "apex",
@@ -6999,7 +7178,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -7010,7 +7189,7 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "alternate",
@@ -7056,7 +7235,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -7067,10 +7246,11 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       }
     ],
-    "changes": []
+    "changes": [],
+    "reviewed": "2026-12-07"
   },
   {
     "id": "signal-50",
@@ -7099,7 +7279,7 @@
     "availability": "ローンチ／シーズン1確認",
     "status": "資料照合・実機未検証",
     "created": "2026-12-03",
-    "updated": "2026-12-03",
+    "updated": "2026-12-09",
     "season": "Season 1 Reloaded",
     "patch": "2026-12-02",
     "sources": [
@@ -7153,7 +7333,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 5,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -7164,62 +7344,72 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
-        "id": "warzone",
-        "name": "Warzone公開構成",
-        "type": "Warzone",
-        "concept": "Warzone向け公開ロードアウト。",
-        "benefit": "通常のMP構成とは別の用途を試せる。",
-        "drawback": "MPでの最適性や最新パッチの効果は未測定。",
-        "play": "長めの射線と遮蔽を確保し、モードの装備ルールに合わせて運用。",
-        "range": "遠距離",
-        "ratings": null,
+        "id": "mp-alternate",
+        "name": "射線・速射",
+        "type": "精密射撃",
+        "concept": "照準と次弾への操作を意識した狙撃構成。",
+        "benefit": "射線を維持し再照準しやすい。",
+        "drawback": "近距離の複数敵には弱い。",
+        "play": "先にADSし、撃ったら遮蔽物へ。",
+        "range": "中〜遠距離",
+        "ratings": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
         "apex": "",
         "apexReason": "通常の射撃特性を優先。",
         "modes": [
-          "wz"
+          "tdm",
+          "dom",
+          "hp",
+          "kc"
         ],
         "parts": [
           {
-            "id": "signal-50--schlager-7x",
-            "reason": "照準の視認性を意識。"
+            "id": "signal-50--gl-zero-drop-6",
+            "reason": "リアグリップの特性を調整。"
           },
           {
-            "id": "signal-50--fss-hoc-30",
-            "reason": "発射時の挙動を調整する枠。"
-          },
-          {
-            "id": "signal-50--mr50-tyrant-29",
-            "reason": "交戦距離・取り回しを調整する枠。"
+            "id": "signal-50--xrk-clutch-ls",
+            "reason": "レーザーの特性を調整。"
           },
           {
             "id": "signal-50--cronen-sn-pad50",
-            "reason": "機動性・照準の安定性を意識。"
+            "reason": "ストックの特性を調整。"
           },
           {
-            "id": "signal-50--50-cal-high-velocity",
-            "reason": "弾の特性を用途に合わせる枠。"
+            "id": "signal-50--tv-icarus-50-24-5",
+            "reason": "バレルの特性を調整。"
+          },
+          {
+            "id": "signal-50--fss-moodkiller",
+            "reason": "マズルの特性を調整。"
           }
         ],
         "level": "中級者",
-        "alternative": "射撃場で操作感を比較。",
-        "status": "資料照合・実機未検証",
+        "alternative": "射撃場で推奨構成と比較。",
+        "status": "通常用への編集提案・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
-        "sourceBuildDate": "元資料：11月時点",
+        "sourceBuildDate": "公開資料を12月9日に照合（構成作成日とは別）",
         "sources": [
           "signal-50-guide-v3",
-          "launch",
-          "apex-reference",
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "apex",
@@ -7265,7 +7455,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -7276,7 +7466,7 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "alternate",
@@ -7322,7 +7512,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -7333,10 +7523,11 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       }
     ],
-    "changes": []
+    "changes": [],
+    "reviewed": "2026-12-07"
   },
   {
     "id": "sang-9mm",
@@ -7365,7 +7556,7 @@
     "availability": "ローンチ／シーズン1確認",
     "status": "資料照合・実機未検証",
     "created": "2026-12-03",
-    "updated": "2026-12-03",
+    "updated": "2026-12-09",
     "season": "Season 1 Reloaded",
     "patch": "2026-12-02",
     "sources": [
@@ -7419,7 +7610,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 5,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -7430,62 +7621,72 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
-        "id": "warzone",
-        "name": "Warzone公開構成",
-        "type": "Warzone",
-        "concept": "Warzone向け公開ロードアウト。",
-        "benefit": "通常のMP構成とは別の用途を試せる。",
-        "drawback": "MPでの最適性や最新パッチの効果は未測定。",
-        "play": "長めの射線と遮蔽を確保し、モードの装備ルールに合わせて運用。",
+        "id": "mp-alternate",
+        "name": "近接バックアップ",
+        "type": "機動力",
+        "concept": "主武器の弾切れ時に追撃する構成。",
+        "benefit": "武器切替後の近距離戦に対応。",
+        "drawback": "遠距離戦には不向き。",
+        "play": "削った敵をADSで追撃し遮蔽物へ。",
         "range": "近距離",
-        "ratings": null,
+        "ratings": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
         "apex": "",
         "apexReason": "通常の射撃特性を優先。",
         "modes": [
-          "wz"
+          "tdm",
+          "dom",
+          "hp",
+          "kc"
         ],
         "parts": [
           {
-            "id": "sang-9mm--sfo-proto-33",
-            "reason": "発射時の挙動を調整する枠。"
+            "id": "sang-9mm--expedite-drill-l4",
+            "reason": "マズルの特性を調整。"
           },
           {
-            "id": "sang-9mm--tt-cp-9mm-barrel",
-            "reason": "交戦距離・取り回しを調整する枠。"
+            "id": "sang-9mm--z-dot-9",
+            "reason": "サイトの特性を調整。"
           },
           {
             "id": "sang-9mm--17-round-mag",
-            "reason": "継戦能力を意識。"
+            "reason": "マガジンの特性を調整。"
           },
           {
-            "id": "sang-9mm--xrk-m-line-grip",
-            "reason": "操作感を調整する枠。"
+            "id": "sang-9mm--tt-cp-9mm-barrel",
+            "reason": "バレルの特性を調整。"
           },
           {
-            "id": "sang-9mm--9mm-parabellum-high-velocity",
-            "reason": "弾の特性を用途に合わせる枠。"
+            "id": "sang-9mm--sang-highmatch",
+            "reason": "トリガーアクションの特性を調整。"
           }
         ],
         "level": "中級者",
-        "alternative": "射撃場で操作感を比較。",
-        "status": "資料照合・実機未検証",
+        "alternative": "射撃場で推奨構成と比較。",
+        "status": "通常用への編集提案・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
-        "sourceBuildDate": "元資料：11月時点",
+        "sourceBuildDate": "公開資料を12月9日に照合（構成作成日とは別）",
         "sources": [
           "sang-9mm-guide-v3",
-          "launch",
-          "apex-reference",
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "apex",
@@ -7531,7 +7732,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -7542,7 +7743,7 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "alternate",
@@ -7588,7 +7789,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -7599,10 +7800,11 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       }
     ],
-    "changes": []
+    "changes": [],
+    "reviewed": "2026-12-07"
   },
   {
     "id": "krait-p68",
@@ -7629,7 +7831,7 @@
     "availability": "ローンチ／シーズン1確認",
     "status": "資料照合・実機未検証",
     "created": "2026-12-03",
-    "updated": "2026-12-03",
+    "updated": "2026-12-09",
     "season": "Season 1 Reloaded",
     "patch": "2026-12-02",
     "sources": [
@@ -7683,7 +7885,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 5,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -7694,62 +7896,72 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
-        "id": "warzone",
-        "name": "Warzone公開構成",
-        "type": "Warzone",
-        "concept": "Warzone向け公開ロードアウト。",
-        "benefit": "通常のMP構成とは別の用途を試せる。",
-        "drawback": "MPでの最適性や最新パッチの効果は未測定。",
-        "play": "長めの射線と遮蔽を確保し、モードの装備ルールに合わせて運用。",
+        "id": "mp-alternate",
+        "name": "近接バックアップ",
+        "type": "機動力",
+        "concept": "主武器の弾切れ時に追撃する構成。",
+        "benefit": "武器切替後の近距離戦に対応。",
+        "drawback": "遠距離戦には不向き。",
+        "play": "削った敵をADSで追撃し遮蔽物へ。",
         "range": "近距離",
-        "ratings": null,
+        "ratings": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
         "apex": "",
         "apexReason": "通常の射撃特性を優先。",
         "modes": [
-          "wz"
+          "tdm",
+          "dom",
+          "hp",
+          "kc"
         ],
         "parts": [
           {
             "id": "krait-p68--sfo-proto-33",
-            "reason": "発射時の挙動を調整する枠。"
+            "reason": "マズルの特性を調整。"
           },
           {
-            "id": "krait-p68--xrk-doc-40-6",
-            "reason": "交戦距離・取り回しを調整する枠。"
+            "id": "krait-p68--ballistarc-gma6-6",
+            "reason": "バレルの特性を調整。"
           },
           {
-            "id": "krait-p68--20-round-mag",
-            "reason": "継戦能力を意識。"
+            "id": "krait-p68--z-dot-9",
+            "reason": "サイトの特性を調整。"
           },
           {
-            "id": "krait-p68--shonay-r-wrap",
-            "reason": "操作感を調整する枠。"
+            "id": "krait-p68--magtac-45",
+            "reason": "リアグリップの特性を調整。"
           },
           {
             "id": "krait-p68--p68-tapper-9",
-            "reason": "連射時の操作を調整する枠。"
+            "reason": "トリガーアクションの特性を調整。"
           }
         ],
         "level": "中級者",
-        "alternative": "射撃場で操作感を比較。",
-        "status": "資料照合・実機未検証",
+        "alternative": "射撃場で推奨構成と比較。",
+        "status": "公開MP構成を照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
-        "sourceBuildDate": "元資料：11月時点",
+        "sourceBuildDate": "公開資料を12月9日に照合（構成作成日とは別）",
         "sources": [
-          "krait-p68-guide-v3",
-          "launch",
-          "apex-reference",
+          "krait-mp",
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "apex",
@@ -7795,7 +8007,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -7806,7 +8018,7 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "alternate",
@@ -7852,7 +8064,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -7863,10 +8075,11 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       }
     ],
-    "changes": []
+    "changes": [],
+    "reviewed": "2026-12-07"
   },
   {
     "id": "50-gs",
@@ -7895,7 +8108,7 @@
     "availability": "ローンチ／シーズン1確認",
     "status": "資料照合・実機未検証",
     "created": "2026-12-03",
-    "updated": "2026-12-03",
+    "updated": "2026-12-09",
     "season": "Season 1 Reloaded",
     "patch": "2026-12-02",
     "sources": [
@@ -7949,7 +8162,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 5,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -7960,62 +8173,72 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
-        "id": "warzone",
-        "name": "Warzone公開構成",
-        "type": "Warzone",
-        "concept": "Warzone向け公開ロードアウト。",
-        "benefit": "通常のMP構成とは別の用途を試せる。",
-        "drawback": "MPでの最適性や最新パッチの効果は未測定。",
-        "play": "長めの射線と遮蔽を確保し、モードの装備ルールに合わせて運用。",
-        "range": "近〜中距離",
-        "ratings": null,
+        "id": "mp-alternate",
+        "name": "近接バックアップ",
+        "type": "機動力",
+        "concept": "主武器の弾切れ時に追撃する構成。",
+        "benefit": "武器切替後の近距離戦に対応。",
+        "drawback": "遠距離戦には不向き。",
+        "play": "削った敵をADSで追撃し遮蔽物へ。",
+        "range": "近距離",
+        "ratings": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
         "apex": "",
         "apexReason": "通常の射撃特性を優先。",
         "modes": [
-          "wz"
+          "tdm",
+          "dom",
+          "hp",
+          "kc"
         ],
         "parts": [
           {
-            "id": "50-gs--kv-corsac-holo",
-            "reason": "照準の視認性を意識。"
+            "id": "50-gs--ta-svg-50k",
+            "reason": "マズルの特性を調整。"
           },
           {
-            "id": "50-gs--bruen-retort-50",
-            "reason": "発射時の挙動を調整する枠。"
+            "id": "50-gs--14-round-mag",
+            "reason": "マガジンの特性を調整。"
           },
           {
-            "id": "50-gs--25-round-drum-mag",
-            "reason": "継戦能力を意識。"
+            "id": "50-gs--gw-700-v",
+            "reason": "レーザーの特性を調整。"
           },
           {
-            "id": "50-gs--tt-iron-guard-kit",
-            "reason": "操作感を調整する枠。"
+            "id": "50-gs--tt-bulkkot-grip",
+            "reason": "リアグリップの特性を調整。"
           },
           {
-            "id": "50-gs--corvus-aves-3",
-            "reason": "照準・取り回しを意識。露見に注意。"
+            "id": "50-gs--schlager-gs-match",
+            "reason": "トリガーアクションの特性を調整。"
           }
         ],
         "level": "中級者",
-        "alternative": "射撃場で操作感を比較。",
-        "status": "資料照合・実機未検証",
+        "alternative": "射撃場で推奨構成と比較。",
+        "status": "公開MP構成を照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
-        "sourceBuildDate": "元資料：11月時点",
+        "sourceBuildDate": "公開資料を12月9日に照合（構成作成日とは別）",
         "sources": [
           "50-gs-guide-v3",
-          "launch",
-          "apex-reference",
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "apex",
@@ -8057,7 +8280,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -8068,7 +8291,7 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "alternate",
@@ -8114,7 +8337,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -8125,10 +8348,11 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       }
     ],
-    "changes": []
+    "changes": [],
+    "reviewed": "2026-12-07"
   },
   {
     "id": "mojave-357",
@@ -8157,7 +8381,7 @@
     "availability": "ローンチ／シーズン1確認",
     "status": "資料照合・実機未検証",
     "created": "2026-12-03",
-    "updated": "2026-12-03",
+    "updated": "2026-12-09",
     "season": "Season 1 Reloaded",
     "patch": "2026-12-02",
     "sources": [
@@ -8211,7 +8435,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 5,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -8222,62 +8446,72 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
-        "id": "warzone",
-        "name": "Warzone公開構成",
-        "type": "Warzone",
-        "concept": "Warzone向け公開ロードアウト。",
-        "benefit": "通常のMP構成とは別の用途を試せる。",
-        "drawback": "MPでの最適性や最新パッチの効果は未測定。",
-        "play": "長めの射線と遮蔽を確保し、モードの装備ルールに合わせて運用。",
+        "id": "mp-alternate",
+        "name": "近接バックアップ",
+        "type": "機動力",
+        "concept": "主武器の弾切れ時に追撃する構成。",
+        "benefit": "武器切替後の近距離戦に対応。",
+        "drawback": "遠距離戦には不向き。",
+        "play": "削った敵をADSで追撃し遮蔽物へ。",
         "range": "近距離",
-        "ratings": null,
+        "ratings": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
         "apex": "",
         "apexReason": "通常の射撃特性を優先。",
         "modes": [
-          "wz"
+          "tdm",
+          "dom",
+          "hp",
+          "kc"
         ],
         "parts": [
           {
-            "id": "mojave-357--matuzek-h357-m-comp",
-            "reason": "発射時の挙動を調整する枠。"
-          },
-          {
-            "id": "mojave-357--xrk-greywolf-7-5",
-            "reason": "交戦距離・取り回しを調整する枠。"
-          },
-          {
-            "id": "mojave-357--gw-mdl-2",
-            "reason": "照準・取り回しを意識。露見に注意。"
-          },
-          {
-            "id": "mojave-357--357-magnum-snake-shot",
-            "reason": "弾の特性を用途に合わせる枠。"
+            "id": "mojave-357--bryson-snub-2",
+            "reason": "バレルの特性を調整。"
           },
           {
             "id": "mojave-357--mojave-speed-cylinder",
-            "reason": "装填・操作を調整する枠。"
+            "reason": "シリンダーの特性を調整。"
+          },
+          {
+            "id": "mojave-357--m357-light",
+            "reason": "トリガーアクションの特性を調整。"
+          },
+          {
+            "id": "mojave-357--matuzek-h357-m-comp",
+            "reason": "マズルの特性を調整。"
+          },
+          {
+            "id": "mojave-357--cp37-grip",
+            "reason": "リアグリップの特性を調整。"
           }
         ],
         "level": "中級者",
-        "alternative": "射撃場で操作感を比較。",
-        "status": "資料照合・実機未検証",
+        "alternative": "射撃場で推奨構成と比較。",
+        "status": "公開MP構成を照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
-        "sourceBuildDate": "元資料：11月時点",
+        "sourceBuildDate": "公開資料を12月9日に照合（構成作成日とは別）",
         "sources": [
           "mojave-357-guide-v3",
-          "launch",
-          "apex-reference",
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "apex",
@@ -8319,7 +8553,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -8330,7 +8564,7 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       },
       {
         "id": "alternate",
@@ -8376,7 +8610,7 @@
         "status": "資料照合・実機未検証",
         "recommendation": 3,
         "created": "2026-12-03",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "season": "Season 1 Reloaded",
         "patch": "2026-12-02",
         "sourceBuildDate": "元資料：11月時点",
@@ -8387,10 +8621,11 @@
           "patch"
         ],
         "changes": [],
-        "equipment": "モード別攻略の装備候補を参照。"
+        "equipment": "通常MP：モード別攻略を参照。"
       }
     ],
-    "changes": []
+    "changes": [],
+    "reviewed": "2026-12-07"
   },
   {
     "id": "pila",
@@ -8410,7 +8645,7 @@
     "availability": "ローンチ／シーズン1確認",
     "status": "固定装備",
     "created": "2026-12-03",
-    "updated": "2026-12-03",
+    "updated": "2026-12-09",
     "season": "Season 1 Reloaded",
     "patch": "2026-12-02",
     "sources": [
@@ -8419,7 +8654,8 @@
     "builds": [],
     "changes": [],
     "fixed": true,
-    "usage": "敵の航空ストリークや車両への対処役。発射後は遮蔽へ戻る。"
+    "usage": "敵の航空ストリークや車両への対処役。発射後は遮蔽へ戻る。",
+    "reviewed": "2026-12-07"
   },
   {
     "id": "rpg-8",
@@ -8439,7 +8675,7 @@
     "availability": "ローンチ／シーズン1確認",
     "status": "固定装備",
     "created": "2026-12-03",
-    "updated": "2026-12-03",
+    "updated": "2026-12-09",
     "season": "Season 1 Reloaded",
     "patch": "2026-12-02",
     "sources": [
@@ -8448,7 +8684,8 @@
     "builds": [],
     "changes": [],
     "fixed": true,
-    "usage": "車両や敵が集まる場所を狙う。安全な距離から撃ち、次弾は遮蔽で準備。"
+    "usage": "車両や敵が集まる場所を狙う。安全な距離から撃ち、次弾は遮蔽で準備。",
+    "reviewed": "2026-12-07"
   },
   {
     "id": "jokr",
@@ -8468,7 +8705,7 @@
     "availability": "ローンチ／シーズン1確認",
     "status": "固定装備",
     "created": "2026-12-03",
-    "updated": "2026-12-03",
+    "updated": "2026-12-09",
     "season": "Season 1 Reloaded",
     "patch": "2026-12-02",
     "sources": [
@@ -8477,7 +8714,8 @@
     "builds": [],
     "changes": [],
     "fixed": true,
-    "usage": "車両をロックオンできる場所を選び、発射後は移動する。"
+    "usage": "車両をロックオンできる場所を選び、発射後は移動する。",
+    "reviewed": "2026-12-07"
   },
   {
     "id": "pm-40-anvil",
@@ -8497,7 +8735,7 @@
     "availability": "ローンチ／シーズン1確認",
     "status": "固定装備",
     "created": "2026-12-03",
-    "updated": "2026-12-03",
+    "updated": "2026-12-09",
     "season": "Season 1 Reloaded",
     "patch": "2026-12-02",
     "sources": [
@@ -8506,7 +8744,8 @@
     "builds": [],
     "changes": [],
     "fixed": true,
-    "usage": "敵がいる拠点や通路への爆発支援。味方の突入タイミングに合わせる。"
+    "usage": "敵がいる拠点や通路への爆発支援。味方の突入タイミングに合わせる。",
+    "reviewed": "2026-12-07"
   },
   {
     "id": "fss-carbon-edge-1095",
@@ -8526,7 +8765,7 @@
     "availability": "ローンチ／シーズン1確認",
     "status": "固定装備",
     "created": "2026-12-03",
-    "updated": "2026-12-03",
+    "updated": "2026-12-09",
     "season": "Season 1 Reloaded",
     "patch": "2026-12-02",
     "sources": [
@@ -8535,15 +8774,16 @@
     "builds": [],
     "changes": [],
     "fixed": true,
-    "usage": "屋内や角での至近距離向け。開けた射線を避ける。"
+    "usage": "屋内や角での至近距離向け。開けた射線を避ける。",
+    "reviewed": "2026-12-07"
   },
   {
     "id": "jak-12",
     "name": "JAK 12",
     "english": "JAK 12",
     "category": "SG",
-    "unlock": "イベントパス（シーズン中）",
-    "description": "フルオートショットガン。シーズン中のイベント報酬として発表。",
+    "unlock": "War on Christmas イベントパス無料トラックのマスター報酬",
+    "description": "フルオートショットガン。腰撃ちで屋内の連戦を狙う。",
     "pros": "連射",
     "cons": "離れると不利",
     "range": "近距離",
@@ -8554,7 +8794,7 @@
         "blocked": [
           "レーザー"
         ],
-        "status": "発表済み・配信未確認"
+        "status": "公開資料確認済み・実機未検証"
       }
     ],
     "aliases": [
@@ -8563,26 +8803,298 @@
     "rpm": 323,
     "magazine": 8,
     "new": true,
-    "availability": "発表済み・配信未確認",
-    "status": "部品名の資料不足・準備中",
+    "availability": "シーズン1リローデッド・配信済み",
+    "status": "公開MP構成確認・実機未検証",
     "created": "2026-12-03",
-    "updated": "2026-12-03",
+    "updated": "2026-12-09",
     "season": "Season 1 Reloaded",
     "patch": "2026-12-02",
     "sources": [
       "reload",
-      "wz-s1reloaded"
+      "patch",
+      "jak-official",
+      "jak-dot",
+      "jak-infil",
+      "jak-gg"
     ],
-    "builds": [],
-    "changes": []
+    "builds": [
+      {
+        "id": "balanced",
+        "created": "2026-12-09",
+        "season": "Season 1 Reloaded",
+        "patch": "2026-12-02",
+        "name": "腰撃ち万能・20発",
+        "type": "推奨",
+        "concept": "狭所での腰撃ちと操作を意識。",
+        "benefit": "ADSせず近距離戦に対応しやすい。",
+        "drawback": "開けた場所では距離に注意。",
+        "range": "近距離",
+        "play": "屋内や角を使って接近し腰撃ち。",
+        "ratings": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "apex": "",
+        "apexReason": "通常の射撃特性を優先。",
+        "modes": [
+          "tdm",
+          "dom",
+          "hp",
+          "kc"
+        ],
+        "parts": [
+          {
+            "id": "jak-12--haebang-bulsae-10",
+            "reason": "マズルの特性を調整。"
+          },
+          {
+            "id": "jak-12--xrk-rev-1200",
+            "reason": "バレルの特性を調整。"
+          },
+          {
+            "id": "jak-12--qfl-s4-5",
+            "reason": "レーザーの特性を調整。"
+          },
+          {
+            "id": "jak-12--mire-50-tac-grip",
+            "reason": "アンダーバレルの特性を調整。"
+          },
+          {
+            "id": "jak-12--20-round-drum",
+            "reason": "マガジンの特性を調整。"
+          }
+        ],
+        "level": "中級者",
+        "alternative": "射撃場で推奨構成と比較。",
+        "status": "公開MP構成を照合・実機未検証",
+        "recommendation": 5,
+        "updated": "2026-12-09",
+        "sourceBuildDate": "公開資料を12月9日に照合（構成作成日とは別）",
+        "sources": [
+          "jak-dot",
+          "patch"
+        ],
+        "changes": [],
+        "equipment": "通常MP：モード別攻略を参照。"
+      },
+      {
+        "id": "drum",
+        "created": "2026-12-09",
+        "season": "Season 1 Reloaded",
+        "patch": "2026-12-02",
+        "name": "腰撃ち継戦・30発",
+        "type": "継戦能力",
+        "concept": "30発ドラムで拠点の近距離連戦を狙う。",
+        "benefit": "リロードを挟まず複数敵に対応しやすい。",
+        "drawback": "装弾数増加による取り回しの代償に注意。",
+        "range": "近距離",
+        "play": "室内で腰撃ちし、角を越える前に弾数を確認。",
+        "ratings": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "apex": "",
+        "apexReason": "通常の射撃特性を優先。",
+        "modes": [
+          "tdm",
+          "dom",
+          "hp",
+          "kc"
+        ],
+        "parts": [
+          {
+            "id": "jak-12--exp-firelite-12",
+            "reason": "マズルの特性を調整。"
+          },
+          {
+            "id": "jak-12--xrk-rev-1200",
+            "reason": "バレルの特性を調整。"
+          },
+          {
+            "id": "jak-12--qfl-s4-5",
+            "reason": "レーザーの特性を調整。"
+          },
+          {
+            "id": "jak-12--30-round-drum",
+            "reason": "マガジンの特性を調整。"
+          },
+          {
+            "id": "jak-12--mire-50-tac-grip",
+            "reason": "アンダーバレルの特性を調整。"
+          }
+        ],
+        "level": "中級者",
+        "alternative": "射撃場で推奨構成と比較。",
+        "status": "公開MP構成を照合・実機未検証",
+        "recommendation": 3,
+        "updated": "2026-12-09",
+        "sourceBuildDate": "公開資料を12月9日に照合（構成作成日とは別）",
+        "sources": [
+          "jak-infil",
+          "patch"
+        ],
+        "changes": [],
+        "equipment": "通常MP：モード別攻略を参照。"
+      },
+      {
+        "id": "mobile",
+        "created": "2026-12-09",
+        "season": "Season 1 Reloaded",
+        "patch": "2026-12-02",
+        "name": "軽量ストック・腰撃ち",
+        "type": "機動力",
+        "concept": "狭所での腰撃ちと操作を意識。",
+        "benefit": "ADSせず近距離戦に対応しやすい。",
+        "drawback": "開けた場所では距離に注意。",
+        "range": "近距離",
+        "play": "屋内や角を使って接近し腰撃ち。",
+        "ratings": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "apex": "",
+        "apexReason": "通常の射撃特性を優先。",
+        "modes": [
+          "tdm",
+          "dom",
+          "hp",
+          "kc"
+        ],
+        "parts": [
+          {
+            "id": "jak-12--xrk-rockbreaker-40",
+            "reason": "バレルの特性を調整。"
+          },
+          {
+            "id": "jak-12--mire-50-tac-grip",
+            "reason": "アンダーバレルの特性を調整。"
+          },
+          {
+            "id": "jak-12--30-round-drum",
+            "reason": "マガジンの特性を調整。"
+          },
+          {
+            "id": "jak-12--dv-09-light-stock",
+            "reason": "ストックの特性を調整。"
+          },
+          {
+            "id": "jak-12--qfl-s4-5",
+            "reason": "レーザーの特性を調整。"
+          }
+        ],
+        "level": "中級者",
+        "alternative": "射撃場で推奨構成と比較。",
+        "status": "公開MP構成を照合・実機未検証",
+        "recommendation": 3,
+        "updated": "2026-12-09",
+        "sourceBuildDate": "公開資料を12月9日に照合（構成作成日とは別）",
+        "sources": [
+          "jak-gg",
+          "patch"
+        ],
+        "changes": [],
+        "equipment": "通常MP：モード別攻略を参照。"
+      },
+      {
+        "id": "barrage",
+        "created": "2026-12-09",
+        "season": "Season 1 Reloaded",
+        "patch": "2026-12-02",
+        "name": "バラージ・粘着爆発型",
+        "type": "エイペックス",
+        "concept": "粘着性爆発弾へ変わる特殊改造。",
+        "benefit": "拠点への爆発攻撃を狙える。",
+        "drawback": "弾の挙動が異なりレーザー装備不可。",
+        "range": "近〜中距離",
+        "play": "ADSで着弾を狙い距離を取る。",
+        "ratings": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "apex": "JAK バラージ",
+        "apexReason": "特殊挙動を試す選択肢。通常構成の代替。",
+        "modes": [
+          "tdm",
+          "dom",
+          "hp",
+          "kc"
+        ],
+        "parts": [
+          {
+            "id": "jak-12--slimline-elite",
+            "reason": "サイトの特性を調整。"
+          },
+          {
+            "id": "jak-12--xrk-spine-ripper",
+            "reason": "マズルの特性を調整。"
+          },
+          {
+            "id": "jak-12--xrk-rev-1200",
+            "reason": "バレルの特性を調整。"
+          },
+          {
+            "id": "jak-12--gw-domi-9",
+            "reason": "アンダーバレルの特性を調整。"
+          },
+          {
+            "id": "jak-12--dv-09-light-stock",
+            "reason": "ストックの特性を調整。"
+          }
+        ],
+        "level": "中級者",
+        "alternative": "射撃場で推奨構成と比較。",
+        "status": "公開MP構成を照合・実機未検証",
+        "recommendation": 3,
+        "updated": "2026-12-09",
+        "sourceBuildDate": "公開資料を12月9日に照合（構成作成日とは別）",
+        "sources": [
+          "jak-gg",
+          "patch"
+        ],
+        "changes": [],
+        "equipment": "通常MP：モード別攻略を参照。"
+      }
+    ],
+    "changes": [
+      {
+        "date": "2026-12-03",
+        "description": "新武器。バレルの詳細性能表示を修正。",
+        "source": "patch"
+      }
+    ],
+    "reviewed": "2026-12-07"
   },
   {
     "id": "zlr-talonhawk",
     "name": "ZLR Talonhawk",
     "english": "ZLR Talonhawk",
     "category": "Melee",
-    "unlock": "イベントパス（シーズン中）",
-    "description": "近接用アックス",
+    "unlock": "War on Christmas イベントパス無料報酬",
+    "description": "イベント報酬の近接武器。投擲・近接の特性を活かす。",
     "pros": "近接",
     "cons": "射撃不可",
     "range": "至近距離",
@@ -8591,18 +9103,21 @@
     "rpm": null,
     "magazine": null,
     "new": true,
-    "availability": "発表済み・配信未確認",
-    "status": "固定装備",
+    "availability": "シーズン1リローデッド・配信済み",
+    "status": "固定装備・アタッチメントなし",
     "created": "2026-12-03",
-    "updated": "2026-12-03",
+    "updated": "2026-12-09",
     "season": "Season 1 Reloaded",
     "patch": "2026-12-02",
     "sources": [
-      "reload"
+      "reload",
+      "patch",
+      "talon-official"
     ],
     "builds": [],
     "changes": [],
     "fixed": true,
-    "usage": "屋内などの短い距離向け。シーズン中のイベント解放条件を確認する。"
+    "usage": "屋内などの短い距離向け。シーズン中のイベント解放条件を確認する。",
+    "reviewed": "2026-12-07"
   }
 ]

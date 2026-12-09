@@ -384,8 +384,10 @@
     "note": "散弾数・バースト間隔が未確定。必要散弾が同一発で当たる場合のみ0ms。実際のTTKは未確認。"
   },
   "jak-12": {
-    "note": "新武器。最大ダメージ射程・部位別ダメージの確認待ち。",
-    "source": "https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement"
+    "note": "最大ダメージ射程・部位別ダメージが公開資料間で一致しないためTTKは未確定。公式発射速度323 RPM。推測値は掲載しない。",
+    "source": "https://ggranked.com/games/call-of-duty-modern-warfare-4/meta/weapons/jak-12/stats",
+    "source2": "https://killstreaks.com/mw4/weapons/jak-12",
+    "date": "2026-12-09（照合日）"
   },
   "pila": {
     "note": "爆風・直撃・着弾距離で変化するため、銃弾の部位別TTKとは別扱い。",

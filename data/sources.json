@@ -25,11 +25,11 @@
   },
   {
     "id": "patch",
-    "title": "MW4公式パッチノート（12月2日）",
+    "title": "MW4公式パッチノート（12月7日まで）",
     "url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
     "type": "公式",
-    "checked": "2026-12-03",
-    "note": ""
+    "checked": "2026-12-09",
+    "note": "12/2 武器性能調整、12/3・12/7 不具合修正。ランクプレシーズンは固定クラス。"
   },
   {
     "id": "modes",
@@ -124,80 +124,80 @@
     "title": "M4 カスタム資料",
     "url": "https://infil.app/loadouts/m4/",
     "type": "攻略データ",
-    "checked": "2026-12-03",
-    "note": "掲載構成は主に11月24日前後。実機未検証。"
+    "checked": "2026-12-09",
+    "note": "公開MP構成を再照合。構成作成日とは別。実機未検証。"
   },
   {
     "id": "han-86-guide",
     "title": "Han 86 カスタム資料",
     "url": "https://infil.app/loadouts/han-86/",
     "type": "攻略データ",
-    "checked": "2026-12-03",
-    "note": "掲載構成は主に11月24日前後。実機未検証。"
+    "checked": "2026-12-09",
+    "note": "公開MP構成を再照合。構成作成日とは別。実機未検証。"
   },
   {
     "id": "hyeon-burst-guide",
     "title": "Hyeon Burst カスタム資料",
     "url": "https://infil.app/loadouts/hyeon-burst/",
     "type": "攻略データ",
-    "checked": "2026-12-03",
-    "note": "掲載構成は主に11月24日前後。実機未検証。"
+    "checked": "2026-12-09",
+    "note": "公開MP構成を再照合。構成作成日とは別。実機未検証。"
   },
   {
     "id": "patriot-xmr-guide",
     "title": "Patriot XMR カスタム資料",
     "url": "https://infil.app/loadouts/patriot-xmr/",
     "type": "攻略データ",
-    "checked": "2026-12-03",
-    "note": "掲載構成は主に11月24日前後。実機未検証。"
+    "checked": "2026-12-09",
+    "note": "公開MP構成を再照合。構成作成日とは別。実機未検証。"
   },
   {
     "id": "iso-nightshade-guide",
     "title": "ISO Nightshade カスタム資料",
     "url": "https://infil.app/loadouts/iso-nightshade/",
     "type": "攻略データ",
-    "checked": "2026-12-03",
-    "note": "掲載構成は主に11月24日前後。実機未検証。"
+    "checked": "2026-12-09",
+    "note": "公開MP構成を再照合。構成作成日とは別。実機未検証。"
   },
   {
     "id": "wz-55-striga-guide",
     "title": "Wz.55 Striga カスタム資料",
     "url": "https://infil.app/loadouts/wz55-striga/",
     "type": "攻略データ",
-    "checked": "2026-12-03",
-    "note": "掲載構成は主に11月24日前後。実機未検証。"
+    "checked": "2026-12-09",
+    "note": "公開MP構成を再照合。構成作成日とは別。実機未検証。"
   },
   {
     "id": "rezi-12-guide",
     "title": "Rezi 12 カスタム資料",
     "url": "https://infil.app/loadouts/rezi-12/",
     "type": "攻略データ",
-    "checked": "2026-12-03",
-    "note": "掲載構成は主に11月24日前後。実機未検証。"
+    "checked": "2026-12-09",
+    "note": "公開MP構成を再照合。構成作成日とは別。実機未検証。"
   },
   {
     "id": "warlord-guide",
     "title": "Warlord カスタム資料",
     "url": "https://infil.app/loadouts/warlord/",
     "type": "攻略データ",
-    "checked": "2026-12-03",
-    "note": "掲載構成は主に11月24日前後。実機未検証。"
+    "checked": "2026-12-09",
+    "note": "公開MP構成を再照合。構成作成日とは別。実機未検証。"
   },
   {
     "id": "cronen-osprey-guide",
     "title": "Cronen Osprey カスタム資料",
     "url": "https://infil.app/loadouts/cronen-osprey/",
     "type": "攻略データ",
-    "checked": "2026-12-03",
-    "note": "掲載構成は主に11月24日前後。実機未検証。"
+    "checked": "2026-12-09",
+    "note": "公開MP構成を再照合。構成作成日とは別。実機未検証。"
   },
   {
     "id": "csg-guide",
     "title": "Infil：CSG-35 構成一覧",
-    "url": "https://infil.app/loadouts/",
+    "url": "https://infil.app/loadouts/csg-35/",
     "type": "攻略データ",
-    "checked": "2026-12-03",
-    "note": ""
+    "checked": "2026-12-09",
+    "note": "公開MP構成を再照合。構成作成日とは別。実機未検証。"
   },
   {
     "id": "apex-reference",
@@ -217,162 +217,234 @@
   },
   {
     "id": "kastov-762-guide-v3",
-    "title": "Kastov 762：MP・Warzone公開構成",
+    "title": "Kastov 762：MPカスタム資料",
     "url": "https://infil.app/loadouts/kastov-762/",
     "type": "攻略資料",
-    "checked": "2026-12-03",
-    "note": "資料掲載構成を確認。元資料の情報は主に11月時点。効果・日本語名称・実機装備は未確認。"
+    "checked": "2026-12-09",
+    "note": "公開MP構成を再照合。構成作成日とは別。実機未検証。"
   },
   {
     "id": "oden-guide-v3",
-    "title": "Oden：MP・Warzone公開構成",
+    "title": "Oden：MPカスタム資料",
     "url": "https://infil.app/loadouts/oden/",
     "type": "攻略資料",
-    "checked": "2026-12-03",
-    "note": "資料掲載構成を確認。元資料の情報は主に11月時点。効果・日本語名称・実機装備は未確認。"
+    "checked": "2026-12-09",
+    "note": "公開MP構成を再照合。構成作成日とは別。実機未検証。"
   },
   {
     "id": "axion-guide-v3",
-    "title": "Axion：MP・Warzone公開構成",
+    "title": "Axion：MPカスタム資料",
     "url": "https://infil.app/loadouts/axion/",
     "type": "攻略資料",
-    "checked": "2026-12-03",
-    "note": "資料掲載構成を確認。元資料の情報は主に11月時点。効果・日本語名称・実機装備は未確認。"
+    "checked": "2026-12-09",
+    "note": "公開MP構成を再照合。構成作成日とは別。実機未検証。"
   },
   {
     "id": "cronen-squall-guide-v3",
-    "title": "Cronen Squall：MP・Warzone公開構成",
+    "title": "Cronen Squall：MPカスタム資料",
     "url": "https://infil.app/loadouts/cronen-squall/",
     "type": "攻略資料",
-    "checked": "2026-12-03",
-    "note": "資料掲載構成を確認。元資料の情報は主に11月時点。効果・日本語名称・実機装備は未確認。"
+    "checked": "2026-12-09",
+    "note": "公開MP構成を再照合。構成作成日とは別。実機未検証。"
   },
   {
     "id": "vel-46-guide-v3",
-    "title": "VEL 46：MP・Warzone公開構成",
+    "title": "VEL 46：MPカスタム資料",
     "url": "https://infil.app/loadouts/vel-46/",
     "type": "攻略資料",
-    "checked": "2026-12-03",
-    "note": "資料掲載構成を確認。元資料の情報は主に11月時点。効果・日本語名称・実機装備は未確認。"
+    "checked": "2026-12-09",
+    "note": "公開MP構成を再照合。構成作成日とは別。実機未検証。"
   },
   {
     "id": "ppsh-41-guide-v3",
-    "title": "PPSh-41：MP・Warzone公開構成",
+    "title": "PPSh-41：MPカスタム資料",
     "url": "https://infil.app/loadouts/ppsh-41/",
     "type": "攻略資料",
-    "checked": "2026-12-03",
-    "note": "資料掲載構成を確認。元資料の情報は主に11月時点。効果・日本語名称・実機装備は未確認。"
+    "checked": "2026-12-09",
+    "note": "公開MP構成を再照合。構成作成日とは別。実機未検証。"
   },
   {
     "id": "x-58-nyx-guide-v3",
-    "title": "X-58 Nyx：MP・Warzone公開構成",
+    "title": "X-58 Nyx：MPカスタム資料",
     "url": "https://infil.app/loadouts/x-58-nyx/",
     "type": "攻略資料",
-    "checked": "2026-12-03",
-    "note": "資料掲載構成を確認。元資料の情報は主に11月時点。効果・日本語名称・実機装備は未確認。"
+    "checked": "2026-12-09",
+    "note": "公開MP構成を再照合。構成作成日とは別。実機未検証。"
   },
   {
     "id": "finn-lmg-guide-v3",
-    "title": "FiNN LMG：MP・Warzone公開構成",
+    "title": "FiNN LMG：MPカスタム資料",
     "url": "https://infil.app/loadouts/finn-lmg/",
     "type": "攻略資料",
-    "checked": "2026-12-03",
-    "note": "資料掲載構成を確認。元資料の情報は主に11月時点。効果・日本語名称・実機装備は未確認。"
+    "checked": "2026-12-09",
+    "note": "公開MP構成を再照合。構成作成日とは別。実機未検証。"
   },
   {
     "id": "type-73-guide-v3",
-    "title": "Type 73：MP・Warzone公開構成",
+    "title": "Type 73：MPカスタム資料",
     "url": "https://infil.app/loadouts/type-73/",
     "type": "攻略資料",
-    "checked": "2026-12-03",
-    "note": "資料掲載構成を確認。元資料の情報は主に11月時点。効果・日本語名称・実機装備は未確認。"
+    "checked": "2026-12-09",
+    "note": "公開MP構成を再照合。構成作成日とは別。実機未検証。"
   },
   {
     "id": "apoc-338-guide-v3",
-    "title": "APOC-338：MP・Warzone公開構成",
+    "title": "APOC-338：MPカスタム資料",
     "url": "https://infil.app/loadouts/apoc-338/",
     "type": "攻略資料",
-    "checked": "2026-12-03",
-    "note": "資料掲載構成を確認。元資料の情報は主に11月時点。効果・日本語名称・実機装備は未確認。"
+    "checked": "2026-12-09",
+    "note": "公開MP構成を再照合。構成作成日とは別。実機未検証。"
   },
   {
     "id": "mar-9-guide-v3",
-    "title": "MAR-9：MP・Warzone公開構成",
+    "title": "MAR-9：MPカスタム資料",
     "url": "https://infil.app/loadouts/mar-9/",
     "type": "攻略資料",
-    "checked": "2026-12-03",
-    "note": "資料掲載構成を確認。元資料の情報は主に11月時点。効果・日本語名称・実機装備は未確認。"
+    "checked": "2026-12-09",
+    "note": "公開MP構成を再照合。構成作成日とは別。実機未検証。"
   },
   {
     "id": "oris-8-6-guide-v3",
-    "title": "Oris 8.6：MP・Warzone公開構成",
+    "title": "Oris 8.6：MPカスタム資料",
     "url": "https://infil.app/loadouts/oris-8-6/",
     "type": "攻略資料",
-    "checked": "2026-12-03",
-    "note": "資料掲載構成を確認。元資料の情報は主に11月時点。効果・日本語名称・実機装備は未確認。"
+    "checked": "2026-12-09",
+    "note": "公開MP構成を再照合。構成作成日とは別。実機未検証。"
   },
   {
     "id": "mosin-nagant-guide-v3",
-    "title": "Mosin-Nagant：MP・Warzone公開構成",
+    "title": "Mosin-Nagant：MPカスタム資料",
     "url": "https://infil.app/loadouts/mosin-nagant/",
     "type": "攻略資料",
-    "checked": "2026-12-03",
-    "note": "資料掲載構成を確認。元資料の情報は主に11月時点。効果・日本語名称・実機装備は未確認。"
+    "checked": "2026-12-09",
+    "note": "公開MP構成を再照合。構成作成日とは別。実機未検証。"
   },
   {
     "id": "kg-7-vulcan-guide-v3",
-    "title": "KG-7 Vulcan：MP・Warzone公開構成",
+    "title": "KG-7 Vulcan：MPカスタム資料",
     "url": "https://infil.app/loadouts/kg-7-vulcan/",
     "type": "攻略資料",
-    "checked": "2026-12-03",
-    "note": "資料掲載構成を確認。元資料の情報は主に11月時点。効果・日本語名称・実機装備は未確認。"
+    "checked": "2026-12-09",
+    "note": "公開MP構成を再照合。構成作成日とは別。実機未検証。"
   },
   {
     "id": "astaroth-57-guide-v3",
-    "title": "Astaroth .57：MP・Warzone公開構成",
+    "title": "Astaroth .57：MPカスタム資料",
     "url": "https://infil.app/loadouts/astaroth-57/",
     "type": "攻略資料",
-    "checked": "2026-12-03",
-    "note": "資料掲載構成を確認。元資料の情報は主に11月時点。効果・日本語名称・実機装備は未確認。"
+    "checked": "2026-12-09",
+    "note": "公開MP構成を再照合。構成作成日とは別。実機未検証。"
   },
   {
     "id": "signal-50-guide-v3",
-    "title": "Signal 50：MP・Warzone公開構成",
+    "title": "Signal 50：MPカスタム資料",
     "url": "https://infil.app/loadouts/signal-50/",
     "type": "攻略資料",
-    "checked": "2026-12-03",
-    "note": "資料掲載構成を確認。元資料の情報は主に11月時点。効果・日本語名称・実機装備は未確認。"
+    "checked": "2026-12-09",
+    "note": "公開MP構成を再照合。構成作成日とは別。実機未検証。"
   },
   {
     "id": "sang-9mm-guide-v3",
-    "title": "SANG 9mm：MP・Warzone公開構成",
+    "title": "SANG 9mm：MPカスタム資料",
     "url": "https://infil.app/loadouts/sang-9mm/",
     "type": "攻略資料",
-    "checked": "2026-12-03",
-    "note": "資料掲載構成を確認。元資料の情報は主に11月時点。効果・日本語名称・実機装備は未確認。"
+    "checked": "2026-12-09",
+    "note": "公開MP構成を再照合。構成作成日とは別。実機未検証。"
   },
   {
     "id": "krait-p68-guide-v3",
-    "title": "Krait P68：MP・Warzone公開構成",
+    "title": "Krait P68：MPカスタム資料",
     "url": "https://infil.app/loadouts/krait-p68/",
     "type": "攻略資料",
-    "checked": "2026-12-03",
-    "note": "資料掲載構成を確認。元資料の情報は主に11月時点。効果・日本語名称・実機装備は未確認。"
+    "checked": "2026-12-09",
+    "note": "公開MP構成を再照合。構成作成日とは別。実機未検証。"
   },
   {
     "id": "50-gs-guide-v3",
-    "title": ".50 GS：MP・Warzone公開構成",
+    "title": ".50 GS：MPカスタム資料",
     "url": "https://infil.app/loadouts/50-gs/",
     "type": "攻略資料",
-    "checked": "2026-12-03",
-    "note": "資料掲載構成を確認。元資料の情報は主に11月時点。効果・日本語名称・実機装備は未確認。"
+    "checked": "2026-12-09",
+    "note": "公開MP構成を再照合。構成作成日とは別。実機未検証。"
   },
   {
     "id": "mojave-357-guide-v3",
-    "title": "Mojave .357：MP・Warzone公開構成",
+    "title": "Mojave .357：MPカスタム資料",
     "url": "https://infil.app/loadouts/mojave-357/",
     "type": "攻略資料",
-    "checked": "2026-12-03",
-    "note": "資料掲載構成を確認。元資料の情報は主に11月時点。効果・日本語名称・実機装備は未確認。"
+    "checked": "2026-12-09",
+    "note": "公開MP構成を再照合。構成作成日とは別。実機未検証。"
+  },
+  {
+    "id": "m4-mp-current",
+    "title": "COD Loadout：M4 MP構成（12月8日データ）",
+    "url": "https://codloadout.gitlab.io/mw4/weapons/m4/best-build/",
+    "type": "攻略資料",
+    "checked": "2026-12-09",
+    "note": "公開資料・実機未検証。"
+  },
+  {
+    "id": "m16-mp",
+    "title": "MW4 マルチプレイヤー構成（M16 Burst）",
+    "url": "https://warzoneloadout.games/mw4",
+    "type": "攻略資料",
+    "checked": "2026-12-09",
+    "note": "公開資料・実機未検証。"
+  },
+  {
+    "id": "patriot-mp",
+    "title": "Dexerto：AR MP構成",
+    "url": "https://www.dexerto.com/wikis/modern-warfare-4/assault-rifle-tier-list/",
+    "type": "攻略資料",
+    "checked": "2026-12-09",
+    "note": "公開資料・実機未検証。"
+  },
+  {
+    "id": "krait-mp",
+    "title": "CODMunity：Krait P68 MP構成",
+    "url": "https://codmunity.gg/ja/loadout/codmunity-krait-p68-mw4-versatile-1",
+    "type": "攻略資料",
+    "checked": "2026-12-09",
+    "note": "公開資料・実機未検証。"
+  },
+  {
+    "id": "jak-dot",
+    "title": "Dot Esports：JAK 12 腰撃ちMP構成（12月7日）",
+    "url": "https://dotesports.com/call-of-duty/guides/best-jak-12-loadout-mw4",
+    "type": "攻略資料",
+    "checked": "2026-12-09",
+    "note": "公開資料・実機未検証。"
+  },
+  {
+    "id": "jak-infil",
+    "title": "Infil：JAK 12 MP構成",
+    "url": "https://infil.app/loadouts/jak-12/",
+    "type": "攻略資料",
+    "checked": "2026-12-09",
+    "note": "公開資料・実機未検証。"
+  },
+  {
+    "id": "jak-gg",
+    "title": "GGRanked：JAK 12 使用実績（12月8日UTC）",
+    "url": "https://ggranked.com/games/call-of-duty-modern-warfare-4/meta/weapons/jak-12",
+    "type": "攻略資料",
+    "checked": "2026-12-09",
+    "note": "公開資料・実機未検証。"
+  },
+  {
+    "id": "jak-official",
+    "title": "公式：JAK 12 武器ガイド",
+    "url": "https://www.callofduty.com/guides/modernwarfare4/weapons/shotgun/s1/jak-12",
+    "type": "公式",
+    "checked": "2026-12-09",
+    "note": "公開資料・実機未検証。"
+  },
+  {
+    "id": "talon-official",
+    "title": "公式：ZLR Talonhawk 武器ガイド",
+    "url": "https://www.callofduty.com/guides/modernwarfare4/weapons/knife/s1/zlr-talonhawk",
+    "type": "公式",
+    "checked": "2026-12-09",
+    "note": "公開資料・実機未検証。"
   }
 ]

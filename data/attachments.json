@@ -26,7 +26,9 @@
     "name": "Schlager STB Grip",
     "language": "英語表記（日本語ゲーム内名称未照合）",
     "sources": [
-      "m4-guide"
+      "m4-guide",
+      "m4-mp-current",
+      "m16-mp"
     ]
   },
   {
@@ -46,7 +48,8 @@
     "name": "FSS Tac90 Grip",
     "language": "英語表記（日本語ゲーム内名称未照合）",
     "sources": [
-      "m4-guide"
+      "m4-guide",
+      "m16-mp"
     ]
   },
   {
@@ -86,7 +89,9 @@
     "name": "ZLR Type C",
     "language": "英語表記（日本語ゲーム内名称未照合）",
     "sources": [
-      "m4-guide"
+      "m4-guide",
+      "m4-mp-current",
+      "m16-mp"
     ]
   },
   {
@@ -96,7 +101,8 @@
     "name": "XRK Mil-Tac Suppressor",
     "language": "英語表記（日本語ゲーム内名称未照合）",
     "sources": [
-      "m4-guide"
+      "m4-guide",
+      "m16-mp"
     ]
   },
   {
@@ -106,27 +112,8 @@
     "name": "Hurricane Grip",
     "language": "英語表記（日本語ゲーム内名称未照合）",
     "sources": [
-      "m4-guide"
-    ]
-  },
-  {
-    "id": "m4--hurricane-stock",
-    "weapon": "m4",
-    "slot": "ストック",
-    "name": "Hurricane Stock",
-    "language": "英語表記（日本語ゲーム内名称未照合）",
-    "sources": [
-      "m4-guide"
-    ]
-  },
-  {
-    "id": "m4--sa-laz-500",
-    "weapon": "m4",
-    "slot": "レーザー",
-    "name": "SA Laz-500",
-    "language": "英語表記（日本語ゲーム内名称未照合）",
-    "sources": [
-      "m4-guide"
+      "m4-guide",
+      "m4-mp-current"
     ]
   },
   {
@@ -180,16 +167,6 @@
     ]
   },
   {
-    "id": "han-86--cronen-r808",
-    "weapon": "han-86",
-    "slot": "サイト",
-    "name": "Cronen R808",
-    "language": "英語表記（日本語ゲーム内名称未照合）",
-    "sources": [
-      "han-86-guide"
-    ]
-  },
-  {
     "id": "han-86--fss-is300",
     "weapon": "han-86",
     "slot": "マズル",
@@ -200,30 +177,10 @@
     ]
   },
   {
-    "id": "han-86--hanbit-lightning-7-465mm",
-    "weapon": "han-86",
-    "slot": "バレル",
-    "name": "Hanbit Lightning-7 465mm",
-    "language": "英語表記（日本語ゲーム内名称未照合）",
-    "sources": [
-      "han-86-guide"
-    ]
-  },
-  {
     "id": "han-86--45-round-mag",
     "weapon": "han-86",
     "slot": "マガジン",
     "name": "45 Round Mag",
-    "language": "英語表記（日本語ゲーム内名称未照合）",
-    "sources": [
-      "han-86-guide"
-    ]
-  },
-  {
-    "id": "han-86--5-56-nato-high-velocity",
-    "weapon": "han-86",
-    "slot": "弾薬",
-    "name": "5.56 NATO High Velocity",
     "language": "英語表記（日本語ゲーム内名称未照合）",
     "sources": [
       "han-86-guide"
@@ -320,56 +277,6 @@
     ]
   },
   {
-    "id": "hyeon-burst--locus-px3-canted",
-    "weapon": "hyeon-burst",
-    "slot": "サイト",
-    "name": "Locus PX3 Canted",
-    "language": "英語表記（日本語ゲーム内名称未照合）",
-    "sources": [
-      "hyeon-burst-guide"
-    ]
-  },
-  {
-    "id": "hyeon-burst--fss-is300",
-    "weapon": "hyeon-burst",
-    "slot": "マズル",
-    "name": "FSS IS300",
-    "language": "英語表記（日本語ゲーム内名称未照合）",
-    "sources": [
-      "hyeon-burst-guide"
-    ]
-  },
-  {
-    "id": "hyeon-burst--mugi-seungri-0p-609mm",
-    "weapon": "hyeon-burst",
-    "slot": "バレル",
-    "name": "Mugi Seungri-0P 609mm",
-    "language": "英語表記（日本語ゲーム内名称未照合）",
-    "sources": [
-      "hyeon-burst-guide"
-    ]
-  },
-  {
-    "id": "hyeon-burst--40-round-mag",
-    "weapon": "hyeon-burst",
-    "slot": "マガジン",
-    "name": "40 Round Mag",
-    "language": "英語表記（日本語ゲーム内名称未照合）",
-    "sources": [
-      "hyeon-burst-guide"
-    ]
-  },
-  {
-    "id": "hyeon-burst--6-8x43mm-high-velocity",
-    "weapon": "hyeon-burst",
-    "slot": "弾薬",
-    "name": "6.8x43mm High Velocity",
-    "language": "英語表記（日本語ゲーム内名称未照合）",
-    "sources": [
-      "hyeon-burst-guide"
-    ]
-  },
-  {
     "id": "hyeon-burst--sa-laz-500",
     "weapon": "hyeon-burst",
     "slot": "レーザー",
@@ -436,7 +343,8 @@
     "name": "35 Round Mag",
     "language": "英語表記（日本語ゲーム内名称未照合）",
     "sources": [
-      "patriot-xmr-guide"
+      "patriot-xmr-guide",
+      "patriot-mp"
     ]
   },
   {
@@ -444,36 +352,6 @@
     "weapon": "patriot-xmr",
     "slot": "アンダーバレル",
     "name": "FSS Tac90 Grip",
-    "language": "英語表記（日本語ゲーム内名称未照合）",
-    "sources": [
-      "patriot-xmr-guide"
-    ]
-  },
-  {
-    "id": "patriot-xmr--cronen-r808",
-    "weapon": "patriot-xmr",
-    "slot": "サイト",
-    "name": "Cronen R808",
-    "language": "英語表記（日本語ゲーム内名称未照合）",
-    "sources": [
-      "patriot-xmr-guide"
-    ]
-  },
-  {
-    "id": "patriot-xmr--so-898f-19",
-    "weapon": "patriot-xmr",
-    "slot": "バレル",
-    "name": "SO 898F 19\"",
-    "language": "英語表記（日本語ゲーム内名称未照合）",
-    "sources": [
-      "patriot-xmr-guide"
-    ]
-  },
-  {
-    "id": "patriot-xmr--50-round-drum-mag",
-    "weapon": "patriot-xmr",
-    "slot": "マガジン",
-    "name": "50 Round Drum Mag",
     "language": "英語表記（日本語ゲーム内名称未照合）",
     "sources": [
       "patriot-xmr-guide"
@@ -496,7 +374,8 @@
     "name": "SA Laz-500",
     "language": "英語表記（日本語ゲーム内名称未照合）",
     "sources": [
-      "patriot-xmr-guide"
+      "patriot-xmr-guide",
+      "patriot-mp"
     ]
   },
   {
@@ -506,7 +385,8 @@
     "name": "Meiko 30CAL-SP",
     "language": "英語表記（日本語ゲーム内名称未照合）",
     "sources": [
-      "patriot-xmr-guide"
+      "patriot-xmr-guide",
+      "patriot-mp"
     ]
   },
   {
@@ -516,7 +396,8 @@
     "name": "Schlager Attack-7 Grip",
     "language": "英語表記（日本語ゲーム内名称未照合）",
     "sources": [
-      "patriot-xmr-guide"
+      "patriot-xmr-guide",
+      "patriot-mp"
     ]
   },
   {
@@ -630,26 +511,6 @@
     ]
   },
   {
-    "id": "iso-nightshade--exp-g2-44-stock",
-    "weapon": "iso-nightshade",
-    "slot": "ストック",
-    "name": "EXP G2-44 Stock",
-    "language": "英語表記（日本語ゲーム内名称未照合）",
-    "sources": [
-      "iso-nightshade-guide"
-    ]
-  },
-  {
-    "id": "iso-nightshade--9mm-parabellum-high-velocity",
-    "weapon": "iso-nightshade",
-    "slot": "弾薬",
-    "name": "9mm Parabellum High Velocity",
-    "language": "英語表記（日本語ゲーム内名称未照合）",
-    "sources": [
-      "iso-nightshade-guide"
-    ]
-  },
-  {
     "id": "wz-55-striga--ftac-silent-recon",
     "weapon": "wz-55-striga",
     "slot": "マズル",
@@ -694,26 +555,6 @@
     "weapon": "wz-55-striga",
     "slot": "マガジン",
     "name": "35 Round Mag",
-    "language": "英語表記（日本語ゲーム内名称未照合）",
-    "sources": [
-      "wz-55-striga-guide"
-    ]
-  },
-  {
-    "id": "wz-55-striga--gw-sender-500",
-    "weapon": "wz-55-striga",
-    "slot": "バレル",
-    "name": "GW Sender 500",
-    "language": "英語表記（日本語ゲーム内名称未照合）",
-    "sources": [
-      "wz-55-striga-guide"
-    ]
-  },
-  {
-    "id": "wz-55-striga--50-round-drum-mag",
-    "weapon": "wz-55-striga",
-    "slot": "マガジン",
-    "name": "50 Round Drum Mag",
     "language": "英語表記（日本語ゲーム内名称未照合）",
     "sources": [
       "wz-55-striga-guide"
@@ -933,16 +774,6 @@
     ]
   },
   {
-    "id": "warlord--12-gauge-slug",
-    "weapon": "warlord",
-    "slot": "弾薬",
-    "name": "12 Gauge Slug",
-    "language": "英語表記（日本語ゲーム内名称未照合）",
-    "sources": [
-      "warlord-guide"
-    ]
-  },
-  {
     "id": "cronen-osprey--xrk-mil-tac-suppressor",
     "weapon": "cronen-osprey",
     "slot": "マズル",
@@ -1103,26 +934,6 @@
     ]
   },
   {
-    "id": "csg-35--rtr-8-pro",
-    "weapon": "csg-35",
-    "slot": "マズル",
-    "name": "RTR-8 Pro",
-    "language": "英語表記（日本語ゲーム内名称未照合）",
-    "sources": [
-      "csg-guide"
-    ]
-  },
-  {
-    "id": "csg-35--9mm-parabellum-high-velocity",
-    "weapon": "csg-35",
-    "slot": "弾薬",
-    "name": "9mm Parabellum High Velocity",
-    "language": "英語表記（日本語ゲーム内名称未照合）",
-    "sources": [
-      "csg-guide"
-    ]
-  },
-  {
     "id": "kastov-762--fjx-ghostfire-16-3",
     "weapon": "kastov-762",
     "slot": "バレル",
@@ -1183,36 +994,6 @@
     ]
   },
   {
-    "id": "kastov-762--gauge-12-mono",
-    "weapon": "kastov-762",
-    "slot": "マズル",
-    "name": "Gauge-12 Mono",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "kastov-762-guide-v3"
-    ]
-  },
-  {
-    "id": "kastov-762--bcs-k-589mm-barrel",
-    "weapon": "kastov-762",
-    "slot": "バレル",
-    "name": "BCS-K 589mm Barrel",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "kastov-762-guide-v3"
-    ]
-  },
-  {
-    "id": "kastov-762--hanbit-blitz-v-9",
-    "weapon": "kastov-762",
-    "slot": "ストック",
-    "name": "Hanbit Blitz v.9",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "kastov-762-guide-v3"
-    ]
-  },
-  {
     "id": "oden--tv-multical-77",
     "weapon": "oden",
     "slot": "マズル",
@@ -1267,26 +1048,6 @@
     "weapon": "oden",
     "slot": "サイト",
     "name": "SZ Lonewolf Holo",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "oden-guide-v3"
-    ]
-  },
-  {
-    "id": "oden--rockfall-900-barrel",
-    "weapon": "oden",
-    "slot": "バレル",
-    "name": "Rockfall-900 Barrel",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "oden-guide-v3"
-    ]
-  },
-  {
-    "id": "oden--12-7x55mm-high-velocity",
-    "weapon": "oden",
-    "slot": "弾薬",
-    "name": "12.7x55mm High Velocity",
     "language": "英語表記（ゲーム内日本語名未照合）",
     "sources": [
       "oden-guide-v3"
@@ -1373,16 +1134,6 @@
     ]
   },
   {
-    "id": "axion--ta-harrow-stock",
-    "weapon": "axion",
-    "slot": "ストック",
-    "name": "TA Harrow Stock",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "axion-guide-v3"
-    ]
-  },
-  {
     "id": "axion--xrk-09-rtac-pro",
     "weapon": "axion",
     "slot": "バレル",
@@ -1453,26 +1204,6 @@
     ]
   },
   {
-    "id": "cronen-squall--cronen-r808",
-    "weapon": "cronen-squall",
-    "slot": "サイト",
-    "name": "Cronen R808",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "cronen-squall-guide-v3"
-    ]
-  },
-  {
-    "id": "cronen-squall--exp-undertow-gen-2",
-    "weapon": "cronen-squall",
-    "slot": "マズル",
-    "name": "EXP Undertow Gen. 2",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "cronen-squall-guide-v3"
-    ]
-  },
-  {
     "id": "cronen-squall--6-8-wrath-high-velocity",
     "weapon": "cronen-squall",
     "slot": "弾薬",
@@ -1533,16 +1264,6 @@
     ]
   },
   {
-    "id": "vel-46--ta-tacpro-56",
-    "weapon": "vel-46",
-    "slot": "マズル",
-    "name": "TA TacPro-56",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "vel-46-guide-v3"
-    ]
-  },
-  {
     "id": "vel-46--rv-b-v2-barrel",
     "weapon": "vel-46",
     "slot": "バレル",
@@ -1557,26 +1278,6 @@
     "weapon": "vel-46",
     "slot": "アンダーバレル",
     "name": "FSS Fireline Grip",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "vel-46-guide-v3"
-    ]
-  },
-  {
-    "id": "vel-46--exp-u-turn-stock",
-    "weapon": "vel-46",
-    "slot": "ストック",
-    "name": "EXP U-Turn Stock",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "vel-46-guide-v3"
-    ]
-  },
-  {
-    "id": "vel-46--4-6x30mm-high-velocity",
-    "weapon": "vel-46",
-    "slot": "弾薬",
-    "name": "4.6x30mm High Velocity",
     "language": "英語表記（ゲーム内日本語名未照合）",
     "sources": [
       "vel-46-guide-v3"
@@ -1627,36 +1328,6 @@
     "weapon": "ppsh-41",
     "slot": "サイト",
     "name": "ZLR Type C",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "ppsh-41-guide-v3"
-    ]
-  },
-  {
-    "id": "ppsh-41--full-port-comp",
-    "weapon": "ppsh-41",
-    "slot": "マズル",
-    "name": "Full Port Comp",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "ppsh-41-guide-v3"
-    ]
-  },
-  {
-    "id": "ppsh-41--tt-banseok-24n",
-    "weapon": "ppsh-41",
-    "slot": "バレル",
-    "name": "TT Banseok-24N",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "ppsh-41-guide-v3"
-    ]
-  },
-  {
-    "id": "ppsh-41--mire-50-tac-grip",
-    "weapon": "ppsh-41",
-    "slot": "アンダーバレル",
-    "name": "Mire-50 Tac Grip",
     "language": "英語表記（ゲーム内日本語名未照合）",
     "sources": [
       "ppsh-41-guide-v3"
@@ -1723,50 +1394,10 @@
     ]
   },
   {
-    "id": "x-58-nyx--lx3-v-409mm",
-    "weapon": "x-58-nyx",
-    "slot": "バレル",
-    "name": "LX3-V 409mm",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "x-58-nyx-guide-v3"
-    ]
-  },
-  {
-    "id": "x-58-nyx--fss-fireline-grip",
-    "weapon": "x-58-nyx",
-    "slot": "アンダーバレル",
-    "name": "FSS Fireline Grip",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "x-58-nyx-guide-v3"
-    ]
-  },
-  {
     "id": "x-58-nyx--60-round-mag",
     "weapon": "x-58-nyx",
     "slot": "マガジン",
     "name": "60 Round Mag",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "x-58-nyx-guide-v3"
-    ]
-  },
-  {
-    "id": "x-58-nyx--mugi-050-t-grip",
-    "weapon": "x-58-nyx",
-    "slot": "リアグリップ",
-    "name": "Mugi 050-T Grip",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "x-58-nyx-guide-v3"
-    ]
-  },
-  {
-    "id": "x-58-nyx--mugi-hul-73-m-stock",
-    "weapon": "x-58-nyx",
-    "slot": "ストック",
-    "name": "Mugi HUL-73.M Stock",
     "language": "英語表記（ゲーム内日本語名未照合）",
     "sources": [
       "x-58-nyx-guide-v3"
@@ -1833,46 +1464,6 @@
     ]
   },
   {
-    "id": "finn-lmg--fss-is300",
-    "weapon": "finn-lmg",
-    "slot": "マズル",
-    "name": "FSS IS300",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "finn-lmg-guide-v3"
-    ]
-  },
-  {
-    "id": "finn-lmg--ta-sustain-99-20",
-    "weapon": "finn-lmg",
-    "slot": "バレル",
-    "name": "TA Sustain-99 20\"",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "finn-lmg-guide-v3"
-    ]
-  },
-  {
-    "id": "finn-lmg--schlager-km60-g",
-    "weapon": "finn-lmg",
-    "slot": "リアグリップ",
-    "name": "Schlager KM60-G",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "finn-lmg-guide-v3"
-    ]
-  },
-  {
-    "id": "finn-lmg--5-56-nato-high-velocity",
-    "weapon": "finn-lmg",
-    "slot": "弾薬",
-    "name": "5.56 NATO High Velocity",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "finn-lmg-guide-v3"
-    ]
-  },
-  {
     "id": "type-73--gauge-12-mono",
     "weapon": "type-73",
     "slot": "マズル",
@@ -1917,36 +1508,6 @@
     "weapon": "type-73",
     "slot": "アンダーバレル",
     "name": "Bruen Renegade Grip",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "type-73-guide-v3"
-    ]
-  },
-  {
-    "id": "type-73--sz-helios-holo",
-    "weapon": "type-73",
-    "slot": "サイト",
-    "name": "SZ Helios Holo",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "type-73-guide-v3"
-    ]
-  },
-  {
-    "id": "type-73--haebang-et-9d-772mm",
-    "weapon": "type-73",
-    "slot": "バレル",
-    "name": "Haebang ET-9D 772mm",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "type-73-guide-v3"
-    ]
-  },
-  {
-    "id": "type-73--assault-l5-grip",
-    "weapon": "type-73",
-    "slot": "リアグリップ",
-    "name": "Assault-L5 Grip",
     "language": "英語表記（ゲーム内日本語名未照合）",
     "sources": [
       "type-73-guide-v3"
@@ -2063,26 +1624,6 @@
     ]
   },
   {
-    "id": "apoc-338--sz-helios-holo",
-    "weapon": "apoc-338",
-    "slot": "サイト",
-    "name": "SZ Helios Holo",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "apoc-338-guide-v3"
-    ]
-  },
-  {
-    "id": "apoc-338--fss-tcb-1-grip",
-    "weapon": "apoc-338",
-    "slot": "リアグリップ",
-    "name": "FSS TCB-1 Grip",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "apoc-338-guide-v3"
-    ]
-  },
-  {
     "id": "apoc-338--exp-arc-7-stock",
     "weapon": "apoc-338",
     "slot": "ストック",
@@ -2153,26 +1694,6 @@
     ]
   },
   {
-    "id": "mar-9--exp-undertow-gen-2",
-    "weapon": "mar-9",
-    "slot": "マズル",
-    "name": "EXP Undertow Gen. 2",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "mar-9-guide-v3"
-    ]
-  },
-  {
-    "id": "mar-9--lm-class-6-hbl",
-    "weapon": "mar-9",
-    "slot": "バレル",
-    "name": "LM Class 6 HBL",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "mar-9-guide-v3"
-    ]
-  },
-  {
     "id": "mar-9--hanbit-wrap-76",
     "weapon": "mar-9",
     "slot": "リアグリップ",
@@ -2227,46 +1748,6 @@
     "weapon": "oris-8-6",
     "slot": "アンダーバレル",
     "name": "FSS Tac90 Grip",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "oris-8-6-guide-v3"
-    ]
-  },
-  {
-    "id": "oris-8-6--sz-helios-holo",
-    "weapon": "oris-8-6",
-    "slot": "サイト",
-    "name": "SZ Helios Holo",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "oris-8-6-guide-v3"
-    ]
-  },
-  {
-    "id": "oris-8-6--exp-shadow-70-14",
-    "weapon": "oris-8-6",
-    "slot": "バレル",
-    "name": "EXP Shadow-70 14\"",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "oris-8-6-guide-v3"
-    ]
-  },
-  {
-    "id": "oris-8-6--20-round-mag",
-    "weapon": "oris-8-6",
-    "slot": "マガジン",
-    "name": "20 Round Mag",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "oris-8-6-guide-v3"
-    ]
-  },
-  {
-    "id": "oris-8-6--bruen-c-wrap-60",
-    "weapon": "oris-8-6",
-    "slot": "リアグリップ",
-    "name": "Bruen C-Wrap 60",
     "language": "英語表記（ゲーム内日本語名未照合）",
     "sources": [
       "oris-8-6-guide-v3"
@@ -2373,50 +1854,10 @@
     ]
   },
   {
-    "id": "mosin-nagant--schlager-7x",
-    "weapon": "mosin-nagant",
-    "slot": "サイト",
-    "name": "Schlager 7x",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "mosin-nagant-guide-v3"
-    ]
-  },
-  {
     "id": "mosin-nagant--ftac-silent-recon",
     "weapon": "mosin-nagant",
     "slot": "マズル",
     "name": "FTAC Silent Recon",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "mosin-nagant-guide-v3"
-    ]
-  },
-  {
-    "id": "mosin-nagant--mosin-k025-barrel",
-    "weapon": "mosin-nagant",
-    "slot": "バレル",
-    "name": "Mosin K025 Barrel",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "mosin-nagant-guide-v3"
-    ]
-  },
-  {
-    "id": "mosin-nagant--xrk-clutch-ls",
-    "weapon": "mosin-nagant",
-    "slot": "レーザー",
-    "name": "XRK Clutch-LS",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "mosin-nagant-guide-v3"
-    ]
-  },
-  {
-    "id": "mosin-nagant--7-62x54mmr-high-velocity",
-    "weapon": "mosin-nagant",
-    "slot": "弾薬",
-    "name": "7.62x54mmR High Velocity",
     "language": "英語表記（ゲーム内日本語名未照合）",
     "sources": [
       "mosin-nagant-guide-v3"
@@ -2467,46 +1908,6 @@
     "weapon": "kg-7-vulcan",
     "slot": "コーム",
     "name": "TT Type 40 Comb",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "kg-7-vulcan-guide-v3"
-    ]
-  },
-  {
-    "id": "kg-7-vulcan--gauge-12-mono",
-    "weapon": "kg-7-vulcan",
-    "slot": "マズル",
-    "name": "Gauge-12 Mono",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "kg-7-vulcan-guide-v3"
-    ]
-  },
-  {
-    "id": "kg-7-vulcan--haebang-rmt762-29",
-    "weapon": "kg-7-vulcan",
-    "slot": "バレル",
-    "name": "Haebang RMT762 29\"",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "kg-7-vulcan-guide-v3"
-    ]
-  },
-  {
-    "id": "kg-7-vulcan--tt-g76-rp-stock",
-    "weapon": "kg-7-vulcan",
-    "slot": "ストック",
-    "name": "TT G76-RP Stock",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "kg-7-vulcan-guide-v3"
-    ]
-  },
-  {
-    "id": "kg-7-vulcan--7-62x54mmr-high-velocity",
-    "weapon": "kg-7-vulcan",
-    "slot": "弾薬",
-    "name": "7.62x54mmR High Velocity",
     "language": "英語表記（ゲーム内日本語名未照合）",
     "sources": [
       "kg-7-vulcan-guide-v3"
@@ -2613,40 +2014,10 @@
     ]
   },
   {
-    "id": "astaroth-57--usenko-900-bl-x",
-    "weapon": "astaroth-57",
-    "slot": "マズル",
-    "name": "Usenko 900 BL-X",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "astaroth-57-guide-v3"
-    ]
-  },
-  {
-    "id": "astaroth-57--ftac-harbinger-45",
-    "weapon": "astaroth-57",
-    "slot": "バレル",
-    "name": "FTAC Harbinger 45\"",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "astaroth-57-guide-v3"
-    ]
-  },
-  {
     "id": "astaroth-57--usenko-v8-lkr",
     "weapon": "astaroth-57",
     "slot": "ストック",
     "name": "Usenko V8-LKR",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "astaroth-57-guide-v3"
-    ]
-  },
-  {
-    "id": "astaroth-57--schlager-visiv-5",
-    "weapon": "astaroth-57",
-    "slot": "レーザー",
-    "name": "Schlager Visiv-5",
     "language": "英語表記（ゲーム内日本語名未照合）",
     "sources": [
       "astaroth-57-guide-v3"
@@ -2707,26 +2078,6 @@
     "weapon": "signal-50",
     "slot": "リアグリップ",
     "name": "GL Zero Drop 6",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "signal-50-guide-v3"
-    ]
-  },
-  {
-    "id": "signal-50--fss-hoc-30",
-    "weapon": "signal-50",
-    "slot": "マズル",
-    "name": "FSS HOC-30",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "signal-50-guide-v3"
-    ]
-  },
-  {
-    "id": "signal-50--mr50-tyrant-29",
-    "weapon": "signal-50",
-    "slot": "バレル",
-    "name": "MR50 Tyrant 29\"",
     "language": "英語表記（ゲーム内日本語名未照合）",
     "sources": [
       "signal-50-guide-v3"
@@ -2803,30 +2154,10 @@
     ]
   },
   {
-    "id": "sang-9mm--sfo-proto-33",
-    "weapon": "sang-9mm",
-    "slot": "マズル",
-    "name": "SFO Proto-33",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "sang-9mm-guide-v3"
-    ]
-  },
-  {
     "id": "sang-9mm--tt-cp-9mm-barrel",
     "weapon": "sang-9mm",
     "slot": "バレル",
     "name": "TT CP-9mm Barrel",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "sang-9mm-guide-v3"
-    ]
-  },
-  {
-    "id": "sang-9mm--xrk-m-line-grip",
-    "weapon": "sang-9mm",
-    "slot": "リアグリップ",
-    "name": "XRK M-Line Grip",
     "language": "英語表記（ゲーム内日本語名未照合）",
     "sources": [
       "sang-9mm-guide-v3"
@@ -2869,7 +2200,8 @@
     "name": "MAGTAC .45",
     "language": "英語表記（ゲーム内日本語名未照合）",
     "sources": [
-      "krait-p68-guide-v3"
+      "krait-p68-guide-v3",
+      "krait-mp"
     ]
   },
   {
@@ -2889,7 +2221,8 @@
     "name": "P68 Tapper 9",
     "language": "英語表記（ゲーム内日本語名未照合）",
     "sources": [
-      "krait-p68-guide-v3"
+      "krait-p68-guide-v3",
+      "krait-mp"
     ]
   },
   {
@@ -2899,17 +2232,8 @@
     "name": "SFO Proto-33",
     "language": "英語表記（ゲーム内日本語名未照合）",
     "sources": [
-      "krait-p68-guide-v3"
-    ]
-  },
-  {
-    "id": "krait-p68--xrk-doc-40-6",
-    "weapon": "krait-p68",
-    "slot": "バレル",
-    "name": "XRK Doc-40 6\"",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "krait-p68-guide-v3"
+      "krait-p68-guide-v3",
+      "krait-mp"
     ]
   },
   {
@@ -2917,16 +2241,6 @@
     "weapon": "krait-p68",
     "slot": "マガジン",
     "name": "20 Round Mag",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "krait-p68-guide-v3"
-    ]
-  },
-  {
-    "id": "krait-p68--shonay-r-wrap",
-    "weapon": "krait-p68",
-    "slot": "リアグリップ",
-    "name": "Shonay R-Wrap",
     "language": "英語表記（ゲーム内日本語名未照合）",
     "sources": [
       "krait-p68-guide-v3"
@@ -2983,50 +2297,10 @@
     ]
   },
   {
-    "id": "50-gs--kv-corsac-holo",
-    "weapon": "50-gs",
-    "slot": "サイト",
-    "name": "KV Corsac Holo",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "50-gs-guide-v3"
-    ]
-  },
-  {
-    "id": "50-gs--bruen-retort-50",
-    "weapon": "50-gs",
-    "slot": "マズル",
-    "name": "Bruen Retort .50",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "50-gs-guide-v3"
-    ]
-  },
-  {
     "id": "50-gs--25-round-drum-mag",
     "weapon": "50-gs",
     "slot": "マガジン",
     "name": "25 Round Drum Mag",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "50-gs-guide-v3"
-    ]
-  },
-  {
-    "id": "50-gs--tt-iron-guard-kit",
-    "weapon": "50-gs",
-    "slot": "リアグリップ",
-    "name": "TT Iron Guard Kit",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "50-gs-guide-v3"
-    ]
-  },
-  {
-    "id": "50-gs--corvus-aves-3",
-    "weapon": "50-gs",
-    "slot": "レーザー",
-    "name": "Corvus Aves-3",
     "language": "英語表記（ゲーム内日本語名未照合）",
     "sources": [
       "50-gs-guide-v3"
@@ -3093,26 +2367,6 @@
     ]
   },
   {
-    "id": "mojave-357--xrk-greywolf-7-5",
-    "weapon": "mojave-357",
-    "slot": "バレル",
-    "name": "XRK Greywolf 7.5\"",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "mojave-357-guide-v3"
-    ]
-  },
-  {
-    "id": "mojave-357--gw-mdl-2",
-    "weapon": "mojave-357",
-    "slot": "レーザー",
-    "name": "GW MDL-2",
-    "language": "英語表記（ゲーム内日本語名未照合）",
-    "sources": [
-      "mojave-357-guide-v3"
-    ]
-  },
-  {
     "id": "mojave-357--357-magnum-snake-shot",
     "weapon": "mojave-357",
     "slot": "弾薬",
@@ -3120,6 +2374,803 @@
     "language": "英語表記（ゲーム内日本語名未照合）",
     "sources": [
       "mojave-357-guide-v3"
+    ]
+  },
+  {
+    "id": "m4--fss-is40",
+    "weapon": "m4",
+    "slot": "マズル",
+    "name": "FSS IS40",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "m4-mp-current"
+    ]
+  },
+  {
+    "id": "m4--no-stock",
+    "weapon": "m4",
+    "slot": "ストック",
+    "name": "No Stock",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "m4-mp-current"
+    ]
+  },
+  {
+    "id": "han-86--xrk-mil-tac-suppressor",
+    "weapon": "han-86",
+    "slot": "マズル",
+    "name": "XRK Mil-Tac Suppressor",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "han-86-guide"
+    ]
+  },
+  {
+    "id": "han-86--schlager-visiv-5",
+    "weapon": "han-86",
+    "slot": "レーザー",
+    "name": "Schlager Visiv-5",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "han-86-guide"
+    ]
+  },
+  {
+    "id": "patriot-xmr--sz-prima-4-dot",
+    "weapon": "patriot-xmr",
+    "slot": "サイト",
+    "name": "SZ Prima-4 Dot",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "patriot-mp"
+    ]
+  },
+  {
+    "id": "iso-nightshade--schlager-visiv-5",
+    "weapon": "iso-nightshade",
+    "slot": "レーザー",
+    "name": "Schlager Visiv-5",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "iso-nightshade-guide"
+    ]
+  },
+  {
+    "id": "iso-nightshade--zlr-carbon-900",
+    "weapon": "iso-nightshade",
+    "slot": "バレル",
+    "name": "ZLR Carbon-900",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "iso-nightshade-guide"
+    ]
+  },
+  {
+    "id": "wz-55-striga--sz-prima-4-dot",
+    "weapon": "wz-55-striga",
+    "slot": "サイト",
+    "name": "SZ Prima-4 Dot",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "wz-55-striga-guide"
+    ]
+  },
+  {
+    "id": "wz-55-striga--ds-9x18-pro",
+    "weapon": "wz-55-striga",
+    "slot": "バレル",
+    "name": "DS 9x18 Pro",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "wz-55-striga-guide"
+    ]
+  },
+  {
+    "id": "warlord--sz-gen-6-peq",
+    "weapon": "warlord",
+    "slot": "レーザー",
+    "name": "SZ Gen.6 PEQ",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "warlord-guide"
+    ]
+  },
+  {
+    "id": "warlord--mugi-d40-stock",
+    "weapon": "warlord",
+    "slot": "ストック",
+    "name": "Mugi D40 Stock",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "warlord-guide"
+    ]
+  },
+  {
+    "id": "warlord--mugi-chujeok-800",
+    "weapon": "warlord",
+    "slot": "バレル",
+    "name": "Mugi Chujeok-800",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "warlord-guide"
+    ]
+  },
+  {
+    "id": "csg-35--xrk-fury-8",
+    "weapon": "csg-35",
+    "slot": "ストック",
+    "name": "XRK Fury-8",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "csg-guide"
+    ]
+  },
+  {
+    "id": "csg-35--9mm-parabellum-frangible",
+    "weapon": "csg-35",
+    "slot": "弾薬",
+    "name": "9mm Parabellum Frangible",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "csg-guide"
+    ]
+  },
+  {
+    "id": "kastov-762--schlager-visiv-5",
+    "weapon": "kastov-762",
+    "slot": "レーザー",
+    "name": "Schlager Visiv-5",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "kastov-762-guide-v3"
+    ]
+  },
+  {
+    "id": "kastov-762--spetsnaz-s10-stock",
+    "weapon": "kastov-762",
+    "slot": "ストック",
+    "name": "Spetsnaz S10 Stock",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "kastov-762-guide-v3"
+    ]
+  },
+  {
+    "id": "kastov-762--ivanov-qr600",
+    "weapon": "kastov-762",
+    "slot": "マズル",
+    "name": "Ivanov QR600",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "kastov-762-guide-v3"
+    ]
+  },
+  {
+    "id": "kastov-762--fss-fireline-grip",
+    "weapon": "kastov-762",
+    "slot": "アンダーバレル",
+    "name": "FSS Fireline Grip",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "kastov-762-guide-v3"
+    ]
+  },
+  {
+    "id": "oden--schlager-visiv-5",
+    "weapon": "oden",
+    "slot": "レーザー",
+    "name": "Schlager Visiv-5",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "oden-guide-v3"
+    ]
+  },
+  {
+    "id": "oden--slimline-elite",
+    "weapon": "oden",
+    "slot": "サイト",
+    "name": "Slimline Elite",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "oden-guide-v3"
+    ]
+  },
+  {
+    "id": "oden--haebang-stal-w5",
+    "weapon": "oden",
+    "slot": "ストック",
+    "name": "Haebang Stal-W5",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "oden-guide-v3"
+    ]
+  },
+  {
+    "id": "oden--bryson-bullhide-90",
+    "weapon": "oden",
+    "slot": "マズル",
+    "name": "Bryson Bullhide 90",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "oden-guide-v3"
+    ]
+  },
+  {
+    "id": "oden--fss-fireline-grip",
+    "weapon": "oden",
+    "slot": "アンダーバレル",
+    "name": "FSS Fireline Grip",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "oden-guide-v3"
+    ]
+  },
+  {
+    "id": "axion--schlager-visiv-5",
+    "weapon": "axion",
+    "slot": "レーザー",
+    "name": "Schlager Visiv-5",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "axion-guide-v3"
+    ]
+  },
+  {
+    "id": "axion--gs50-grip",
+    "weapon": "axion",
+    "slot": "リアグリップ",
+    "name": "GS50 Grip",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "axion-guide-v3"
+    ]
+  },
+  {
+    "id": "axion--fss-fireline-grip",
+    "weapon": "axion",
+    "slot": "アンダーバレル",
+    "name": "FSS Fireline Grip",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "axion-guide-v3"
+    ]
+  },
+  {
+    "id": "cronen-squall--sz-gen-6-peq",
+    "weapon": "cronen-squall",
+    "slot": "レーザー",
+    "name": "SZ Gen.6 PEQ",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "cronen-squall-guide-v3"
+    ]
+  },
+  {
+    "id": "cronen-squall--sz-prima-4-dot",
+    "weapon": "cronen-squall",
+    "slot": "サイト",
+    "name": "SZ Prima-4 Dot",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "cronen-squall-guide-v3"
+    ]
+  },
+  {
+    "id": "cronen-squall--bryson-longhorn-20",
+    "weapon": "cronen-squall",
+    "slot": "バレル",
+    "name": "Bryson Longhorn 20\"",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "cronen-squall-guide-v3"
+    ]
+  },
+  {
+    "id": "cronen-squall--octa-63-comp",
+    "weapon": "cronen-squall",
+    "slot": "マズル",
+    "name": "Octa-63 Comp",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "cronen-squall-guide-v3"
+    ]
+  },
+  {
+    "id": "vel-46--schlager-visiv-5",
+    "weapon": "vel-46",
+    "slot": "レーザー",
+    "name": "Schlager Visiv-5",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "vel-46-guide-v3"
+    ]
+  },
+  {
+    "id": "vel-46--vel-46-extended",
+    "weapon": "vel-46",
+    "slot": "ストック",
+    "name": "VEL 46 Extended",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "vel-46-guide-v3"
+    ]
+  },
+  {
+    "id": "vel-46--xrk-herder-40",
+    "weapon": "vel-46",
+    "slot": "マズル",
+    "name": "XRK Herder 40",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "vel-46-guide-v3"
+    ]
+  },
+  {
+    "id": "ppsh-41--schlager-visiv-5",
+    "weapon": "ppsh-41",
+    "slot": "レーザー",
+    "name": "Schlager Visiv-5",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "ppsh-41-guide-v3"
+    ]
+  },
+  {
+    "id": "ppsh-41--hanbit-chimmuk-intr",
+    "weapon": "ppsh-41",
+    "slot": "バレル",
+    "name": "Hanbit Chimmuk-INTR",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "ppsh-41-guide-v3"
+    ]
+  },
+  {
+    "id": "ppsh-41--53-round-mag",
+    "weapon": "ppsh-41",
+    "slot": "マガジン",
+    "name": "53 Round Mag",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "ppsh-41-guide-v3"
+    ]
+  },
+  {
+    "id": "x-58-nyx--schlager-visiv-5",
+    "weapon": "x-58-nyx",
+    "slot": "レーザー",
+    "name": "Schlager Visiv-5",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "x-58-nyx-guide-v3"
+    ]
+  },
+  {
+    "id": "x-58-nyx--doksa-4f-304-8mm",
+    "weapon": "x-58-nyx",
+    "slot": "バレル",
+    "name": "Doksa 4F 304.8mm",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "x-58-nyx-guide-v3"
+    ]
+  },
+  {
+    "id": "x-58-nyx--bok-980",
+    "weapon": "x-58-nyx",
+    "slot": "リアグリップ",
+    "name": "BOK-980",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "x-58-nyx-guide-v3"
+    ]
+  },
+  {
+    "id": "finn-lmg--iota-d",
+    "weapon": "finn-lmg",
+    "slot": "サイト",
+    "name": "IOTA-D",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "finn-lmg-guide-v3"
+    ]
+  },
+  {
+    "id": "finn-lmg--xrk-mil-tac-suppressor",
+    "weapon": "finn-lmg",
+    "slot": "マズル",
+    "name": "XRK Mil-Tac Suppressor",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "finn-lmg-guide-v3"
+    ]
+  },
+  {
+    "id": "finn-lmg--75-round-box-mag",
+    "weapon": "finn-lmg",
+    "slot": "マガジン",
+    "name": "75 Round Box Mag",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "finn-lmg-guide-v3"
+    ]
+  },
+  {
+    "id": "type-73--iota-d",
+    "weapon": "type-73",
+    "slot": "サイト",
+    "name": "IOTA-D",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "type-73-guide-v3"
+    ]
+  },
+  {
+    "id": "type-73--haebang-et-9d-772-16mm",
+    "weapon": "type-73",
+    "slot": "バレル",
+    "name": "Haebang ET-9D 772.16mm",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "type-73-guide-v3"
+    ]
+  },
+  {
+    "id": "apoc-338--sz-gen-6-peq",
+    "weapon": "apoc-338",
+    "slot": "レーザー",
+    "name": "SZ Gen.6 PEQ",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "apoc-338-guide-v3"
+    ]
+  },
+  {
+    "id": "apoc-338--sz-micro-d-3",
+    "weapon": "apoc-338",
+    "slot": "サイト",
+    "name": "SZ Micro D-3",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "apoc-338-guide-v3"
+    ]
+  },
+  {
+    "id": "apoc-338--demo-bar-7-stock",
+    "weapon": "apoc-338",
+    "slot": "ストック",
+    "name": "Demo BAR-7 Stock",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "apoc-338-guide-v3"
+    ]
+  },
+  {
+    "id": "apoc-338--exp-450-rtl",
+    "weapon": "apoc-338",
+    "slot": "マズル",
+    "name": "EXP 450 RTL",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "apoc-338-guide-v3"
+    ]
+  },
+  {
+    "id": "mar-9--sa-laz-500",
+    "weapon": "mar-9",
+    "slot": "レーザー",
+    "name": "SA Laz-500",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "mar-9-guide-v3"
+    ]
+  },
+  {
+    "id": "mar-9--fjx-708-pro",
+    "weapon": "mar-9",
+    "slot": "サイト",
+    "name": "FJX 708 Pro",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "mar-9-guide-v3"
+    ]
+  },
+  {
+    "id": "oris-8-6--sz-micro-d-3",
+    "weapon": "oris-8-6",
+    "slot": "サイト",
+    "name": "SZ Micro D-3",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "oris-8-6-guide-v3"
+    ]
+  },
+  {
+    "id": "oris-8-6--br7-invader",
+    "weapon": "oris-8-6",
+    "slot": "ストック",
+    "name": "BR7 Invader",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "oris-8-6-guide-v3"
+    ]
+  },
+  {
+    "id": "mosin-nagant--762-dozor-barrel",
+    "weapon": "mosin-nagant",
+    "slot": "バレル",
+    "name": "762 Dozor Barrel",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "mosin-nagant-guide-v3"
+    ]
+  },
+  {
+    "id": "mosin-nagant--ds-rkt-90",
+    "weapon": "mosin-nagant",
+    "slot": "マズル",
+    "name": "DS RKT-90",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "mosin-nagant-guide-v3"
+    ]
+  },
+  {
+    "id": "kg-7-vulcan--cronen-r808",
+    "weapon": "kg-7-vulcan",
+    "slot": "サイト",
+    "name": "Cronen R808",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "kg-7-vulcan-guide-v3"
+    ]
+  },
+  {
+    "id": "signal-50--xrk-clutch-ls",
+    "weapon": "signal-50",
+    "slot": "レーザー",
+    "name": "XRK Clutch-LS",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "signal-50-guide-v3"
+    ]
+  },
+  {
+    "id": "signal-50--tv-icarus-50-24-5",
+    "weapon": "signal-50",
+    "slot": "バレル",
+    "name": "TV Icarus 50 24.5\"",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "signal-50-guide-v3"
+    ]
+  },
+  {
+    "id": "signal-50--fss-moodkiller",
+    "weapon": "signal-50",
+    "slot": "マズル",
+    "name": "FSS Moodkiller",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "signal-50-guide-v3"
+    ]
+  },
+  {
+    "id": "sang-9mm--sang-highmatch",
+    "weapon": "sang-9mm",
+    "slot": "トリガーアクション",
+    "name": "SANG Highmatch",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "sang-9mm-guide-v3"
+    ]
+  },
+  {
+    "id": "krait-p68--ballistarc-gma6-6",
+    "weapon": "krait-p68",
+    "slot": "バレル",
+    "name": "Ballistarc GMA6 6\"",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "krait-mp"
+    ]
+  },
+  {
+    "id": "krait-p68--z-dot-9",
+    "weapon": "krait-p68",
+    "slot": "サイト",
+    "name": "Z-Dot 9",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "krait-mp"
+    ]
+  },
+  {
+    "id": "50-gs--gw-700-v",
+    "weapon": "50-gs",
+    "slot": "レーザー",
+    "name": "GW 700-V",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "50-gs-guide-v3"
+    ]
+  },
+  {
+    "id": "50-gs--tt-bulkkot-grip",
+    "weapon": "50-gs",
+    "slot": "リアグリップ",
+    "name": "TT Bulkkot Grip",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "50-gs-guide-v3"
+    ]
+  },
+  {
+    "id": "50-gs--schlager-gs-match",
+    "weapon": "50-gs",
+    "slot": "トリガーアクション",
+    "name": "Schlager GS Match",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "50-gs-guide-v3"
+    ]
+  },
+  {
+    "id": "mojave-357--cp37-grip",
+    "weapon": "mojave-357",
+    "slot": "リアグリップ",
+    "name": "CP37 Grip",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "mojave-357-guide-v3"
+    ]
+  },
+  {
+    "id": "csg-35--sa-laz-500",
+    "weapon": "csg-35",
+    "slot": "レーザー",
+    "name": "SA Laz-500",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "csg-guide"
+    ]
+  },
+  {
+    "id": "csg-35--cqc-stop",
+    "weapon": "csg-35",
+    "slot": "アンダーバレル",
+    "name": "CQC Stop",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "csg-guide"
+    ]
+  },
+  {
+    "id": "jak-12--haebang-bulsae-10",
+    "weapon": "jak-12",
+    "slot": "マズル",
+    "name": "Haebang Bulsae-10",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "jak-dot"
+    ]
+  },
+  {
+    "id": "jak-12--xrk-rev-1200",
+    "weapon": "jak-12",
+    "slot": "バレル",
+    "name": "XRK Rev-1200",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "jak-dot",
+      "jak-infil",
+      "jak-gg"
+    ]
+  },
+  {
+    "id": "jak-12--qfl-s4-5",
+    "weapon": "jak-12",
+    "slot": "レーザー",
+    "name": "QFL-S4.5",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "jak-dot",
+      "jak-infil",
+      "jak-gg"
+    ]
+  },
+  {
+    "id": "jak-12--mire-50-tac-grip",
+    "weapon": "jak-12",
+    "slot": "アンダーバレル",
+    "name": "Mire-50 Tac Grip",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "jak-dot",
+      "jak-infil",
+      "jak-gg"
+    ]
+  },
+  {
+    "id": "jak-12--20-round-drum",
+    "weapon": "jak-12",
+    "slot": "マガジン",
+    "name": "20 Round Drum",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "jak-dot"
+    ]
+  },
+  {
+    "id": "jak-12--exp-firelite-12",
+    "weapon": "jak-12",
+    "slot": "マズル",
+    "name": "EXP Firelite 12",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "jak-infil"
+    ]
+  },
+  {
+    "id": "jak-12--30-round-drum",
+    "weapon": "jak-12",
+    "slot": "マガジン",
+    "name": "30 Round Drum",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "jak-infil",
+      "jak-gg"
+    ]
+  },
+  {
+    "id": "jak-12--xrk-rockbreaker-40",
+    "weapon": "jak-12",
+    "slot": "バレル",
+    "name": "XRK Rockbreaker 40",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "jak-gg"
+    ]
+  },
+  {
+    "id": "jak-12--dv-09-light-stock",
+    "weapon": "jak-12",
+    "slot": "ストック",
+    "name": "DV-09 Light Stock",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "jak-gg"
+    ]
+  },
+  {
+    "id": "jak-12--slimline-elite",
+    "weapon": "jak-12",
+    "slot": "サイト",
+    "name": "Slimline Elite",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "jak-gg"
+    ]
+  },
+  {
+    "id": "jak-12--xrk-spine-ripper",
+    "weapon": "jak-12",
+    "slot": "マズル",
+    "name": "XRK Spine Ripper",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "jak-gg"
+    ]
+  },
+  {
+    "id": "jak-12--gw-domi-9",
+    "weapon": "jak-12",
+    "slot": "アンダーバレル",
+    "name": "GW Domi-9",
+    "language": "英語表記（ゲーム内日本語名未照合）",
+    "sources": [
+      "jak-gg"
     ]
   }
 ]
